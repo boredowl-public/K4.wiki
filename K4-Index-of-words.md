@@ -14,6 +14,7 @@
     text-align: left; /* Align text */
   }
 </style>
+```
 Welcome to the K4 wiki!
 
 This wiki provides an on-line reference for the K4 language and operating system
