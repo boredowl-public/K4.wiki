@@ -15,15 +15,19 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Execution and debug
 
-words        | list all the words in the current vocabulary  
+| Word | Function |
+| ---- | -------- |
+| words        | list all the words in the current vocabulary  
              
 ### Console I/O
 
-input        - Wait for a line of input from user  
-spaces       - print n spaces on console   
-space        - print one space on console   
-flush        - flush output to console  
-emit         - emit a single character  
+| Word | Function |
+| ---- | -------- |
+| input | Wait for a line of input from user  
+| spaces | print n spaces on console   
+| space | print one space on console   
+| flush | flush output to console  
+| emit | emit a single character  
 
 ### Persistent Variables
 
