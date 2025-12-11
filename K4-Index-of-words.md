@@ -1,4 +1,3 @@
-```css
 <style>
   /* Basic table styling */
   table {
