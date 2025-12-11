@@ -6,6 +6,13 @@
     border-collapse: collapse; /* Collapse borders for a cleaner look */
     margin: left; 
   }
+  /* Style table headers and cells */
+  th, td {
+    width: 400px;
+    border: 1px solid #999; /* Add borders */
+    padding: 0.5em; /* Add some spacing */
+    text-align: left; /* Align text */
+  }
 </style>
 Welcome to the K4 wiki!
 
