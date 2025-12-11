@@ -152,8 +152,8 @@ create
 quit           
 
 ### Control Structures
-
-abort          
+  
+\abort          
 leave          
 repeat         
 while          
@@ -213,15 +213,15 @@ drop
 swap           
 dup            
 r@             
-r<             
->r             
-.?             
-..d            
-..x            
-..             
-.d             
-.x             
-.              
+r\<             
+\>r             
+\.?             
+\.\.d            
+\.\.x            
+\.\.             
+\.d             
+\.x             
+\.              
 /%             
 %              
 /              
