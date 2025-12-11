@@ -1,3 +1,12 @@
+```css
+<style>
+  /* Basic table styling */
+  table {
+    width: 80%; /* Control the width */
+    border-collapse: collapse; /* Collapse borders for a cleaner look */
+    margin: left; 
+  }
+</style>
 Welcome to the K4 wiki!
 
 This wiki provides an on-line reference for the K4 language and operating system
