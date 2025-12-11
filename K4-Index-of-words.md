@@ -12,7 +12,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 [true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
 \*) |        
 (\* |.  
+
 ### Execution and debug
+
 | Word | Function |
 | ---- | -------- |
 | [words](https://github.com/boredowl-public/K4/wiki/Word:-words)        | list all the words in the current vocabulary  
@@ -29,10 +31,12 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Persistent Variables
 
-presume        
-ppause         
-pload        -   
-psave        - Save a variable to persistent storage
+| Word | Function |
+| ---- | ----------------------------- |
+presume     |   
+ppause      |   
+pload       | -   
+psave       | - Save a variable to persistent storage
 
 ### Floating Point
 
