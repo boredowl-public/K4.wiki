@@ -201,8 +201,8 @@ addr
 
 ### Stack manipulation
 
-rstack         
 stack          
+rstack         
 clear          
 roll           
 pick           
