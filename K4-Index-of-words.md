@@ -8,8 +8,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 [false](https://github.com/boredowl-public/K4/wiki/Word:-false).  
 [true](https://github.com/boredowl-public/K4/wiki/Word:-true).  
-*)             
-(*
+\*)             
+(\*
 
 ### Execution and debug
 
