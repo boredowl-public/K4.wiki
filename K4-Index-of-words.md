@@ -13,28 +13,28 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Execution and debug
 
-words          
+words        - list all the words in the current vocabulary  
              
 ### Console I/O
 
-input
-spaces         
-space          
-flush          
-emit           
+input        - Wait for a line of input from user
+spaces       - print n spaces on console  
+space        - print one space on console  
+flush        - flush output to console  
+emit         - emit a single character  
 
 ### Persistent Variables
 
 presume        
 ppause         
-pload          
-psave 
+pload        -   
+psave        - Save a variable to persistent storage
 
 ### Floating Point
 
-f>             
-f<             
-feq            
+f>           - floating point greater than  
+f<           - floating point less than  
+feq          - floating point equality  
 fe
 fln            
 fpow
@@ -197,7 +197,7 @@ execute
 ident          
 follow         
 addr           
-0-             
+0-         - push the arithmetic negative of the tos    
 
 ### Stack manipulation
 
@@ -229,12 +229,12 @@ r\<
 -              
 +              
 "?             
-."             
-;              
--:             
-:              
-zz             
-state          
+."       - switch to string input tokenising      
+\;       - finish compiling a word       
+-:       - decompile a word (beta)      
+:        - begin compiling a word      
+zz       - push 0 to stack      
+state    - print system state (compiling/interpreting/deferred)      
 
 ### Vocabularies
 
