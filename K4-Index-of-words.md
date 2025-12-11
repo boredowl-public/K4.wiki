@@ -40,6 +40,8 @@ psave       | - Save a variable to persistent storage
 
 ### Floating Point
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 f>           | floating point greater than  
 f<           | floating point less than  
 feq          | floating point equality  
@@ -62,6 +64,8 @@ floats?
 
 ### Strings
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 sreplace       
 strip
 stoi           
@@ -75,6 +79,8 @@ strlen
 
 ### Frames
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 ->}            
 {?
 #st            
@@ -85,6 +91,8 @@ strlen
 
 ### Blocks
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 blkwr          
 blkrd          
 blk&           
@@ -94,6 +102,8 @@ blkop
 
 ### Interrupts
         
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 &              
 interrupt      
 ienable        
@@ -102,11 +112,15 @@ nop
 
 ### Variables
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 ?flags         
 flags          
 
 ### Files
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 closew         
 closer         
 write          
@@ -119,6 +133,8 @@ filesys?
 
 ### Utility
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 random
 
 ### Time Keeping
@@ -128,6 +144,8 @@ epoch
 
 ### Unclassified (Yet)
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 red            
 slen           
 #>             
@@ -161,6 +179,8 @@ quit
 
 ### Control Structures
   
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 leave          
 repeat         
 while          
@@ -209,6 +229,8 @@ addr
 
 ### Stack manipulation
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 stack          
 rstack         
 clear          
@@ -246,12 +268,14 @@ state    - print system state (compiling/interpreting/deferred)
 
 ### Vocabularies
 
-?vocab         
-vocabs         
-!vocab         
-setvocab       
-$vocab         
-vocab          
-include        
-execbuffer     
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+| ?vocab         |
+| vocabs         |
+| !vocab         |
+| setvocab       |
+| $vocab         |
+| vocab          |
+| include        |
+| execbuffer     |
 
