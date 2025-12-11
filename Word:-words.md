@@ -9,7 +9,7 @@ Display all the words in the current vocabulary in \<n\> columns
 ### Example:
 
 `4 words`  
-`Dictionary:
+`Dictionary:  
 volume         
 sound          false          true           input          
 presume        ppause         pload          psave          
