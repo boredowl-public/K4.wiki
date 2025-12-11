@@ -6,7 +6,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Basic
 
-false          true
+[text](https://github.com/boredowl-public/K4/wiki/Word:-false).  
+true.  
 
 ### Console I/O
 
