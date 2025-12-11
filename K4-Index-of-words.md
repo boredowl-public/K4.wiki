@@ -225,8 +225,8 @@ r\<
 /%             
 %              
 /              
-*              
--              
+\*              
+\-              
 +              
 "?             
 ."       - switch to string input tokenising      
