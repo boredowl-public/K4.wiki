@@ -1,0 +1,14 @@
+# false
+
+Push the boolean false value onto the stack: 
+
+### Stack Notation
+
+`0 -> [stack]`
+
+### Example:
+
+`false .?`   
+`false>`
+
+_0 (false) is pushed onto the stack. The word '.?' prints the top of the stack as a boolean ('true' or 'false')_
