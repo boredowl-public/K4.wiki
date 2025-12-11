@@ -1,1 +1,1 @@
-[< Back to word index](https://github.com/boredowl-public/K4/wiki)
+[< Back to word index](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words)
