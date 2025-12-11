@@ -7,7 +7,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 ### Basic
 
 [false](https://github.com/boredowl-public/K4/wiki/Word:-false).  
-true.  
+[true](https://github.com/boredowl-public/K4/wiki/Word:-true).  
 
 ### Console I/O
 
