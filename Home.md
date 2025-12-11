@@ -71,7 +71,7 @@ daysec         epoch
 
 ### Unclassified (Yet)
 
-red            slen           >>             $hist          $cmd           $@             $!             $>             MAXSTR         !->            ->             ]c             ]              <<n            >>n            <<             >>             1-             1+             forget         '              longdump       hexdump        type           allotable      ,              allotn         allotc         create         quit           
+red            slen           #>             $hist          $cmd           $@             $!             $>             MAXSTR         !->            ->             ]c             ]              <<n            >>n            <<             >>             1-             1+             forget         '              longdump       hexdump        type           allotable      ,              allotn         allotc         create         quit           
 
 ### Control Structures
 
