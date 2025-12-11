@@ -7,7 +7,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 ### Basic
 
 | Word | Function |
-| ---- | -------- |
+| -------------- | ---------------------------------------------------------- |
 [false](https://github.com/boredowl-public/K4/wiki/Word:-false) | push false to stack  
 [true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
 \*) |        
@@ -16,13 +16,13 @@ This wiki provides an on-line reference for the K4 language and operating system
 ### Execution and debug
 
 | Word | Function |
-| ---- | -------- |
+| -------------- | ---------------------------------------------------------- |
 | [words](https://github.com/boredowl-public/K4/wiki/Word:-words)        | list all the words in the current vocabulary  
              
 ### Console I/O
 
 | Word | Function |
-| ---- | -------- |
+| -------------- | ---------------------------------------------------------- |
 | input | Wait for a line of input from user  
 | spaces | print n spaces on console   
 | space | print one space on console   
@@ -32,7 +32,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 ### Persistent Variables
 
 | Word | Function |
-| ---- | ----------------------------- |
+| -------------- | ---------------------------------------------------------- |
 presume     |   
 ppause      |   
 pload       | -   
