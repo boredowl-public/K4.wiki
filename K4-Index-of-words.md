@@ -17,7 +17,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | ---- | -------- |
-| words        | list all the words in the current vocabulary  
+| words(https://github.com/boredowl-public/K4/wiki/Word:-words)        | list all the words in the current vocabulary  
              
 ### Console I/O
 
