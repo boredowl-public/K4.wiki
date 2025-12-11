@@ -10,8 +10,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | -------------- | ---------------------------------------------------------- |
 [false](https://github.com/boredowl-public/K4/wiki/Word:-false) | push false to stack  
 [true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
-\*) |        
-(\* |.  
+(\* , \*) |    Comment blocks    
 
 ### Execution and debug
 
@@ -257,7 +256,7 @@ r\<
 /              
 \*              
 \-              
-+              
+\+              
 "?             
 ."       - switch to string input tokenising      
 \;       - finish compiling a word       
