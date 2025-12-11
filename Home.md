@@ -4,19 +4,19 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ## Index of words:
 
-Basic
+### Basic
 
 false          true
 
-Console I/O
+### Console I/O
 
 input
 
-Perisistent Variables
+### Persistent Variables
 
 presume        ppause         pload          psave 
 
-Floating Point
+### Floating Point
 
 f>             f<             
 feq            fe
@@ -29,7 +29,7 @@ ftoi           itof
 stof           .f
 floats?
 
-Strings
+### Strings
 
 sreplace       strip
 stoi           substr
@@ -37,21 +37,45 @@ strloc         strcpy
 strapp         strcmpx
 strcmp         strlen
 
-Frames
+### Frames
 
 ->}            {?
 #st            #ld
 ()             }
 {
 
-Blocks
+### Blocks
 
-blkwr          blkrd          blk&           blkcl          blkcr          blkop          
-&              interrupt      ienable        vector         nop            ?flags         flags          closew         closer         write          
-readn          readd          openw          openr          file?          filesys?       random         daysec         epoch          red            
-slen           >>             $hist          $cmd           $@             $!             $>             MAXSTR         !->            ->             
-]c             ]              <<n            >>n            <<             >>             1-             1+             forget         '              
-longdump       hexdump        type           allotable      ,              allotn         allotc         create         quit           abort          
+blkwr          blkrd          blk&           blkcl          blkcr          blkop  
+
+### Interrupts
+        
+&              interrupt      ienable        vector         nop
+
+### Variables
+
+?flags         flags          
+
+### Files
+
+closew         closer         write          
+readn          readd          openw          openr          file?          filesys?
+
+### Utility
+
+random
+
+### Time Keeping
+
+daysec         epoch
+
+### Unclassified (Yet)
+
+red            slen           >>             $hist          $cmd           $@             $!             $>             MAXSTR         !->            ->             ]c             ]              <<n            >>n            <<             >>             1-             1+             forget         '              longdump       hexdump        type           allotable      ,              allotn         allotc         create         quit           
+
+### Control Structures
+
+abort          
 leave          repeat         while          until          begin          -J             -I             J              I              spaces         
 space          flush          emit           loop+          loop           do             else           then           ifnz           ifz            
 if             zero           ~              not            xor            or             and            =              >              <              
@@ -60,6 +84,10 @@ wordd          execd          words          exit           execute        ident
 stack          clear          roll           pick           over           rot            over           drop           swap           dup            
 r@             r<             >r             .?             ..d            ..x            ..             .d             .x             .              
 /%             %              /              *              -              +              "?             ."             ;              -:             
-:              zz             state          ?vocab         vocabs         !vocab         setvocab       $vocab         vocab          include        
+:              zz             state          
+
+### Vocabularies
+
+?vocab         vocabs         !vocab         setvocab       $vocab         vocab          include        
 execbuffer     *)             (*             
 
