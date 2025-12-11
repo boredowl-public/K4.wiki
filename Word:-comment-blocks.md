@@ -1,4 +1,4 @@
-# words
+# \(\*,  \*\)
 
 Create a comment block
 
@@ -8,8 +8,8 @@ Create a comment block
 
 ### Example:
 
-`(*`
-  `This is`
-  `a multi-line`
-  `comment block`
-`*)`
+`(*  
+  This is  
+  a multi-line  
+  comment block  
+*)`
