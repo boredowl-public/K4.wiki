@@ -153,12 +153,12 @@ quit
 
 ### Control Structures
   
-\abort          
 leave          
 repeat         
 while          
 until          
 begin          
+abort          
 -J             
 -I             
 J              
@@ -177,9 +177,9 @@ not
 xor            
 or             
 and            
-=              
->              
-<              
+\=              
+\>              
+\<              
 !c             
 @c             
 !              
