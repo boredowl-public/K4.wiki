@@ -6,14 +6,14 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Basic
 
-[false](https://github.com/boredowl-public/K4/wiki/Word:-false).  
-[true](https://github.com/boredowl-public/K4/wiki/Word:-true).  
+[false](https://github.com/boredowl-public/K4/wiki/Word:-false) | push false to stack  
+[true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
 \*)             
 (\*
 
 ### Execution and debug
 
-words        - list all the words in the current vocabulary  
+words        | list all the words in the current vocabulary  
              
 ### Console I/O
 
@@ -32,9 +32,9 @@ psave        - Save a variable to persistent storage
 
 ### Floating Point
 
-f>           - floating point greater than  
-f<           - floating point less than  
-feq          - floating point equality  
+f>           | floating point greater than  
+f<           | floating point less than  
+feq          | floating point equality  
 fe
 fln            
 fpow
