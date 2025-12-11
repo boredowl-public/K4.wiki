@@ -17,7 +17,7 @@ words        - list all the words in the current vocabulary
              
 ### Console I/O
 
-input        - Wait for a line of input from user
+input        - Wait for a line of input from user  
 spaces       - print n spaces on console   
 space        - print one space on console   
 flush        - flush output to console  
