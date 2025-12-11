@@ -1,11 +1,3 @@
-<style>
-  /* Basic table styling */
-  table {
-    width: 80%; /* Control the width */
-    border-collapse: collapse; /* Collapse borders for a cleaner look */
-    margin: left; 
-  }
-</style>
 Welcome to the K4 wiki!
 
 This wiki provides an on-line reference for the K4 language and operating system
@@ -18,11 +10,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 | ---- | -------- |
 [false](https://github.com/boredowl-public/K4/wiki/Word:-false) | push false to stack  
 [true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
-\*)             
-(\*
-
+\*) |        
+(\* |.  
 ### Execution and debug
-
 | Word | Function |
 | ---- | -------- |
 | [words](https://github.com/boredowl-public/K4/wiki/Word:-words)        | list all the words in the current vocabulary  
