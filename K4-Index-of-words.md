@@ -1,4 +1,4 @@
-Welcome to the K4 wiki!
+### Welcome to the K4 wiki!
 
 This wiki provides an on-line reference for the K4 language and operating system
 
