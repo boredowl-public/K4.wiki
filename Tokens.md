@@ -6,8 +6,8 @@ All parts of a K4 line are separated by a space and each part between spaces is 
 | ----- | ---------------|
 1 | One is a decimal number, that is “pushed” directly onto the stack |
 0x123 | 0x123 is a hexadecimal number, that is pushed directly onto the stack |
-+ | This is not a number, it is treated as a word |
-. | This also is not a number, it is also treated as a word |
+\+ | This is not a number, it is treated as a word |
+\. | This also is not a number, it is also treated as a word |
 
 in the dictionary is followed. The word ‘.’ has a built in executable that is called. The function of the ‘dot’ executable is to remove a number from the stack and print it on the console. See that the print function does not automatically add a new-line so the ‘>’ prompt appears immediately after the ‘2’ output.
 
