@@ -26,7 +26,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | [spaces](https://github.com/boredowl-public/K4/wiki/Word:-spaces) | print n spaces on console   
 | [space](https://github.com/boredowl-public/K4/wiki/Word:-space) | print one space on console   
 | flush | flush output to console  
-| emit | emit a single character  
+| [emit](https://github.com/boredowl-public/K4/wiki/Word:-emit) | emit a single character  
 
 ### Persistent Variables
 
