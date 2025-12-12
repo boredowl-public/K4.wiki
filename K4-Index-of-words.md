@@ -4,8 +4,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ## Language Topics
 
-[Tokens, Numbers and Strings]()
-[String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling)
+[Tokens, Numbers and Strings]().  
+[String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling). 
 
 ## Index of words:
 
