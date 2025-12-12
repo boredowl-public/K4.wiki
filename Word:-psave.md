@@ -1,7 +1,7 @@
-<var> <n> psave
+\<var\> \<n\> psave
 # psave
 
-Save specific variable given by word address <var>. The size parameter <n> saves n number sized values after the variable for saving arrays.   The dictionary used for the save is the current dictionary.
+Save specific variable given by word address \<var\>. The size parameter \<n\> saves n number sized values after the variable for saving arrays.   The dictionary used for the save is the current dictionary.
 
 ### Stack Notation
 
