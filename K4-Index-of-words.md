@@ -22,7 +22,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| input | Wait for a line of input from user  
+| [input](https://github.com/boredowl-public/K4/wiki/Word:-input) | Wait for a line of input from user  
 | spaces | print n spaces on console   
 | space | print one space on console   
 | flush | flush output to console  
