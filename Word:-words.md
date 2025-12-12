@@ -1,4 +1,4 @@
-# words
+# \(n\) words
 
 Display all the words in the current vocabulary in \<n\> columns
 
