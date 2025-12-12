@@ -32,10 +32,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-presume     |   
-ppause      |   
-pload       | -   
-psave       | - Save a variable to persistent storage
+presume     | Resumes writing of persistent values 
+ppause      | Stops writiing persistent values to hardware
+pload       | Loads all persistent values for a given dictionary   
+psave       | Save a variable to persistent storage
 
 ### Floating Point
 
@@ -272,11 +272,11 @@ state    | print system state (compiling/interpreting/deferred)
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 | ?vocab         |
-| vocabs         |
+| vocabs         | Displays all the vocabularies and the number of words in each
 | !vocab         |
 | setvocab       |
 | $vocab         |
 | vocab          |
-| include        |
-| execbuffer     |
+| include        | Reads a file and executes it
+| execbuffer     | Execute the string in the StringBuffer as a K4 statement
 
