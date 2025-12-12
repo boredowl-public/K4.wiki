@@ -8,8 +8,8 @@ Reads a line of input from the console. The input is put into the StringBuffer. 
 
 ### Example:
 
-`\>input`   
+`>input`   
 `the quick brown fox`   
-`\>\$\> \.`   
+`>$> .`   
 `the quick brown fox`   
-`\>`   
+`>`   
