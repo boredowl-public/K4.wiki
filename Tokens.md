@@ -11,7 +11,7 @@ All parts of a K4 line are separated by a space and each part between spaces is 
 \+ | This is not a number, it is treated as a word |
 \. | This also is not a number, it is also treated as a word |
 stack | This is also a word
-\." the quick brown fox" | This is a special case. Technically `."` is a word on its own. However its presence puts the tokeniser into string mode. Everything after the first space up to the last \" is treated as a [string]() |
+\." the quick brown fox" | This is a special case. Technically `."` is a word on its own. However its presence puts the tokeniser into string mode. Everything after the first space up to the last \" is treated as a [string](https://github.com/boredowl-public/K4/wiki/String-Handling) |
 
 in the dictionary is followed. The word ‘.’ has a built in executable that is called. The function of the ‘dot’ executable is to remove a number from the stack and print it on the console. See that the print function does not automatically add a new-line so the ‘>’ prompt appears immediately after the ‘2’ output.
 
