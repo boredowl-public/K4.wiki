@@ -14,4 +14,4 @@ output a single character. \(c\) is a number which may be ascii or unicode, depe
   
 `>`
 
-The first emit uses the character constant `\\A` and emits just A. The second uses the code (10) for a new line and creates a blank line.
+The first emit uses the character constant `\A` and emits just A. The second uses the code (10) for a new line and creates a blank line.
