@@ -13,3 +13,5 @@ Reads a line of input from the console. The input is put into the StringBuffer. 
 `>$> .`   
 `the quick brown fox`   
 `>`   
+
+After the input is typed, use the word `$>` to load the StringBuffer address and the word `.` to print the string at that address
