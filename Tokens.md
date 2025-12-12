@@ -1,4 +1,4 @@
-# Tokens, Constants and Strings
+# Tokens, Numbers and Strings
 
 All parts of a K4 line are separated by a space and each part between spaces is called a token. Tokens are evaluated - firstly to see if they represent a constant (decimal or hexadecimal number, or character constant) and if not, to see if they are a “word”. Step-by-step a line is broken into tokens. Examples of tokens are:
 
