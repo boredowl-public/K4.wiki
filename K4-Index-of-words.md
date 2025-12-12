@@ -230,9 +230,9 @@ addr
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-stack          
-rstack         
-clear          
+stack         | Prints the stack 
+rstack        | Prints the return stack 
+clear         | Clears the main stack 
 roll           
 pick           
 over           
@@ -248,22 +248,22 @@ r\<
 \.\.d            
 \.\.x            
 \.\.             
-\.d             
-\.x             
-\.              
-/%             
-%              
-/              
-\*              
-\-              
-\+              
-"?             
-."       - switch to string input tokenising      
-\;       - finish compiling a word       
--:       - decompile a word (beta)      
-:        - begin compiling a word      
-zz       - push 0 to stack      
-state    - print system state (compiling/interpreting/deferred)      
+\.d      | Print top of stack as decimal number       
+\.x      | Print top of stack as hexadecimal number       
+\.       | Print top of stack       
+/%       | Integer divide and remainder      
+%        | Integer modulus top of stack      
+/        | divides top of stack      
+\*       | multiplies top of stack       
+\-       | subtracts top of stack       
+\+       | adds top of stack       
+"?       |      
+."       | switch to string input tokenising      
+\;       | finish compiling a word       
+-:       | decompile a word (beta)      
+:        | begin compiling a word      
+zz       | push 0 to stack      
+state    | print system state (compiling/interpreting/deferred)      
 
 ### Vocabularies
 
