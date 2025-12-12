@@ -138,6 +138,8 @@ random
 
 ### Time Keeping
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 daysec         
 epoch
 
@@ -145,16 +147,16 @@ epoch
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-red            
-slen           
-#>             
-$hist          
-$cmd           
-$@             
-$!             
-$>             
-MAXSTR         
-!->            
+red            |
+slen           |
+#>             |
+$hist          |
+$cmd           |
+$@             |
+$!             |
+$>             |
+MAXSTR         | A constant that constrains the maximum system string size (StringBuffer, OutputBuffer) 
+!->            |
 ->             
 ]c             
 ]              
@@ -166,10 +168,10 @@ MAXSTR
 1+             
 forget         
 '              
-longdump       
-hexdump        
+longdump       | Displays memory area as longs integers in hexadecimal
+hexdump        | Displays memory are as bytes in hexadecimal
 type           
-allotable      
+allotable      | Displays the available space remaining in dictionary
 ,              
 allotn         
 allotc         
@@ -224,7 +226,7 @@ execute
 ident          
 follow         
 addr           
-0-         - push the arithmetic negative of the tos    
+0-         | push the arithmetic negative of the tos    
 
 ### Stack manipulation
 
