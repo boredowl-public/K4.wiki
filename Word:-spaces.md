@@ -1,4 +1,4 @@
-# spaces
+# \(n\) spaces
 
 Read \<n\> from the stack and prints n spaces
 
