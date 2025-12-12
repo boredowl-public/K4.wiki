@@ -35,7 +35,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 presume     | Resumes writing of persistent values 
 ppause      | Stops writiing persistent values to hardware
 pload       | Loads all persistent values for a given dictionary   
-psave       | Save a variable to persistent storage
+| [psave](https://github.com/boredowl-public/K4/wiki/Word:-psave)       | Save a variable to persistent storage
 
 ### Floating Point
 
