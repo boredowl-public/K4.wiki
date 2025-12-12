@@ -4,7 +4,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ## Language Topics
 
-[Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation). 
+[Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
 [Tokens, Numbers and Strings]().  
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling). 
 
