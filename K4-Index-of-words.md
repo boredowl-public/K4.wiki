@@ -24,7 +24,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | -------------- | ---------------------------------------------------------- |
 | [input](https://github.com/boredowl-public/K4/wiki/Word:-input) | Wait for a line of input from user  
 | [spaces](https://github.com/boredowl-public/K4/wiki/Word:-spaces) | print n spaces on console   
-| space | print one space on console   
+| [space](https://github.com/boredowl-public/K4/wiki/Word:-space) | print one space on console   
 | flush | flush output to console  
 | emit | emit a single character  
 
