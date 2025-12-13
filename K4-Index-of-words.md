@@ -14,25 +14,25 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-[false](https://github.com/boredowl-public/K4/wiki/Word:-false) | push false to stack  
-[true](https://github.com/boredowl-public/K4/wiki/Word:-true) | push true to stack  
-[(\* , \*)](https://github.com/boredowl-public/K4/wiki/Word:-comment-blocks) |    Comment blocks    
+[false](https://github.com/boredowl-public/K4/wiki/Word---false) | push false to stack  
+[true](https://github.com/boredowl-public/K4/wiki/Word---true) | push true to stack  
+[(\* , \*)](https://github.com/boredowl-public/K4/wiki/Word---comment-blocks) |    Comment blocks    
 
 ### Execution and debug
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [words](https://github.com/boredowl-public/K4/wiki/Word:-words)        | list all the words in the current vocabulary  
+| [words](https://github.com/boredowl-public/K4/wiki/Word---words)        | list all the words in the current vocabulary  
              
 ### Console I/O
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [input](https://github.com/boredowl-public/K4/wiki/Word:-input) | Wait for a line of input from user  
-| [spaces](https://github.com/boredowl-public/K4/wiki/Word:-spaces) | print n spaces on console   
-| [space](https://github.com/boredowl-public/K4/wiki/Word:-space) | print one space on console   
+| [input](https://github.com/boredowl-public/K4/wiki/Word---input) | Wait for a line of input from user  
+| [spaces](https://github.com/boredowl-public/K4/wiki/Word---spaces) | print n spaces on console   
+| [space](https://github.com/boredowl-public/K4/wiki/Word---space) | print one space on console   
 | flush | flush output to console  
-| [emit](https://github.com/boredowl-public/K4/wiki/Word:-emit) | emit a single character  
+| [emit](https://github.com/boredowl-public/K4/wiki/Word---emit) | emit a single character  
 
 ### Persistent Variables
 
@@ -41,7 +41,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 presume     | Resumes writing of persistent values 
 ppause      | Stops writiing persistent values to hardware
 pload       | Loads all persistent values for a given dictionary   
-| [psave](https://github.com/boredowl-public/K4/wiki/Word:-psave)       | Save a variable to persistent storage
+| [psave](https://github.com/boredowl-public/K4/wiki/Word---psave)       | Save a variable to persistent storage
 
 ### Floating Point
 
