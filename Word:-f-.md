@@ -1,3 +1,0 @@
-### f/
-
-Floating point division
