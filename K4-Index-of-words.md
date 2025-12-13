@@ -14,25 +14,25 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-[false](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
-[true](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
-[(\* , \*)](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
+[`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
+[`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
+[`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
 
 ### Execution and debug
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [words](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
+| [`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
              
 ### Console I/O
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [input](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-input) | Wait for a line of input from user  
-| [spaces](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-spaces) | print n spaces on console   
-| [space](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
+| [`input`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-input) | Wait for a line of input from user  
+| [`spaces`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-spaces) | print n spaces on console   
+| [`space`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
 | flush | flush output to console  
-| [emit](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
+| [`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
 
 ### Persistent Variables
 
@@ -56,19 +56,19 @@ This wiki provides an on-line reference for the K4 language and operating system
   
 |[`feq`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-feq) | floating point equality
   
-+fe
++fe  
 |[`fln`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fln) | Take the floating point natural logarithm
-            
+             
 |[`fpow`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fpow) | Floating point x^y
-
+  
 |[`ftan`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-ftan) | Floating point tangent function
            
 |[`fcos`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fcos) | Floating point cosine function
-
+  
 |[`fsin`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fsin) | Floating point sine function
            
 |[`fpi`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fpi) | Load the floating point constant 'pi'
-
+  
 |[`f/`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-f(slash)) | Floating point division
              
 |[`f*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-f(star)) | Floating point multiplication
@@ -76,17 +76,17 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`f-`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-f-) | Floating point subtraction
              
 |[`f+`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-f+) | Floating point addition
-
+  
 |[`ftoi`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-ftoi) | Convert a float to an integer on stack
-           
+             
 |[`itof`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-itof) | Convert an integer to a float on stack
-
+  
 |[`stof`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-stof) | Parse a string to a float on the stack
            
 |[`.f`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-(dot)f) | Print the tos as a float with given precision
-
+  
 |[`floats?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-floats(question_mark)) | Push true/false if floating point is supported
-
+  
 
 ### Strings
 
@@ -97,22 +97,22 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`sreplace`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-sreplace) | Replace occurences of one string in another
        
 |[`strip`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strip) | Strip whitespace from a string
-
+  
 |[`stoi`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-stoi) | Parse a string to an integer
            
 |[`substr`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-substr) | Slice a portion of a string
-
+  
 |[`strloc`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strloc) | Find the first occurrence of one string in another
          
 |[`strcpy`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strcpy) | Copy a string into a new variable
-
+  
 |[`strapp`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strapp) | Append on string onto another
          
 |[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strcmpx) | Compare two strings exactly
-
+  
 +strcmp         
 |[`strlen`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-strlen) | Push the length of the string. If not string, throw error
-
+  
 
 ### Frames
 
@@ -121,15 +121,15 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`->}`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90--(greater)}) | Close a code frame, returning values
             
 |[`{?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-{(question_mark)) | like 'stack' but for current frame
-
+   
 |[`#st`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-#st) | Store the tos to a frame local variable
             
 |[`#ld`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-#ld) | Load a frame local variable to the tos
-
+  
 |[`()`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-()) | Load a frame argument to the tos
              
-+}
-+{
++}  
++{  
 
 ### Blocks
 
@@ -152,7 +152,7 @@ This wiki provides an on-line reference for the K4 language and operating system
         
 +vector         
 |[`nop`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-nop) | No-operation word
-
+  
 
 ### Variables
 
@@ -176,14 +176,14 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`file?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-file(question_mark)) | Push true if system supports file operations
           
 |[`filesys?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-filesys(question_mark)) | Push true if a file system is mounted (eg SD card)
-
+  
 
 ### Utility
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`random`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-random) | Generate a random number over the integer range available
-
+  
 
 ### Time Keeping
 
@@ -192,26 +192,26 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-daysec) | Push a number between 0 and 86399 which is the second of the day
          
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-epoch) | The Unix epoch time (seconds)
-
+  
 
 ### Unclassified (Yet)
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-+red            |
++red            
 |[`slen`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-slen) | Push length of given string. If not string push 0
-           |
+           
 |[`#>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-#(greater)) | Push the address of the OutputBuffer
-             |
-|[`$hist`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$hist) |           |
-|[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$cmd) |            |
-|[`$@`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$@) |              |
-|[`$!`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$!) |              |
+             
+|[`$hist`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$hist) |           
+|[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$cmd) |            
+|[`$@`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$@) |              
+|[`$!`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$!) |              
 |[`$>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$(greater)) | Push the address of the StringBuffer
-             |
+             
 |[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer
-         | A constant that constrains the maximum system string size (StringBuffer, OutputBuffer) 
-|[`!->`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-!-(greater)) |             |
+          
+|[`!->`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-!-(greater)) |             
 +->             
 |[`]c`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-]c) |              
 +]              
@@ -227,12 +227,13 @@ This wiki provides an on-line reference for the K4 language and operating system
          
 +'              
 |[`longdump`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-longdump) | Display n numbers at an address
-       | Displays memory area as longs integers in hexadecimal
+       
 |[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-hexdump) | Display n bytes in hexadecimal at an address
-        | Displays memory are as bytes in hexadecimal
+        
 |[`type`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-type) |            
 |[`allotable`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-allotable) | Push the available space in the dictionary (in bytes)
-      | Displays the available space remaining in dictionary
+      
+dictionary
 +,              
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-allotn) | Allocate n numbers after the most recently created word
          
@@ -302,17 +303,17 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`follow`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-follow) | Given the address of a word, push address of next word in dictionary
          
 +addr           
-+0-         | push the arithmetic negative of the tos    
++0-             
 
 ### Stack manipulation
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-+stack         | Prints the stack 
++stack         
 |[`rstack`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-rstack) | Print the return stack
-        | Prints the return stack 
+         
 |[`clear`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-clear) | Clear the stack
-         | Clears the main stack 
+          
 |[`roll`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-roll) | Rotate the nth (from tos) element to tos (n>1)
            
 |[`pick`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pick) | Duplicate the nth item down the stack
@@ -334,46 +335,46 @@ This wiki provides an on-line reference for the K4 language and operating system
 +\.\.d            
 +\.\.x            
 +\.\.             
-+\.d      | Print top of stack as decimal number       
-+\.x      | Print top of stack as hexadecimal number       
-+\.       | Print top of stack       
++\.d             
++\.x            
++\.          
 |[`/%`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-(slash)%) | Quotient and remainder tos
-       | Integer divide and remainder      
-+%        | Integer modulus top of stack      
-+/        | divides top of stack      
-+\*       | multiplies top of stack       
-+\-       | subtracts top of stack       
-+\+       | adds top of stack       
+          
++%             
++/          
++\*           
++\-         
++\+           
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-(double_quote)(question_mark)) | Push true if object addressed on tos is a string
-       |      
+           
 |[`."`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-(dot)(double_quote)) | Start a string value
-       | switch to string input tokenising      
-+\;       | finish compiling a word       
+           
++\;           
 |[`-:`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90--(colon)) | Decompile a word
-       | decompile a word (beta)      
-+:        | begin compiling a word      
+           
++:             
 |[`zz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-zz) | Load integer 0 to tos
-       | push 0 to stack      
+          
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-state) | Print the state of the interpreter
-    | print system state (compiling/interpreting/deferred)      
+          
 
 ### Vocabularies
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-(question_mark)vocab) | Push the root address of a named vocabulary
-         |
+         
 |[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-vocabs) | Print a list of the vocabularies in the system
-         | Displays all the vocabularies and the number of words in each
+         
 |[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-!vocab) | Given a string set the named vocabulary as default
-         |
+        
 |[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-setvocab) | Given a token, set the vocabulary as default
-       |
+       
 |[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-$vocab) | Create a vocabulary given a string for its name
-         |
-+vocab          |
+         
++vocab          
 |[`include`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-include) | Execute words from a file
-        | Reads a file and executes it
+        
 |[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-execbuffer) | Execute words from a string
-     | Execute the string in the StringBuffer as a K4 statement
+     
 
