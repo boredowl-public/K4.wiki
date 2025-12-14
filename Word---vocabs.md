@@ -1,16 +1,19 @@
 # vocabs
 
-%description%
+`vocabs`
 
 ### Stack Notation
 
-`%stack%`
+n/a
 
 ### Example:
 
-`example`   
+`>vocab settings`
+`>vocabs`
+`               _::    194 words  (current)`
+`        settings::      0 words`
+`>`   
 
-
-...
+Example creates a new vocabulary called 'settings', `vocabs` word lists the default '_' and 'settings' vocabularies. 
 
 ### See also:
