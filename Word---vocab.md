@@ -15,6 +15,8 @@
 `>`     
 
 
-...
+Example creates a new vocabulary called 'settings', vocabs word lists the default '_' and 'settings' vocabularies.
+
+
 
 ### See also:
