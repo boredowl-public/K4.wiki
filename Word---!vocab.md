@@ -1,16 +1,19 @@
 # !vocab
 
-%description%
+Given a string on the stack, set the current vocabulary to that string.
 
 ### Stack Notation
 
-`%stack%`
+`<vocab-string>` ->  
 
 ### Example:
 
-`example`   
+`>vocab foo`  
+`>vocabs`  
+`               _::    193 words  (current)`  
+`             foo::      0 words`  
+`>." foo" !vocab`  
+`foo>`  
 
-
-...
 
 ### See also:
