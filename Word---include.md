@@ -1,16 +1,15 @@
 # include
 
-%description%
+`<filename> include` - Read a file line by line and execute
 
 ### Stack Notation
 
-`%stack%`
+`<filename>` ->
 
 ### Example:
 
-`example`   
+`." stdext.k4" include`   
 
-
-...
+Imports the standard K4 extensions by including them from the source file
 
 ### See also:
