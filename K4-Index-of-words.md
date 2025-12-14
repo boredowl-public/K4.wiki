@@ -127,6 +127,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
+|[`$variable`](https://github.com/boredowl-public/K4/wiki/Word---$variable) | Create a word to act as a variable. The name of the word comes from a string     
+|[`variable`](https://github.com/boredowl-public/K4/wiki/Word---variable) | Create a word to act as a variable      
+|[`constant`](https://github.com/boredowl-public/K4/wiki/Word---constant) | Create a word with a constant value      
 |[`?flags`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)flags) | Given the address of a word, push the flags for that word        
 |[`flags`](https://github.com/boredowl-public/K4/wiki/Word---flags) | Operate on the flags of the given word         
 
@@ -235,9 +238,6 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
 |[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
-|[`$variable`](https://github.com/boredowl-public/K4/wiki/Word---$variable) | Create a word to act as a variable. The name of the word comes from a string     
-|[`variable`](https://github.com/boredowl-public/K4/wiki/Word---variable) | Create a word to act as a variable      
-|[`constant`](https://github.com/boredowl-public/K4/wiki/Word---constant) | Create a word with a constant value      
 |[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print debug information for a word         
 |[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution debug information for a word         
 |[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Exit K4 \\(if in a non-embedded environment\\)          
