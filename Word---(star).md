@@ -1,16 +1,16 @@
 # *
 
-%description%
+Multiply two values on top of stack and push result
 
 ### Stack Notation
 
-`%stack%`
+`<p> <q> -> <p.q>`
 
 ### Example:
 
-`example`   
+`>4 7 * .`     
+`28>`  
 
-
-...
+The values 4 and 7 and placed on the stack, multiplied and the result 28 is printed.   
 
 ### See also:
