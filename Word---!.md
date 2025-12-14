@@ -1,7 +1,6 @@
 # \!
 
-<value> <address> \!  
-\(alias for 'store'\)
+`<value> <address> \!` - is an \(alias for 'store'\).  
 Pops the address from the stack \(which should be the parameter address of a word\), then a value and stores the value into the parameter field of the word.   
 
 ### Stack Notation
