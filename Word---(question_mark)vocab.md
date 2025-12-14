@@ -8,8 +8,8 @@
 
 ### Example:
 
-`>?vocab`   
-`>.x`
+`>?vocab`    
+`>.x`  
 `0x000001001234567`>
 
 The address of the first word in the current vocabulary is pushed and then printed.
