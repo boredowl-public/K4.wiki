@@ -188,6 +188,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Dictionary
 
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 |[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
 |[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Extend an existing word with a new value             
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
