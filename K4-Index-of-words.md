@@ -38,10 +38,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`presume`](https://github.com/boredowl-public/K4/wiki/Word---presume) | Resume writing peristent values 
+|[`presume`](https://github.com/boredowl-public/K4/wiki/Word---presume) | Resume writing persistent values 
 |[`ppause`](https://github.com/boredowl-public/K4/wiki/Word---ppause) | Pause writing persistent values, buffer writes only     
 |[`pload`](https://github.com/boredowl-public/K4/wiki/Word---pload) | Load all persistent variables for a vocabulary         
-| [psave](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-psave)       
+| [`psave`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-psave)       
 
 ### Floating Point
 
@@ -112,7 +112,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | -------------- | ---------------------------------------------------------- |
 |[`interrupt`](https://github.com/boredowl-public/K4/wiki/Word---interrupt) | Fire an interrupt for given vector     
 |[`ienable`](https://github.com/boredowl-public/K4/wiki/Word---ienable) | Enable/Disable interrupts for a specific vector       
-+vector         
+|[`vector`](https://github.com/boredowl-public/K4/wiki/Word---vector) | Direct a specific vector to run a word        
 |[`nop`](https://github.com/boredowl-public/K4/wiki/Word---nop) | No-operation word 
 
 ### Variables
@@ -120,7 +120,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`?flags`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)flags) | Given the address of a word, push the flags for that word        
-+flags          
+|[`flags`](https://github.com/boredowl-public/K4/wiki/Word---flags) | Operate on the flags of the given word         
 
 ### Files
 
@@ -166,20 +166,20 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) |             
 |[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) |             
 |[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) |              
-+\<\<n            
-+\>\>n            
-+\<\<             
-+\>\>             
+|[`<<n`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)n) | Shift tos left by a number           
+|[`>>n`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)n) | Shift tos right by a number           
+|[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift tos left by 1            
+|[`>>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)) | Shift tos right by 1            
 |[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-) | Decrement tos            
 |[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1+) | Increment tos            
 |[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Forget a word in the dictionary        
-+'              
+|[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) |              
 |[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display n numbers at an address      
 |[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display n bytes in hexadecimal at an address       
 |[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) |           
 |[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
-dictionary
-+,              
++dictionary
+|[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) |              
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
 |[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate c bytes after the most recently created word        
 |[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word        
@@ -200,22 +200,22 @@ dictionary
 |[`J`](https://github.com/boredowl-public/K4/wiki/Word---J) | Push a copy of the next outermost loop             
 |[`I`](https://github.com/boredowl-public/K4/wiki/Word---I) | Push a copy of the nearest loop variable             
 |[`loop+`](https://github.com/boredowl-public/K4/wiki/Word---loop+) |          
-+loop           
+|[`loop`](https://github.com/boredowl-public/K4/wiki/Word---loop) |           
 |[`do`](https://github.com/boredowl-public/K4/wiki/Word---do) |             
 |[`else`](https://github.com/boredowl-public/K4/wiki/Word---else) | Breaks an if word block, code executes if if was false          
 |[`then`](https://github.com/boredowl-public/K4/wiki/Word---then) | Ends an if, ifnz, ifz word block          
 |[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz) | If the tos is not 0, executes code conditionally          
-+ifz            
-+if             
+|[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | If the tos is 0, executes code conditionally           
+|[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) |           
 |[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) |              
-+not            
+|[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) |            
 |[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) |            
-+or             
-+and            
-+\=              
-+\>              
-+\<              
+|[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) |             
+|[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) |            
+|[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) |              
+|[`>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)) | Integer greater than             
+|[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
 |[`!c`](https://github.com/boredowl-public/K4/wiki/Word---!c) | Store a byte at address            
 |[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
 |[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
@@ -224,8 +224,8 @@ dictionary
 |[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) |         
 |[`$variable`](https://github.com/boredowl-public/K4/wiki/Word---$variable) | Create a word to act as a variable. The name of the word comes from a string     
-+variable       
-+constant       
+|[`variable`](https://github.com/boredowl-public/K4/wiki/Word---variable) | Create a word to act as a variable      
+|[`constant`](https://github.com/boredowl-public/K4/wiki/Word---constant) | Create a word with a constant value      
 |[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) |          
 |[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) |          
 |[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) |           
@@ -239,36 +239,35 @@ dictionary
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-+stack         
+|[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack) | Print the stack        
 |[`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack) | Print the return stack        
 |[`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear) | Clear the stack         
 |[`roll`](https://github.com/boredowl-public/K4/wiki/Word---roll) | Rotate the nth \\(from tos\\) element to tos \\(n\\>1\\)          
 |[`pick`](https://github.com/boredowl-public/K4/wiki/Word---pick) | Duplicate the nth item down the stack          
-+over           
 |[`rot`](https://github.com/boredowl-public/K4/wiki/Word---rot) | Rotate the top 3 numbers on the stack bringing the third to the top           
-+over           
+|[`over`](https://github.com/boredowl-public/K4/wiki/Word---over) | Duplicate the second item on the stack to tos          
 |[`drop`](https://github.com/boredowl-public/K4/wiki/Word---drop) | Pop tos and discard          
 |[`swap`](https://github.com/boredowl-public/K4/wiki/Word---swap) | Swap tos and tos-1          
 |[`dup`](https://github.com/boredowl-public/K4/wiki/Word---dup) | Duplicate tos           
 |[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) |             
-+r\<             
-+\>r             
-+\.?             
-+\.\.d            
-+\.\.x            
-+\.\.             
-+\.d             
-+\.x            
-+\.          
-|[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos         
-|[`%`](https://github.com/boredowl-public/K4/wiki/Word---%) | Modulo \\(remainder\\) tos            
+|[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
+|[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
+|[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)            
+|[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number           
+|[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number           
+|[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos            
+|[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
+|[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
+|[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
+|[`%`](https://github.com/boredowl-public/K4/wiki/Word---%) | Modulo \\(remainder\\) tos         
+|[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos            
 |[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
-+\*           
-+\-         
-+\+           
+|[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
+|[`-`](https://github.com/boredowl-public/K4/wiki/Word----) | Subtract tos        
+|[`+`](https://github.com/boredowl-public/K4/wiki/Word---+) | Add tos          
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
 |[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
-+\;           
+|[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
