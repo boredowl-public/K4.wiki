@@ -1,6 +1,7 @@
 # store
 
-%description%
+<value> <address> store
+(alias for '!')
 
 ### Stack Notation
 
@@ -14,3 +15,5 @@
 ...
 
 ### See also:
+
+[`!`]()
