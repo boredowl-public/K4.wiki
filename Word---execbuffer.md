@@ -1,6 +1,6 @@
 # execbuffer
 
-With a K4 expression in the StringBuffer, execute it as if it were typed.
+With a K4 expression in the StringBuffer, execute it as if it were typed.   
 _With some earlier releases of K4, tthe expression had to end with a '\n' to avoid a tokeniser error._
 
 ### Stack Notation
