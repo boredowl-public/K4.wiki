@@ -1,6 +1,6 @@
 # >
 
-%description%
+`>`
 
 ### Stack Notation
 
@@ -8,9 +8,16 @@
 
 ### Example:
 
-`example`   
+`>1 2 > .?`   
+`false>`         
+`>2 1 > .?`   
+`true>`   
+`>`   
 
-
-...
+1. 1 is not greater than 2 pushed false
+2. 2 is greater than 1 pushed true
 
 ### See also:
+
+[Booleans](https://github.com/boredowl-public/K4/wiki/K4-Booleans)    
+[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark))
