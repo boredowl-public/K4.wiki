@@ -17,4 +17,4 @@ The example defines a new word `pick`. The new word will generate a random numbe
 ### See also:
 
 [Compilation]()   
-[`;`]()  
+[`;`](https://github.com/boredowl-public/K4/wiki/Word---;)  
