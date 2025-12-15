@@ -16,7 +16,7 @@
 `false>`   
 `>false false and .?`   
 `false>`   
-`>0x 3 and .x`   
+`>1 3 and .x`   
 `0x0000000000000001>`   
 `>`   
 
