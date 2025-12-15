@@ -5,9 +5,9 @@ Prints the top of stack using best possible guess at type and format.
 Rules:   
 1. If with no other information, the value is printed as a decimal number (use `.x` for hexadecimal output).  
 2. If tos qualifies as a string it will be printed as a string:
-> It's a string literal in the dictionary, or   
-> It refers to a variable with WT_STRING flag set
-> Its refers to the StringBuffer, InputBuffer or OutputBuffer
+    It's a string literal in the dictionary, or   
+    It refers to a variable with WT_STRING flag set
+    Its refers to the StringBuffer, InputBuffer or OutputBuffer
 
 ### Stack Notation
 
@@ -20,8 +20,8 @@ Rules:
 
 We enter 12345678 onto the stack and immediately print it.
 
->." Hello world" .
-Hello world>
+`>." Hello world" .`
+`Hello world>`
 
 The string 'Hello world' is put in the StringBuffer and the address of the buffer is left on the stack.  
 `.` recognizes this as a string and prints it as one.
