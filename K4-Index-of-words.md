@@ -260,7 +260,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`rot`](https://github.com/boredowl-public/K4/wiki/Word---rot) | Rotate the top 3 numbers on the stack bringing the third to the top           
 |[`over`](https://github.com/boredowl-public/K4/wiki/Word---over) | Duplicate the second item on the stack to tos          
 |[`drop`](https://github.com/boredowl-public/K4/wiki/Word---drop) | Pop tos and discard          
-|[`swap`](https://github.com/boredowl-public/K4/wiki/Word---swap) | Swap tos and tos-1          
+|✓[`swap`](https://github.com/boredowl-public/K4/wiki/Word---swap) | Swap tos and tos-1          
 |✓[`dup`](https://github.com/boredowl-public/K4/wiki/Word---dup) | Duplicate tos           
 |[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Push value on top of return stack to stack \\(no pop\\)            
 |[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
