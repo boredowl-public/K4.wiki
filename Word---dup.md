@@ -24,4 +24,4 @@
 
 ### See also:
 
-[`stack`]()
+[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack)
