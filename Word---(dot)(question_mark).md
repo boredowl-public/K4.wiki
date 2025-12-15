@@ -21,6 +21,6 @@ See that the words, true and false load values onto the stack that are printed a
 
 ### See also:
 
-[`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true)
-[`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false)
+[`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true).   
+[`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false).  
 [K4 Booleans](https://github.com/boredowl-public/K4/wiki/K4-Booleans).   
