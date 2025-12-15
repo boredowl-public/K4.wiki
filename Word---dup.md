@@ -8,14 +8,14 @@
 
 ### Example:
 
-`>10   `
-`>stack   `
-`0       [        10]=[0x0000000a]   `
-`>dup   `
-`>stack   `
-`1       [        10]=[0x0000000a]   `
-`0       [        10]=[0x0000000a]   `
-`>    `
+`>10   `   
+`>stack   `   
+`0       [        10]=[0x0000000a]   `   
+`>dup   `   
+`>stack   `   
+`1       [        10]=[0x0000000a]   `   
+`0       [        10]=[0x0000000a]   `   
+`>    `   
 
 1. The value 10 is pushed on the stack.  
 2. Using the word `stack` the stack is printed showing it has a single value '10'
