@@ -14,4 +14,5 @@ As for the ':' example, this shows the definition of the word 'pick' that is ter
 
 ### See also:
 
-[`:`]()
+[Compilation]()  
+[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon))
