@@ -227,8 +227,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Negate \\(binary ones complement\\)             
 |[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
 |[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
-|[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
-|[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and           
+|✓[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
+|✓[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and           
 |✓[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) | Integer comparison             
 |✓[`>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)) | Integer greater than             
 |✓[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
