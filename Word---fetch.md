@@ -17,5 +17,5 @@ The example shows the creation of a variable `secret`. We store 123 into the sec
 
 ### See also:
 
-[`@`]()   
+[`@`](https://github.com/boredowl-public/K4/wiki/Word---@)   
 [Variables]()   
