@@ -3,4 +3,4 @@
 
 ### See also
 
-[Vocabularies, Dictionaries and Words]()
+[Vocabularies, Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Vocabularies)
