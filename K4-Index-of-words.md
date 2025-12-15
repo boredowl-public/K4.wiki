@@ -235,8 +235,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
 |✓[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
 |✓[`store`](https://github.com/boredowl-public/K4/wiki/Word---store) | Store a number at address         
-|[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
-|[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
+|✓[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
+|✓[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
 |[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print debug information for a word         
 |[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution debug information for a word         
