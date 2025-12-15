@@ -1,16 +1,17 @@
 # ;
 
-%description%
+When the system is compiling a word, semicolon terminates compilation and registers the word in the dictionary. Semicolon has no meaning out side compilation and will raise an error.
 
 ### Stack Notation
 
-`%stack%`
+`(n/a)`
 
 ### Example:
 
-`example`   
+`: pick random 100 % ;`   
 
-
-...
+As for the ':' example, this shows the definition of the word 'pick' that is terminated by the semicolon.
 
 ### See also:
+
+[`:`]()
