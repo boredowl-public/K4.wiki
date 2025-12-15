@@ -14,9 +14,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-[`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
-[`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
-[`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
+✓ [`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
+✓ [`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
+✓ [`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
 
 ### Vocabularies, Execution and debug
 
