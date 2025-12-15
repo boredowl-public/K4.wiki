@@ -252,7 +252,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack) | Print the stack        
+|[✓`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack) | Print the stack        
 |[`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack) | Print the return stack        
 |[`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear) | Clear the stack         
 |[`roll`](https://github.com/boredowl-public/K4/wiki/Word---roll) | Rotate the nth \\(from tos\\) element to tos \\(n\\>1\\)          
@@ -261,7 +261,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`over`](https://github.com/boredowl-public/K4/wiki/Word---over) | Duplicate the second item on the stack to tos          
 |[`drop`](https://github.com/boredowl-public/K4/wiki/Word---drop) | Pop tos and discard          
 |[`swap`](https://github.com/boredowl-public/K4/wiki/Word---swap) | Swap tos and tos-1          
-|[`dup`](https://github.com/boredowl-public/K4/wiki/Word---dup) | Duplicate tos           
+|[✓`dup`](https://github.com/boredowl-public/K4/wiki/Word---dup) | Duplicate tos           
 |[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Push value on top of return stack to stack \\(no pop\\)            
 |[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
 |[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
