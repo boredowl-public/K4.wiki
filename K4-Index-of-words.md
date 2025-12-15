@@ -271,7 +271,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos            
 |[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
 |[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
-|[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
+|✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
 |[`%`](https://github.com/boredowl-public/K4/wiki/Word---%) | Modulo \\(remainder\\) tos         
 |[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos            
 |[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
