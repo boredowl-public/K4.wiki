@@ -4,7 +4,7 @@ swap - The two items at the top of stack are duplicated. There must be at least 
 
 ### Stack Notation
 
-n2 n1 -> n1 n2
+`n2 n1 -> n1 n2`
 
 ### Example:
 
