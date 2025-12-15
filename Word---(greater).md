@@ -1,5 +1,7 @@
 # >
 
+Pop n2, pop n2, Push true if n2>n1 false otherwise
+
 ### Stack Notation
 
 `n1 n2 -> (boolean)(n1 > n2)`
