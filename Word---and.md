@@ -16,12 +16,13 @@
 `false>`   
 `>false false and .?`   
 `false>`   
-`>1 3 and .x`   
+`>0x 3 and .x`   
 `0x0000000000000001>`   
 `>`   
 
+The first four operations show the results of anding true and false in all four combinations.   
 
-...
+The last operation shows the numerical output of bitwise anding.   
 
 ### See also:
 
