@@ -1,11 +1,17 @@
 # . (dot)
 
-Prints the top of stack using best possible guess at type and format.
+Prints the top of stack using best possible guess at type and format.   
 
+Rules:   
+1. If with no other information, the value is printed as a decimal number (use `.x` for hexadecimal output).  
+2. If tos qualifies as a string it will be printed as a string:
+> It's a string literal in the dictionary, or   
+> It refers to a variable with WT_STRING flag set
+> Its refers to the StringBuffer, InputBuffer or OutputBuffer
 
 ### Stack Notation
 
-`n1 ->`. (the tos is lost after priting)
+`n1 ->`. (the tos is lost after printing)
 
 ### Example:
 
@@ -22,4 +28,5 @@ The string 'Hello world' is put in the StringBuffer and the address of the buffe
 
 ### See also:
 
-[`..` - print tos without popping](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot))
+[`..` - print tos without popping](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)).   
+[`.x` - print hexadecimal](https://github.com/boredowl-public/K4/wiki/Word---(dot)x). 
