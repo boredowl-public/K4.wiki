@@ -27,7 +27,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs) | Print a list of the vocabularies in the system        
 |✓[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab) | Given a string set the named vocabulary as default       
 |✓[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
-|[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab) | Create a vocabulary given a string for its name        
+|✓[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab) | Create a vocabulary given a string for its name        
 |✓[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab) | Create a vocabulary given a token for its name         
 |✓[`include`](https://github.com/boredowl-public/K4/wiki/Word---include) | Execute words from a file       
 |✓[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer) | Execute words from a string    
@@ -279,9 +279,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`+`](https://github.com/boredowl-public/K4/wiki/Word---+) | Add tos          
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
 |[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
-|[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
+|✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
-|[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
+|✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
 
