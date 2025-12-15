@@ -265,7 +265,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Push value on top of return stack to stack \\(no pop\\)            
 |[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
 |[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
-|[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)            
+|✓[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)            
 |[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number           
 |[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number           
 |[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos            
