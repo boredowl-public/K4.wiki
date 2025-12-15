@@ -1,10 +1,8 @@
 # >
 
-`>`
-
 ### Stack Notation
 
-`%stack%`
+`n1 n2 -> (boolean)(n1 > n2)`
 
 ### Example:
 
