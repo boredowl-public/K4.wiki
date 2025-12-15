@@ -1,6 +1,6 @@
 # >
 
-Pop n2, pop n2, Push true if n2>n1 false otherwise
+Pop n2, pop n1, Push true if n2>n1 false otherwise
 
 ### Stack Notation
 
