@@ -25,4 +25,4 @@
 
 ### See also:
 
-[`zero`]([zero](https://github.com/boredowl-public/K4/wiki/Word---zero)
+[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero)
