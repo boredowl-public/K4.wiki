@@ -22,8 +22,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
-|[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab) | Push the root address of a named vocabulary        
+| ✓[`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
+|✓[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab) | Push the root address of a named vocabulary        
 |[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs) | Print a list of the vocabularies in the system        
 |[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab) | Given a string set the named vocabulary as default       
 |[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
@@ -233,8 +233,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
 |[`!c`](https://github.com/boredowl-public/K4/wiki/Word---!c) | Store a byte at address            
 |[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
-|[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
-|[`store`](https://github.com/boredowl-public/K4/wiki/Word---store) | Store a number at address         
+|✓[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
+|✓[`store`](https://github.com/boredowl-public/K4/wiki/Word---store) | Store a number at address         
 |[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
 |[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
