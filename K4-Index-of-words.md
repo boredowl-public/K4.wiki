@@ -22,25 +22,25 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| ✓[`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
+|✓[`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
 |✓[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab) | Push the root address of a named vocabulary        
-|[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs) | Print a list of the vocabularies in the system        
-|[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab) | Given a string set the named vocabulary as default       
-|[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
+|✓[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs) | Print a list of the vocabularies in the system        
+|✓[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab) | Given a string set the named vocabulary as default       
+|✓[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
 |[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab) | Create a vocabulary given a string for its name        
-|[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab) | Create a vocabulary given a token for its name         
-|[`include`](https://github.com/boredowl-public/K4/wiki/Word---include) | Execute words from a file       
-|[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer) | Execute words from a string    
+|✓[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab) | Create a vocabulary given a token for its name         
+|✓[`include`](https://github.com/boredowl-public/K4/wiki/Word---include) | Execute words from a file       
+|✓[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer) | Execute words from a string    
              
 ### Console I/O
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [`input`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-input) | Wait for a line of input from user  
-| [`spaces`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-spaces) | print n spaces on console   
-| [`space`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
-|[`flush`](https://github.com/boredowl-public/K4/wiki/Word---flush) | flush output to console  
-| [`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
+| ✓[`input`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-input) | Wait for a line of input from user  
+| ✓[`spaces`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-spaces) | print n spaces on console   
+| ✓[`space`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
+| [`flush`](https://github.com/boredowl-public/K4/wiki/Word---flush) | flush output to console  
+| ✓[`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
 
 ### Persistent Variables
 
