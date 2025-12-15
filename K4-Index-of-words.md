@@ -280,7 +280,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
 |[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
-|[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
+|✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
