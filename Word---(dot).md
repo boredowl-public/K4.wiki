@@ -1,4 +1,4 @@
-# .
+# . (dot)
 
 Prints the top of stack using best possible guess at type and format.
 
