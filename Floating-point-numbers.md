@@ -6,5 +6,9 @@ We do have the option though of treating those quantities as floating point numb
 
 | IEEE Name | Type | Format | Range |
 |-----------|------|--------|-------|
-| binary32  | Single precision binary | 24 bit mantissa, 7 bit exponent base 2 signed | 3.40×10^38 .. 1.18×10−38 |
+| binary32  | Single precision binary | 24 bit mantissa, 7 bit exponent base 2 signed | 3.40×10^38 .. 1.18×10^−38 |
+| binary64  | Double precision binary | 53 bit mantissa, 10 bit exponent base 2 signed | 1.80×10^308 .. 2.23×10^−308 |
+
+
+
 
