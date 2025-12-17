@@ -9,6 +9,16 @@ We do have the option though of treating those quantities as floating point numb
 | binary32  | Single precision binary | 24 bit mantissa, 7 bit exponent base 2 signed | 3.40×10^38 .. 1.18×10^−38 |
 | binary64  | Double precision binary | 53 bit mantissa, 10 bit exponent base 2 signed | 1.80×10^308 .. 2.23×10^−308 |
 
+## In K4
+
+There are words, specifically designed to treat the values on the stack as floating point numbers. Additionally, there are words that parse strings in floating point format as well as print floating point numbers to the console and strings. Lastly there are conversions to and from integers.
+
+Operations on the stack must be of the same type. It will not give a sensible result to add an integer to a float. The original operations like +, -, * and / assume the values on the stack have integer format. New operators like f+, f-, f* and f/ treat the binary values as being in floating point format.
+
+The tokeniser also becomes aware of floating point numbers when support is compiled in. A number without a decimal is an integer and a number with a decimal is a float. A float with an integral value (eg. 2) has to be entered as 2.0 to have it put on the stack in floating point format.   
+
+To check if your installation of K4 has floats try `floats?` and k4 will tell you.
+    
 
 
 
