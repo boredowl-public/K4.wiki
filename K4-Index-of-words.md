@@ -9,7 +9,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).   
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).   
-
+[Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
 ## Index of words:
 
 ### Basic
