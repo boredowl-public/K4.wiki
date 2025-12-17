@@ -2,7 +2,7 @@
 
 `flush` - ensure that any characters sent to the console are emitted to the console and not left in buffer.   
 
-_Some implementations exist on operating systems that 'buffer' output to the console. This very often means that data gets left in the buffer and is not displayed. Usually until the system receives a new-line character. You might see this behaviour if you emit a prompting string to the user which has no line ending. The prompt might not seem to appear. `flush` guarantees the output has been output. 
+_Some implementations exist on operating systems that 'buffer' output to the console. This very often means that data gets left in the buffer and is not displayed. Usually until the system receives a new-line character. You might see this behaviour if you emit a prompting string to the user which has no line ending. The prompt might not seem to appear. `flush` guarantees the output has been output._
 
 ### Stack Notation
 
