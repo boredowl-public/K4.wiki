@@ -11,7 +11,7 @@ We do have the option though of treating those quantities as floating point numb
 
 ## In K4
 
-There are words, specifically designed to treat the values on the stack as floating point numbers. Additionally, there are words that parse strings in floating point format as well as print floating point numbers to the console and strings. Lastly there are conversions to and from integers.
+There are words specifically designed to treat the values on the stack as floating point numbers. Additionally, there are words that parse strings in floating point format as well as print floating point numbers to the console and strings. Lastly there are conversions to and from integers.
 
 Operations on the stack must be of the same type. It will not give a sensible result to add an integer to a float. The original operations like +, -, * and / assume the values on the stack have integer format. New operators like f+, f-, f* and f/ treat the binary values as being in floating point format.
 
