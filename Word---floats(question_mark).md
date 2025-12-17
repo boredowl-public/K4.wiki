@@ -1,6 +1,6 @@
 # floats?
 
-floats? - Print either:    
+`floats?` - Print either:    
   "Implementation hasn't floats" or    
   "Implementation has floats, Using 1 entries on stack".   
 
