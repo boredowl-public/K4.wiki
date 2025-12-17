@@ -41,7 +41,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 | ✓[`input`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-input) | Wait for a line of input from user  
 | ✓[`spaces`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-spaces) | print n spaces on console   
 | ✓[`space`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
-| [`flush`](https://github.com/boredowl-public/K4/wiki/Word---flush) | flush output to console  
+| ✓[`flush`](https://github.com/boredowl-public/K4/wiki/Word---flush) | flush output to console  
 | ✓[`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
 
 ### Persistent Variables
