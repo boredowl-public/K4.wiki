@@ -75,7 +75,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`itof`](https://github.com/boredowl-public/K4/wiki/Word---itof) | Convert an integer to a float on stack 
 |[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
 |[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
-|[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
+|✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
 
 ### Strings
 
