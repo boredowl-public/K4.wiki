@@ -1,6 +1,6 @@
 # stof
 
-%description%
+<string> stof: convert the string to a double and push
 
 ### Stack Notation
 
