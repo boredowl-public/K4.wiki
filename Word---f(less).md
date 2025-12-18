@@ -1,6 +1,6 @@
 # f<
 
-%description%
+Floating point <
 
 ### Stack Notation
 
