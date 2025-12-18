@@ -1,6 +1,6 @@
 # presume
 
-%description%
+Resumes writing. Does not trigger an actual write which will only occur on the next psave.
 
 ### Stack Notation
 
