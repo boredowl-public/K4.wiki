@@ -1,6 +1,6 @@
 # fe
 
-%description%
+push constant e
 
 ### Stack Notation
 
