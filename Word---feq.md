@@ -1,6 +1,6 @@
 # feq
 
-%description%
+Floating point equals - push boolean
 
 ### Stack Notation
 
