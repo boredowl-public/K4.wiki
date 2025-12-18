@@ -15,7 +15,7 @@ There are words specifically designed to treat the values on the stack as floati
 
 Operations on the stack must be of the same type. It will not give a sensible result to add an integer to a float. The original operations like +, -, * and / assume the values on the stack have integer format. New operators like f+, f-, f* and f/ treat the binary values as being in floating point format.
 
-The tokeniser also becomes aware of floating point numbers when support is compiled in. A number without a decimal is an integer and a number with a decimal is a float. A float with an integral value (eg. 2) has to be entered as 2.0 to have it put on the stack in floating point format.   
+The tokeniser also becomes aware of floating point numbers when support is compiled in. A number without a decimal is an integer and a number with a decimal is a float. A float with an integral value (eg. 2) has to be entered as 2.0 to have it put on the stack in floating point format. The tokeniser also understands floating point exponents (with and without signs) like 1.7e+2 or 3.4e-7 or 5.1e8.    
 
 To check if your installation of K4 has floats try `floats?` and k4 will tell you.
     
