@@ -66,9 +66,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`ftan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point tangent function          
 |[`fcos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point cosine function 
 |[`fsin`](https://github.com/boredowl-public/K4/wiki/Word---fsin) | Floating point sine function          
-|[`fatan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point arctangent function          
-|[`facos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point arccosine function 
-|[`fasin`](https://github.com/boredowl-public/K4/wiki/Word---fsin) | Floating point arcsine function          
+|[`fatan`](https://github.com/boredowl-public/K4/wiki/Word---fatan) | Floating point arctangent function          
+|[`facos`](https://github.com/boredowl-public/K4/wiki/Word---facos) | Floating point arccosine function 
+|[`fasin`](https://github.com/boredowl-public/K4/wiki/Word---fasin) | Floating point arcsine function          
 |[`fpi`](https://github.com/boredowl-public/K4/wiki/Word---fpi) | Load the floating point constant 'pi' 
 |[`f/`](https://github.com/boredowl-public/K4/wiki/Word---f(slash)) | Floating point division            
 |[`f*`](https://github.com/boredowl-public/K4/wiki/Word---f(star)) | Floating point multiplication            
