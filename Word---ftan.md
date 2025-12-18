@@ -1,6 +1,6 @@
 # ftan
 
-%description%
+<a> ftan : push the tangent of the double a
 
 ### Stack Notation
 
