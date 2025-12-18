@@ -1,6 +1,6 @@
 # fcos
 
-%description%
+<a> fcos : push the cosine of the double a
 
 ### Stack Notation
 
