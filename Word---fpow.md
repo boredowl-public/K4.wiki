@@ -1,6 +1,6 @@
 # fpow
 
-%description%
+<x> <y> fpow : push x^y
 
 ### Stack Notation
 
