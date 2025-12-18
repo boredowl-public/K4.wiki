@@ -1,6 +1,6 @@
-# f-
+# f+
 
-%description%
+<a> <b> f+ : push a+b
 
 ### Stack Notation
 
