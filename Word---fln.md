@@ -1,6 +1,6 @@
 # fln
 
-%description%
+<x> fln : push the natural log of x
 
 ### Stack Notation
 
