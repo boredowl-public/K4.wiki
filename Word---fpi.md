@@ -1,6 +1,6 @@
 # fpi
 
-%description%
+push constant pi
 
 ### Stack Notation
 
