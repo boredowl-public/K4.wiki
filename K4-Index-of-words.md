@@ -31,7 +31,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
 |✓[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab) | Create a vocabulary given a string for its name        
 |✓[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab) | Create a vocabulary given a token for its name   
-| [`v\>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater))      
+| [`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater)) | Push the current vocabulary to the stack   
+| [`v<`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less)) | Pop the current vocabulary from the stack   
 |✓[`include`](https://github.com/boredowl-public/K4/wiki/Word---include) | Execute words from a file       
 |✓[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer) | Execute words from a string    
              
