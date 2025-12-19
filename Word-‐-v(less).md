@@ -1,7 +1,7 @@
 # <v
 
-Push the current vocabulary root onto the stack.   
-This word is intended to allow the vocabulary to be stored when the program requires. 
+Pop the current vocabulary root from the stack.   
+This word is intended to allow the vocabulary to be restored from stack or storage when the program requires. 
 
 ### Stack Notation
 
