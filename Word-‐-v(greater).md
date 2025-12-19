@@ -16,7 +16,7 @@ This word is intended to allow the vocabulary to be stored when the program requ
 `             foo::      0 words`  
 `             bar::      0 words`  
 `>setvocab foo`  
-`foo>**v>**`  
+`foo>v>    # -- save the vocab foo on stack here`  
 `foo>vocabs`     
 `               _::    204 words`  
 `             foo::      0 words  (current)`  
@@ -26,7 +26,7 @@ This word is intended to allow the vocabulary to be stored when the program requ
 `               _::    204 words`  
 `             foo::      0 words`  
 `             bar::      0 words  (current)`  
-`bar><v`  
+`bar><v    # -- restore the vocab foo from stack here`  
 `foo>vocabs`  
 `               _::    204 words`  
 `             foo::      0 words  (current)`  
