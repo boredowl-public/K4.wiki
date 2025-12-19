@@ -1,6 +1,6 @@
 # strcmp
 
-%description%
+As for strcmpx except ignore case
 
 ### Stack Notation
 
