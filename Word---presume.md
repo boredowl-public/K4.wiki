@@ -15,5 +15,5 @@ Resumes writing to persistent variables. Does not trigger an actual write which 
 
 ### See also:
 
-Persistent Variables.   
+[Persistent Variables](https://github.com/boredowl-public/K4/wiki/Persistent-Variables).   
 ppause
