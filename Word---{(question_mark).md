@@ -1,6 +1,6 @@
 # {?
 
-%description%
+Print the frame for debug
 
 ### Stack Notation
 
