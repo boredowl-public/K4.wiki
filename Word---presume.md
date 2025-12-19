@@ -1,6 +1,6 @@
 # presume
 
-Resumes writing. Does not trigger an actual write which will only occur on the next psave.
+Resumes writing to persistent variables. Does not trigger an actual write which will only occur on the next psave.
 
 ### Stack Notation
 
@@ -14,3 +14,6 @@ Resumes writing. Does not trigger an actual write which will only occur on the n
 ...
 
 ### See also:
+
+Persistent Variables
+ppause
