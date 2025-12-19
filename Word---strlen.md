@@ -1,6 +1,6 @@
 # strlen
 
-%description%
+<s1> strlen : push the length of string s1
 
 ### Stack Notation
 
