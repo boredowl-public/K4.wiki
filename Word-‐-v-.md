@@ -1,0 +1,35 @@
+# v>
+
+Push the current vocabulary root onto the stack.   
+This word is intended to allow the vocabulary to be stored when the program requires. 
+
+### Stack Notation
+
+`-> <vocab-root>`
+
+### Example:
+
+`>vocab foo`  
+`>vocab bar`  
+`>vocabs`  
+`               _::    204 words  (current)`  
+`             foo::      0 words`  
+`             bar::      0 words`  
+`>setvocab foo`  
+`foo>**v>**`  
+`foo>vocabs`     
+`               _::    204 words`  
+`             foo::      0 words  (current)`  
+`             bar::      0 words`  
+`foo>setvocab bar`  
+`bar>vocabs`  
+`               _::    204 words`  
+`             foo::      0 words`  
+`             bar::      0 words  (current)`  
+`bar><v`  
+`foo>vocabs`  
+`               _::    204 words`  
+`             foo::      0 words  (current)`  
+`             bar::      0 words`  
+`foo>`  
+
