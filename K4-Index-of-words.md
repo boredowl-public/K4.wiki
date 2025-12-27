@@ -59,9 +59,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`f>`](https://github.com/boredowl-public/K4/wiki/Word---f(greater)) | floating point greater-than  
-|[`f<`](https://github.com/boredowl-public/K4/wiki/Word---f(less)) | floating point less-than 
-|[`feq`](https://github.com/boredowl-public/K4/wiki/Word---feq) | floating point equality 
+|✓[`f>`](https://github.com/boredowl-public/K4/wiki/Word---f(greater)) | floating point greater-than  
+|✓[`f<`](https://github.com/boredowl-public/K4/wiki/Word---f(less)) | floating point less-than 
+|✓[`feq`](https://github.com/boredowl-public/K4/wiki/Word---feq) | floating point equality 
 |[`fe`](https://github.com/boredowl-public/K4/wiki/Word---fe) | Load the floating point constant 'e' 
 |[`fln`](https://github.com/boredowl-public/K4/wiki/Word---fln) | Take the floating point natural logarithm            
 |[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
