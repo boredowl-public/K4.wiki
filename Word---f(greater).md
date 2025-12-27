@@ -22,7 +22,7 @@ b1 is boolean, true if n2 (tos-1) is greater than n1 (tos).
 
 The example shows that 1.2 is not greater than 3.4, but 3.4 is greater than 1.2
 
-#See also
+### See also
 
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)   
 [`f<`](https://github.com/boredowl-public/K4/wiki/Word---f(less))     
