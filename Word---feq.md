@@ -1,4 +1,4 @@
-# f>
+# feq
 
 Floating point greater than operation. Compare two floating point values on top of stack and push a boolean if equal to.
 
