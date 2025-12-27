@@ -1,6 +1,6 @@
 # f>
 
-Floating point greater than operation. Compare two floating point values on top of stack and push a boolean if the
+Floating point greater than operation. Compare two floating point values on top of stack and push a boolean if one is greater than the other.
 
 ### Stack Notation
 
