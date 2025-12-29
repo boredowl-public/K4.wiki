@@ -1,4 +1,4 @@
-# feq
+# f-
 
 Floating point add operation. Add two floating point values on top of stack and push result.
 
