@@ -27,3 +27,4 @@ _Note that rounding errors here are as expected for binary floating point number
 ### See also
 
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)   
+[`f.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) 
