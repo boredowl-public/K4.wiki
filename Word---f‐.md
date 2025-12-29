@@ -1,10 +1,10 @@
 # f-
 
-Floating point add operation. Add two floating point values on top of stack and push result.
+Floating point subtract operation. Subtract tos-1 from tos as two floating point values on top of stack and push result.
 
 ### Stack Notation
 
-`n1 n2 -> n1+n2`
+`n1 n2 -> n2-n1`
 
 ### Example:
 
