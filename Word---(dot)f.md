@@ -17,3 +17,5 @@
 `>`   
 
 ### See also:
+
+[Floating point numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
