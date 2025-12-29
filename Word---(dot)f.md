@@ -16,6 +16,8 @@
 `3.1415926535897931>`   
 `>`   
 
+_Note that 17 significant figures is as many as are availble in double precision floats_
+
 ### See also:
 
 [Floating point numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
