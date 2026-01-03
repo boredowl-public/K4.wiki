@@ -8,10 +8,10 @@ push floating point constant e
 
 ### Example:
 
-`>fe 17 .f   `
+`>fe 17 .f`   
 `2.7182818284590451>`   
 
 ### See also:
 
-[fpi]()
-[Floating Point Numbers]()
+[fpi]()   
+[Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
