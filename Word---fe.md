@@ -1,16 +1,17 @@
 # fe
 
-push constant e
+push floating point constant e
 
 ### Stack Notation
 
-`%stack%`
+` -> (e)`
 
 ### Example:
 
-`example`   
-
-
-...
+`>fe 17 .f   `
+`2.7182818284590451>`   
 
 ### See also:
+
+[fpi]()
+[Floating Point Numbers]()
