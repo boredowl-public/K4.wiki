@@ -68,6 +68,6 @@ etc. To generate a random number between p and q (exclusive), try a word definit
 ### See also:
 
 [`impl`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-impl).   
-[`store`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-store).   
-[`fetch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-fetch).   
-[ `do`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-do)   
+[`store`](https://github.com/boredowl-public/K4/wiki/Word-store).   
+[`fetch`](https://github.com/boredowl-public/K4/wiki/Word-fetch).   
+[ `do`](https://github.com/boredowl-public/K4/wiki/Word-do)   
