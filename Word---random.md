@@ -1,9 +1,9 @@
 # random
 
-Generate a random number in the range 0..<maxint>
+Generate a random number in the range 0..\<maxint\>
 
-<maxint> = 2^32 = 4,294,967,296 on 32 bit implementations.   
-<maxint> = 2^64 = 18,446,744,073,709,551,616 on 64 bit implementations.   
+\<maxint\> = 2^32 = 4,294,967,296 on 32 bit implementations.   
+\<maxint\> = 2^64 = 18,446,744,073,709,551,616 on 64 bit implementations.   
 
 _nb. There is no random seed word, random numbers are seeded from a suitably entropic source on startup._
 
