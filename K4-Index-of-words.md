@@ -159,7 +159,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`random`](https://github.com/boredowl-public/K4/wiki/Word---random) | Generate a random number over the integer range available 
+|✓[`random`](https://github.com/boredowl-public/K4/wiki/Word---random) | Generate a random number over the integer range available 
 
 ### Time Keeping
 
