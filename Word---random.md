@@ -67,7 +67,7 @@ etc. To generate a random number between p and q (exclusive), try a word definit
 
 ### See also:
 
-[`impl` to find your implementation size]()
-[`store`]()
-[`fetch`]()
+[`impl` to find your implementation size]().   
+[`store`]().   
+[`fetch`]().   
 [ `do`]()   
