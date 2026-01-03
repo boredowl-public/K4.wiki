@@ -63,7 +63,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`f>`](https://github.com/boredowl-public/K4/wiki/Word---f(greater)) | floating point greater-than  
 |✓[`f<`](https://github.com/boredowl-public/K4/wiki/Word---f(less)) | floating point less-than 
 |✓[`feq`](https://github.com/boredowl-public/K4/wiki/Word---feq) | floating point equality 
-|[`fe`](https://github.com/boredowl-public/K4/wiki/Word---fe) | Load the floating point constant 'e' 
+|✓[`fe`](https://github.com/boredowl-public/K4/wiki/Word---fe) | Load the floating point constant 'e' 
 |[`fln`](https://github.com/boredowl-public/K4/wiki/Word---fln) | Take the floating point natural logarithm            
 |[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
 |[`ftan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point tangent function          
@@ -72,7 +72,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`fatan`](https://github.com/boredowl-public/K4/wiki/Word---fatan) | Floating point arctangent function          
 |[`facos`](https://github.com/boredowl-public/K4/wiki/Word---facos) | Floating point arccosine function 
 |[`fasin`](https://github.com/boredowl-public/K4/wiki/Word---fasin) | Floating point arcsine function          
-|[`fpi`](https://github.com/boredowl-public/K4/wiki/Word---fpi) | Load the floating point constant 'pi' 
+|✓[`fpi`](https://github.com/boredowl-public/K4/wiki/Word---fpi) | Load the floating point constant 'pi' 
 |✓[`f/`](https://github.com/boredowl-public/K4/wiki/Word---f(slash)) | Floating point division            
 |✓[`f*`](https://github.com/boredowl-public/K4/wiki/Word---f(star)) | Floating point multiplication            
 |✓[`f-`](https://github.com/boredowl-public/K4/wiki/Word---f(minus)) | Floating point subtraction            
