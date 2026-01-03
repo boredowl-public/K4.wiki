@@ -13,5 +13,5 @@ push floating point constant e
 
 ### See also:
 
-[fpi]()   
+[fpi](https://github.com/boredowl-public/K4/wiki/Word---fpi)   
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
