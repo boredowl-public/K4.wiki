@@ -24,3 +24,5 @@ In the second instance we use lookup to look itself up. Of course there is an an
 
 
 ### See also:
+
+[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack)
