@@ -27,4 +27,4 @@ Finally, using `''` we calculate the parameter address for that word which revea
 [`variable`](https://github.com/boredowl-public/K4/wiki/Word---variable)   
 [`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear)    
 [`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack)    
-[`lookup](https://github.com/boredowl-public/K4/wiki/Word---lookup)    
+[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup)    
