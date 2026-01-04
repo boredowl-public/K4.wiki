@@ -20,4 +20,7 @@ A new variable named 'range' is created. The value 100 is put on the stack. By i
 
 ### See also:
 
-`fetch` `store` `Strings` `''` `lookup`
+[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch)    
+[`store`](https://github.com/boredowl-public/K4/wiki/Word---store)     
+ `''` `lookup`
+`Strings`
