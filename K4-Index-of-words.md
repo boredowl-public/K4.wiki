@@ -181,7 +181,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Given a string at an address it is copied to the StringBuffer            
 |[`$!`](https://github.com/boredowl-public/K4/wiki/Word---$!) | Given a the address of a variable, the StringBuffer is copied into it            
 |[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) | Push the address of the StringBuffer            
-|[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
+|✓[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
 |[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Given an address, copy string to StringBuffer, bypassing address checking           
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
 |[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
