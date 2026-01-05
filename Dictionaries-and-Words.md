@@ -1,9 +1,15 @@
 # Words
+<img width="574" height="256" alt="rect1" src="https://github.com/user-attachments/assets/8089b3fe-9215-41b3-a25c-e126adc8cf96" />
 
 Words are a specific data structure in memory with the form:
 
-`+---+------------------------+---+`    
-`| N | (Identifier - N bytes) | F |`    
+`+-------------------+`    
+`| N                 |`    
+`| Identifier byte 1 |`     
+`|   byte 2          |`    
+`   ...               `
+`|   byte MAXILEN    |`
+`| 
 `+---+------------------------+---+`    
 
 ### In C/C++
