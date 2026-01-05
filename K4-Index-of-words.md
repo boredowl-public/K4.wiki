@@ -285,10 +285,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos            
 |[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
 |[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
-|[`-`](https://github.com/boredowl-public/K4/wiki/Word----) | Subtract tos        
+|✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract tos        
 |✓[`+`](https://github.com/boredowl-public/K4/wiki/Word---+) | Add tos          
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
-|[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
+|✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
