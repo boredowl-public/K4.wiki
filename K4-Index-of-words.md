@@ -230,7 +230,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`then`](https://github.com/boredowl-public/K4/wiki/Word---then) | Ends an if, ifnz, ifz word block          
 |[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz) | If the tos is not 0, executes code conditionally          
 |[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | If the tos is 0, executes code conditionally           
-|[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
+|✓[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |✓[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) | Convert numeric values to boolean          
 |[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Negate \\(binary ones complement\\)             
 |[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
