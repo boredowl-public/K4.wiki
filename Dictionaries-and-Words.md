@@ -6,6 +6,8 @@ Words are a specific data structure in memory with the form:
 `| N | (Identifier - N bytes) | F |`    
 `+---+------------------------+---+`    
 
+### In C/C++
+
 `#define MAXILEN 	14				// bytes for storing identifier (only this many chars in ident significant)`   
 
 `/*`   
