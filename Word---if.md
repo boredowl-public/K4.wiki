@@ -22,13 +22,10 @@ This word can only be compiled.
 `isn't five`      
 `>`      
 
-
-...
-
 ### See also:
 
-then
-else
-ifz
-ifnz
-=
+[`then`]()    
+[`else`]()    
+[`ifz`]()    
+[`ifnz`]()    
+[`=`]()    
