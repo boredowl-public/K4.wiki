@@ -26,7 +26,8 @@ Words are a specific data structure in memory with the form:
 `       union {`   
 `              int (*exec)(IDENT *x);            // code field`   
 `              struct Word *vroot;               // effective dictionary root when this is a vocab word`   
-`                                                // Dict.dictroot is set to this field when this vocab is selected`   
+`                                                // Dict.dictroot is set to this field when this vocab`
+`                                                // is selected`   
 `       };`    
 `       union {`   
 `              impl_t param;                     // at least one param`   
