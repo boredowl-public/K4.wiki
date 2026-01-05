@@ -9,6 +9,7 @@ Words are a specific data structure in memory with the form:
 `#define MAXILEN 	14				// bytes for storing identifier (only this many chars in ident significant)`   
 ``   
 `/*`   
+
 ` * Identifier structure, one byte length, MAXILEN bytes characters`   
 ` */`   
 `typedef struct Identifier {`   
