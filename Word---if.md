@@ -24,8 +24,8 @@ This word can only be compiled.
 
 ### See also:
 
-[`then`]()    
-[`else`]()    
-[`ifz`]()    
-[`ifnz`]()    
-[`=`]()    
+[`then`](https://github.com/boredowl-public/K4/wiki/Word---then)    
+[`else`](https://github.com/boredowl-public/K4/wiki/Word---else)    
+[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz)    
+[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz)       
+[`=`](https://github.com/boredowl-public/K4/wiki/Word---=)    
