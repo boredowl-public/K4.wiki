@@ -26,6 +26,16 @@ We enter 12345678 onto the stack and immediately print it.
 The string 'Hello world' is put in the StringBuffer and the address of the buffer is left on the stack.  
 `.` recognizes this as a string and prints it as one.
 
+Note that `.` does not include a new line after printing the value. We often use the word declaration:
+
+`: .r . 10 emit ;`   
+
+To provide that functionality:
+
+`>123 .r`   
+`123`   
+`>`   
+
 ### See also:
 
 [`..` - print tos without popping](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)).   
