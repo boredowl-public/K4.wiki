@@ -83,8 +83,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
 |✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
-| [`fdo`](https://github.com/boredowl-public/K4/wiki/Word-fdo) | Do loop with floating point index and increment 
-| [`floop`](https://github.com/boredowl-public/K4/wiki/Word-floop) | End of fdo block, specifying floating point increment 
+|✓[`fdo`](https://github.com/boredowl-public/K4/wiki/Word-fdo) | Do loop with floating point index and increment 
+|✓[`floop`](https://github.com/boredowl-public/K4/wiki/Word-floop) | End of fdo block, specifying floating point increment 
 
 ### Strings
 
