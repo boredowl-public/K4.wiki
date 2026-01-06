@@ -41,3 +41,4 @@ The example prints all the numbers steps from 0.0 to 4.0 in 0.25 increments:
 ### See Also
 
 [`floop`](https://github.com/boredowl-public/K4/wiki/Word-floop).   
+[`I`](https://github.com/boredowl-public/K4/wiki/Word---I).   
