@@ -15,4 +15,4 @@ The value 99 is incremented. When the tos is printed we see 100.
 
 ### See also:
 
-[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1--%28minus%29/_edit)
+[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1--%28minus%29)
