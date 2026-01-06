@@ -33,6 +33,11 @@ This word is intended to allow the vocabulary to be stored when the program requ
 `             bar::      0 words`  
 `foo>`  
 
+The example demonstrates the creation of two new vocabularies 'foo' and 'bar', these are listed with `vocabs`. Then we set the current vocab to 'foo', push that with `v>` and use `setvocab` to switch to `bar`. The `v<` operation then pulls 'foo' from the return stack and the system switches back to it.
+
 ### See Also:
 
-[`v<`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less))
+[`v<`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less))   
+[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab)   
+[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs)   
+[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab)   
