@@ -35,4 +35,4 @@ This word is intended to allow the vocabulary to be stored when the program requ
 
 ### See Also:
 
-[`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less))
+[`v<`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less))
