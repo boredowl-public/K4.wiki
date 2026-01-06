@@ -190,8 +190,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`>>n`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)n) | Shift tos right by a number           
 |[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift tos left by 1            
 |[`>>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)) | Shift tos right by 1            
-|[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-) | Decrement tos            
-|✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1+) | Increment tos            
+|[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement tos            
+|✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment tos            
 |[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Forget a word in the dictionary        
 |[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the address of the parameter field of word             
 |[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display n numbers at an address      
