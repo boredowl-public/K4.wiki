@@ -83,6 +83,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
 |✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
+|✓[`fdo`]() | Do loop with floating point index and increment 
+|✓[`floop`]() | End of fdo block, specifying floating point increment 
 
 ### Strings
 
@@ -202,7 +204,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
+|✓[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
 |[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Extend an existing word with a new value             
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
 |[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate c bytes after the most recently created word        
@@ -232,6 +234,11 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | If the tos is 0, executes code conditionally           
 |✓[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |✓[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) | Convert numeric values to boolean          
+
+### Boolean and Logical maniupulation
+  
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
 |[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Negate \\(binary ones complement\\)             
 |[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
 |[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
