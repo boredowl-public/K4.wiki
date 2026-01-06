@@ -1,16 +1,15 @@
 # allotable
 
-%description%
+Pushes the number of bytes free in the dictionary.
 
 ### Stack Notation
 
-`%stack%`
+` -> (bytes)`
 
 ### Example:
 
-`example`   
-
-
-...
+`>allotable .r`   
+`55264`   
+`>`   
 
 ### See also:
