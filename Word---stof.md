@@ -17,3 +17,5 @@
 `>`   
 
 ### See also:
+
+[`nan`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-nan).   
