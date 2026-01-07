@@ -302,7 +302,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
-|[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
+|✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
 
 
