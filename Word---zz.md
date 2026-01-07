@@ -1,16 +1,17 @@
 # zz
 
-%description%
+Push integer 0 to stack
 
 ### Stack Notation
 
-`%stack%`
+` -> 0`
 
 ### Example:
 
-`example`   
-
-
-...
+`>clear`   
+`>zz`   
+`>stack`   
+`0       [         0]=[0x00000000]`   
+`>`   
 
 ### See also:
