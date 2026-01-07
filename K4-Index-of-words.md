@@ -123,7 +123,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the block buffer          
 |[`blkcl`](https://github.com/boredowl-public/K4/wiki/Word---blkcl) | Close the currently opened block file         
 |[`blkcr`](https://github.com/boredowl-public/K4/wiki/Word---blkcr) | Create a block file         
-|[`blkop`](https://github.com/boredowl-public/K4/wiki/Word---blkop) | Given a string, open a block file 
+|[`blkop`](https://github.com/boredowl-public/K4/wiki/Word---blkop) | Given a string, open a block file   
+|✓[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-blksz) | Reports the size of the block buffer and the length of block lines    
 
 ### Interrupts
         
