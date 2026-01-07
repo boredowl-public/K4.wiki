@@ -67,6 +67,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`fe`](https://github.com/boredowl-public/K4/wiki/Word---fe) | Load the floating point constant 'e' 
 |[`fln`](https://github.com/boredowl-public/K4/wiki/Word---fln) | Take the floating point natural logarithm            
 |[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
+|✓[`fsqrt`](https://github.com/boredowl-public/K4/wiki/Word---fsqrt) | Floating point square root 
 |[`ftan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point tangent function          
 |[`fcos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point cosine function 
 |[`fsin`](https://github.com/boredowl-public/K4/wiki/Word---fsin) | Floating point sine function          
@@ -83,7 +84,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
 |✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
-|✓[`nan`]() | push true if top of stack is 'NaN'
+|✓[`nan`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-nan) | push true if top of stack is 'NaN'
 |✓[`fdo`](https://github.com/boredowl-public/K4/wiki/Word-fdo) | Do loop with floating point index and increment 
 |✓[`floop`](https://github.com/boredowl-public/K4/wiki/Word-floop) | End of fdo block, specifying floating point increment 
 
