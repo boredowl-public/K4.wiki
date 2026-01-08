@@ -1,16 +1,28 @@
 # fln
 
-<x> fln : push the natural log of x
+<x> fln : push the natural log of x. If x is
 
 ### Stack Notation
 
-`%stack%`
+`<float> -> <float>`
+
+_If the argument is 0, the result be -inf_
+_If the argument is <0, The result will be 'nan'
 
 ### Example:
 
-`example`   
-
-
-...
+`>0.0 fln fr`   
+`-inf`   
+`>0.00000001 fln fr`   
+`-18.4`   
+`>2.3 fln fr`   
+`0.833`   
+`>fe fln fr`   
+`1`   
+`>-1 fln fr`   
+`nan`   
+`>`   
 
 ### See also:
+
+[`nan`]()
