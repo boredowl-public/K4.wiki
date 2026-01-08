@@ -1,6 +1,6 @@
 # What are Strings?
 
-## What constitues a string
+## What constitutes a string
 
 The interpreter has a number of special cases that it uses to determine if an address points to a string:
 
