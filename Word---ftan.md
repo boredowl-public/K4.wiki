@@ -1,10 +1,10 @@
 # ftan
 
-<a> ftan : push the tangent of the double a
+<a> ftan : push the tangent of the float a
 
 ### Stack Notation
 
-`%stack%`
+`<a> -> <tan(a)>`
 
 ### Example:
 
