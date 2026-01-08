@@ -2,7 +2,7 @@
 
 This wiki provides an on-line reference for the K4 language and operating system
 
-##Meet K4
+## Meet K4
 
 K4 was born as a pure C++ implementation of a stack based language. We are developing K4 to run modest embedded hardware. We believe it provides us with:
 
