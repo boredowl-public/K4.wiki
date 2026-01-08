@@ -11,6 +11,8 @@ The interpreter has a number of special cases that it uses to determine if an ad
 * The `OutputBuffer` is treated as a string by default.
 * The `BlockBuffer` is treated as a string by default.
 
+[See System Buffers](https://github.com/boredowl-public/K4/wiki/System-Buffers).  
+
 ## The StringBuffer
 
 ## String Literals
