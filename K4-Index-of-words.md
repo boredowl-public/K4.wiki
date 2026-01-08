@@ -80,7 +80,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`f-`](https://github.com/boredowl-public/K4/wiki/Word---f(minus)) | Floating point subtraction            
 |✓[`f+`](https://github.com/boredowl-public/K4/wiki/Word---f+) | Floating point addition 
 |✓[`ftoi`](https://github.com/boredowl-public/K4/wiki/Word---ftoi) | Convert a float to an integer on stack            
-|[`itof`](https://github.com/boredowl-public/K4/wiki/Word---itof) | Convert an integer to a float on stack 
+|✓[`itof`](https://github.com/boredowl-public/K4/wiki/Word---itof) | Convert an integer to a float on stack 
 |✓[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
 |✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
