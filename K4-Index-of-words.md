@@ -66,7 +66,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`feq`](https://github.com/boredowl-public/K4/wiki/Word---feq) | floating point equality 
 |✓[`fe`](https://github.com/boredowl-public/K4/wiki/Word---fe) | Load the floating point constant 'e' 
 |✓[`fln`](https://github.com/boredowl-public/K4/wiki/Word---fln) | Take the floating point natural logarithm            
-|[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
+|✓[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
 |✓[`fsqrt`](https://github.com/boredowl-public/K4/wiki/Word---fsqrt) | Floating point square root 
 |[`ftan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point tangent function          
 |[`fcos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point cosine function 
