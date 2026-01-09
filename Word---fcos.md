@@ -4,13 +4,21 @@
 
 ### Stack Notation
 
-`%stack%`
+`<a> -> <cos(a)>`
+
+_All arguments to trigonometric functions in K4 are in radians_
 
 ### Example:
 
-`example`   
+`>0.0 fcos fr`   
+`1`   
+`>fpi 2.0 f/ fcos fr`    
+`6.12e-17`   
+`>fpi fcos fr`   
+`-1`   
+`>fpi 2.0 f* fcos fr`   
+`1`   
+`>`   
 
-
-...
 
 ### See also:
