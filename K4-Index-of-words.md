@@ -69,8 +69,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`fpow`](https://github.com/boredowl-public/K4/wiki/Word---fpow) | Floating point x^y 
 |✓[`fsqrt`](https://github.com/boredowl-public/K4/wiki/Word---fsqrt) | Floating point square root 
 |✓[`ftan`](https://github.com/boredowl-public/K4/wiki/Word---ftan) | Floating point tangent function          
-|[`fcos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point cosine function 
-|[`fsin`](https://github.com/boredowl-public/K4/wiki/Word---fsin) | Floating point sine function          
+|✓[`fcos`](https://github.com/boredowl-public/K4/wiki/Word---fcos) | Floating point cosine function 
+|✓[`fsin`](https://github.com/boredowl-public/K4/wiki/Word---fsin) | Floating point sine function          
 |[`fatan`](https://github.com/boredowl-public/K4/wiki/Word---fatan) | Floating point arctangent function          
 |[`facos`](https://github.com/boredowl-public/K4/wiki/Word---facos) | Floating point arccosine function 
 |[`fasin`](https://github.com/boredowl-public/K4/wiki/Word---fasin) | Floating point arcsine function          
