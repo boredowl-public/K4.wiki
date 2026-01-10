@@ -92,7 +92,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`&`](https://github.com/boredowl-public/K4/wiki/Word---&) | Special string operator. See Strings             
+|[`&`](https://github.com/boredowl-public/K4/wiki/Word---&) | Special string operator. See Strings   
+|[`slen`](https://github.com/boredowl-public/K4/wiki/Word---slen) | Push length of given string. If not string push 0                    
 |[`sreplace`](https://github.com/boredowl-public/K4/wiki/Word---sreplace) | Replace occurences of one string in another      
 |[`strip`](https://github.com/boredowl-public/K4/wiki/Word---strip) | Strip whitespace from a string 
 |[`stoi`](https://github.com/boredowl-public/K4/wiki/Word---stoi) | Parse a string to an integer          
@@ -174,13 +175,13 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time \\(seconds\\) 
 
-### Unclassified (Yet)
+### Memory referencing and Console I/O
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`red`](https://github.com/boredowl-public/K4/wiki/Word---red) | Output from . words is redirected to the OutputBuffer           
-|[`slen`](https://github.com/boredowl-public/K4/wiki/Word---slen) | Push length of given string. If not string push 0          
-|[`#>`](https://github.com/boredowl-public/K4/wiki/Word---#(greater)) | Push the address of the OutputBuffer            
+|[`#>`](https://github.com/boredowl-public/K4/wiki/Word---#(greater)) | Push the address of the OutputBuffer   
+|[`.#`]() | Format the OutputBuffer (leading/trailing characters, justification and width) and print         
 |[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Prints the command line history         
 |[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | The nth element in command history is put in StringBuffer          
 |[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Given a string at an address it is copied to the StringBuffer            
@@ -238,7 +239,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |✓[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) | Convert numeric values to boolean          
 
-### Boolean and Logical maniupulation
+### Boolean and Logical manipulation
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
