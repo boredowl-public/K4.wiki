@@ -13,7 +13,7 @@ Allows printing with '.' that interprets the OutputBuffer address as a string lo
 ### 1
 
 `>(* Print pi into the OutputBuffer using red *)`   
->red fpi 17 .f`   
+`>red fpi 17 .f`   
 `>(* Print the OutputBuffer using *> *) `   
 `>*> .`   
 `3.1415926535897931>`   
