@@ -18,4 +18,4 @@ Shows simply that the maximum string in the implementation is 128 characters (ma
 ### See also:
 
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
-[`blksz`]()
+[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-blksz)
