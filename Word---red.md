@@ -31,5 +31,5 @@ Redirect operations are used to capture output for sending to the Block buffers 
 
 ### See also:
 
-([System Buffers](https://github.com/boredowl-public/K4/wiki/System-Buffers).    
+[System Buffers](https://github.com/boredowl-public/K4/wiki/System-Buffers).    
 [`#>`](https://github.com/boredowl-public/K4/wiki/Word---#(greater)).   
