@@ -14,14 +14,55 @@ The output is normally printed. However `.#` obeys redirection, so the output ca
 
 ### Examples:
 
+### 1
+
 `>(* Print pi into the OutputBuffer using red *)`   
-`>red fpi 17 .f`   
+>red fpi 17 .f`   
 `>(* Print the OutputBuffer using *> *) `   
 `>*> .`   
+>(* Print the OutputBuffer formatted left filling with '+' *)`   
+>\+ 25 .*`   
+3.1415926535897931+++++++>` 
+
+### 2  
+
+>>(* Print pi into the OutputBuffer using red *)`   
+`>red fpi 17 .f`   
 `3.1415926535897931>`   
 `>(* Print the OutputBuffer in a 25 char field formatted right filling with '_' *)`   
 `>\_ -25 .*`   
 `_______3.1415926535897931>`   
+`>`   
+
+### 3
+
+`>(* Define a word to print a 0 padded decimal in a 4 char field on the right *)`   
+`>: p04r red .   `   
+`|       \0 -4 .*`   
+`|;`   
+`>3 p04r`   
+`0003>332 p04r`   
+`0332>1234 p04r`   
+`1234>12345 p04r`   
+`2345>`   
+
+_Notice in this example how 12345 is truncated. Also note that the character constant for '0' is represented as '\0' since '\' preceeds all single char constants as-is. This may seem confusing if you are used to octal constants in C such that '\0' is zero._
+
+### 4
+
+`>(* String Examples *)`   
+`>." Han Solo" constant Han`   
+`>Han .`   
+`Han Solo>`   
+`>Han red .`   
+`>(* Our hero is now in the OutputBuffer. Print him to the left of the`   
+`>   star field *)`   
+`>\* 25 .*`   
+`Han Solo*****************>`   
+`>`   
+`>(* or on the right ... *)`   
+`>\* -25 .*`   
+`*****************Han Solo>`   
 `>`   
 
 ### See also:
