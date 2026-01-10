@@ -2,6 +2,8 @@
 
 Reports the size of the StringBuffer, InputBuffer and OutputBuffer
 
+_Note that the BlockBuffer has a different size defined by the implementation_
+
 ### Stack Notation
 
 ` -> <Size>`
@@ -16,3 +18,4 @@ Shows simply that the maximum string in the implementation is 128 characters (ma
 ### See also:
 
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
+[`blksz`]()
