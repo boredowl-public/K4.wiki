@@ -20,4 +20,4 @@ Redirect operations are used to capture output for sending to the Block buffers 
 
 ### See also:
 
-[`#>`]([#>](https://github.com/boredowl-public/K4/wiki/Word---#(greater)).   
+[`#>`](https://github.com/boredowl-public/K4/wiki/Word---#(greater)).   
