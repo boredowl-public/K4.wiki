@@ -69,5 +69,5 @@ _Notice in this example how 12345 is truncated. Also note that the character con
 
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [`red` (redirection)](https://github.com/boredowl-public/K4/wiki/Word---red).   
-[`*>`] (OutputBuffer Address)]()
+[`*>` (OutputBuffer Address)](https://github.com/boredowl-public/K4/wiki/Word---*(greater))
 
