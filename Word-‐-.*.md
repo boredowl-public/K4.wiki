@@ -1,4 +1,4 @@
-# .# (dot-hash)
+# .* (dot-star)
 
 Prints the OutputBuffer given a field width, leading/trailing character and left/right justification. Used for formatted printing.
 
