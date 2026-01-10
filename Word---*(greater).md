@@ -23,5 +23,5 @@ Allows printing with '.' that interprets the OutputBuffer address as a string lo
 
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [`red` (redirection)](https://github.com/boredowl-public/K4/wiki/Word---red).   
-[`.*`] (Formatted Print)](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*)
+[`.*` (Formatted Print)](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*)
 
