@@ -179,9 +179,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`red`](https://github.com/boredowl-public/K4/wiki/Word---red) | Output from . words is redirected to the OutputBuffer           
-|[`*>`](https://github.com/boredowl-public/K4/wiki/Word---*(greater)) | Push the address of the OutputBuffer   
-|[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format the OutputBuffer (leading/trailing characters, justification and width) and print         
+|✓[`red`](https://github.com/boredowl-public/K4/wiki/Word---red) | Output from . words is redirected to the OutputBuffer           
+|✓[`*>`](https://github.com/boredowl-public/K4/wiki/Word---*(greater)) | Push the address of the OutputBuffer   
+|✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format the OutputBuffer (leading/trailing characters, justification and width) and print         
 |[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Prints the command line history         
 |[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | The nth element in command history is put in StringBuffer          
 |[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Given a string at an address it is copied to the StringBuffer            
