@@ -251,8 +251,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) | Integer comparison             
 |✓[`>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)) | Integer greater than             
 |✓[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
-|[`!c`](https://github.com/boredowl-public/K4/wiki/Word---!c) | Store a byte at address            
-|[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
+|✓[`!c`](https://github.com/boredowl-public/K4/wiki/Word---!c) | Store a byte at address            
+|✓[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
 |✓[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
 |✓[`store`](https://github.com/boredowl-public/K4/wiki/Word---store) | Store a number at address         
 |✓[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
