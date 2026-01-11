@@ -26,5 +26,5 @@ Copies a line from the K4 command history to the StringBuffer. This could then b
 
 ### See also:
 
-[$hist](https://github.com/boredowl-public/K4/wiki/Word---$hist).   
+[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist).   
 [`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer).   
