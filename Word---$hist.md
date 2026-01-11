@@ -1,10 +1,10 @@
 # $hist
 
-%description%
+Prints the history of K4 lines issued. History is printed with the oldest lines first, having the highest history index.
 
 ### Stack Notation
 
-`%stack%`
+` -> `
 
 ### Example:
 
@@ -40,6 +40,8 @@
 `  4| : htob 2 0 {`  
 `  3| } ;  2| } ;  1| blkpr`  
 `>`   
+
+_This is only a sample history from an arbitrary session`
 
 The number at the left of each line (before the `|` symbol) is the 'history index' and is used by the 'cmd$' word to copy that line of command history to the StringBuffer.
 
