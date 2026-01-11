@@ -43,7 +43,7 @@ Prints the history of K4 lines issued. History is printed with the oldest lines 
 
 _This is only a sample history from an arbitrary session_
 
-The number at the left of each line (before the `|` symbol) is the 'history index' and is used by the 'cmd$' word to copy that line of command history to the StringBuffer.
+The number at the left of each line (before the `|` symbol) is the 'history index' and is used by the `cmd$` word to copy that line of command history to the StringBuffer.
 
 ### See also:
 
