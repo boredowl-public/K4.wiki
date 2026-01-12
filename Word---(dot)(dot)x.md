@@ -23,5 +23,5 @@ _(No nett effect on stack)_
 ### See also:
 
 [`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) For plain printing.  
-[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x). For same effect popping stack.   
+[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x). For same effect popping stack.   
 [`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) For decimal equivalent.    
