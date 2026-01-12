@@ -20,6 +20,6 @@ Unlike `.` it does ot evaluate the tos to see if it is a String. The value is al
 
 ### See also:
 
-[`.`]()
-[`..x`]()
-[`.d`]()
+[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) For plain printing.  
+[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x). For same effect without popping stack.   
+[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) For decimal equivalent.    
