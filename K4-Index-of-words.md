@@ -287,10 +287,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 |[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
 |✓[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)            
 |[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number           
-|[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number           
+|✓[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number           
 |[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos            
 |[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
-|[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
+|✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
 |✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
 |[`%`](https://github.com/boredowl-public/K4/wiki/Word---%) | Modulo \\(remainder\\) tos         
 |[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos            
