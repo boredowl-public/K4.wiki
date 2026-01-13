@@ -12,7 +12,4 @@ The intention of nop is to be used as a placeholder for interrupt vectors when n
 
 `nop`   
 
-
-...
-
 ### See also:
