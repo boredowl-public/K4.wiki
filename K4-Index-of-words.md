@@ -130,6 +130,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-blksz) | Reports the size of the block buffer and the length of block lines    
 
 ### Interrupts
+
+See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) for an explanation of interrupts in K4 systems.
         
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
