@@ -297,10 +297,10 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
 |✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
 |✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
-|[`%`](https://github.com/boredowl-public/K4/wiki/Word---%) | Modulo \\(remainder\\) tos         
-|[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)%) | Quotient and remainder tos            
-|[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
-|[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
+|[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Modulo \\(remainder\\) tos         
+|[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)(percent)) | Quotient and remainder tos            
+|✓[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
+|✓[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
 |✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract tos        
 |✓[`+`](https://github.com/boredowl-public/K4/wiki/Word---+) | Add tos          
 |[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
