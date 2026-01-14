@@ -16,4 +16,4 @@ _-1 (0xfff..) (true) is pushed onto the stack. The word '.?' prints the top of t
 ### See Also
 
 [`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false)   
-[`.?](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark))   
+[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark))   
