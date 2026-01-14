@@ -10,11 +10,11 @@ _This word is indiscriminate. It will read from any address and consequently may
 
 ### Example:
 
-`>blk& type
->$> type
->." Hello!"
->type
-Hello!>`   
+`>blk& type`   
+`>$> type`   
+`>." Hello!"`   
+`>type`   
+`Hello!>`   
 
 In the first instance, the block buffer address is pushed and type is executed. The block buffer is empty (filled with 0) so nothing prints out.   
 
