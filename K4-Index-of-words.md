@@ -8,7 +8,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Dictionaries-and-Words).   
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
-[Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).   
+[Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).  
+[Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures).    
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).   
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
 ## Index of words:
@@ -17,10 +18,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|✓ [`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
-|✓ [`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
-|✓ [`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
-|✓ [`impl`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-impl) | push the number of bits in a number in this implementation    
+|✓[`false`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-false) | push false to stack  
+|✓[`true`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-true) | push true to stack  
+|✓[`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
+|✓[`impl`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-impl) | push the number of bits in a number in this implementation    
 
 ### Vocabularies, Execution and debug
 
@@ -218,6 +219,8 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 |[`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit) | Clear the return stack          
 
 ### Control Structures
+
+Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures) discussion for comprehensive information.
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
