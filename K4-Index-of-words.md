@@ -303,7 +303,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
 |✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract tos        
 |✓[`+`](https://github.com/boredowl-public/K4/wiki/Word--(plus)) | Add tos          
-|[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
+|✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
 |✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
