@@ -17,4 +17,10 @@ Values 5 and 10 are put on stack, `-` is executed and -5 is pushed. `.` then  pr
 
 ### See also:
 
-[`.` (print)](https://github.com/boredowl-public/K4/wiki/Word---(dot))
+[`.` (print)](https://github.com/boredowl-public/K4/wiki/Word---(dot))    
+[`+` add](https://github.com/boredowl-public/K4/wiki/Word---+)   
+[`-` subtract](https://github.com/boredowl-public/K4/wiki/Word----(minus)).   
+[`*` multiply](https://github.com/boredowl-public/K4/wiki/Word---(star)).   
+[`/` divide](https://github.com/boredowl-public/K4/wiki/Word---(slash)).   
+[`%` modulus](https://github.com/boredowl-public/K4/wiki/Word---%).   
+[`/%` divmod](https://github.com/boredowl-public/K4/wiki/Word---(slash)%).   
