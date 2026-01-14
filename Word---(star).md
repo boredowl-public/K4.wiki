@@ -15,7 +15,7 @@ The values 4 and 7 and placed on the stack, multiplied and the result 28 is prin
 
 ### See also:
 
-[`+` add](https://github.com/boredowl-public/K4/wiki/Word---+)   
+[`+` add](https://github.com/boredowl-public/K4/wiki/Word--(plus))   
 [`-` subtract](https://github.com/boredowl-public/K4/wiki/Word----(minus)).   
 [`*` multiply](https://github.com/boredowl-public/K4/wiki/Word---(star)).   
 [`/` divide](https://github.com/boredowl-public/K4/wiki/Word---(slash)).   
