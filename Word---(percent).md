@@ -28,7 +28,7 @@ See that:
 
 ### See also:
 
-[`+` add](https://github.com/boredowl-public/K4/wiki/Word---+)   
+[`+` add](https://github.com/boredowl-public/K4/wiki/Word--(plus))   
 [`-` subtract](https://github.com/boredowl-public/K4/wiki/Word----(minus)).   
 [`*` multiply](https://github.com/boredowl-public/K4/wiki/Word---(star)).   
 [`/` divide](https://github.com/boredowl-public/K4/wiki/Word---(slash)).   
