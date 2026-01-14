@@ -204,7 +204,7 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 |[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the address of the parameter field of word             
 |[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display n numbers at an address      
 |[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display n bytes in hexadecimal at an address       
-|[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) |           
+|[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
 
 ### Dictionary
 
