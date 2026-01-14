@@ -25,4 +25,4 @@ In the example, a simple word that prints `boo!` is created. It is attached to v
 
 ### See also:
 
-[`ienable`]([ienable](https://github.com/boredowl-public/K4/wiki/Word---ienable).   
+[`ienable`][ienable](https://github.com/boredowl-public/K4/wiki/Word---ienable).   
