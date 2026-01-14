@@ -247,7 +247,7 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 | -------------- | ---------------------------------------------------------- |
 |✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Negate \\(binary ones complement\\)             
 |✓[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
-|[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
+|✓[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
 |✓[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
 |✓[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and           
 |✓[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) | Integer comparison             
