@@ -1,16 +1,22 @@
 # ~
 
-%description%
+Bitwise negate top of stack.
 
 ### Stack Notation
 
-`%stack%`
+`<n> -> <~n>`
 
 ### Example:
 
-`example`   
-
-
-...
+`>0xaa55`   
+`>~ .x`   
+`0xffffffffffff55aa>`   
+`>0x1 ~ .x`   
+`0xfffffffffffffffe>`   
+`>0x1 ~ ~ .x`   
+`0x0000000000000001>`   
+`>`   
+`>0x1 ~ ~ .x`   
+`0x0000000000000001>`   
 
 ### See also:
