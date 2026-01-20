@@ -17,8 +17,8 @@ If the top of stack is false, the UNIX Epoch time in seconds is pushed onto the 
 
 ### See also:
 
-[UNIX Epoch Time (Wikipedia)](https://en.wikipedia.org/wiki/Unix_time)
+[Timekeeping in K4](https://github.com/boredowl-public/K4/wiki/Timekeeping-in-K4)   
+[UNIX Epoch Time (Wikipedia)](https://en.wikipedia.org/wiki/Unix_time)   
 [`now`](https://github.com/boredowl-public/K4/wiki/Word---now)   
 [`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec)   
 [`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch)   
-[Timekeeping in K4](https://github.com/boredowl-public/K4/wiki/Timekeeping-in-K4)   
