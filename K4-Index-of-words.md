@@ -176,8 +176,9 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
+|[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current time as a unix epoch time (in seconds or milliseconds)        
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
-|[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time \\(seconds\\) 
+|[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time in seconds for a time string
 
 ### Memory referencing and Console I/O
 
