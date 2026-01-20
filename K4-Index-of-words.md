@@ -174,6 +174,8 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 
 ### Time Keeping
 
+[Timekeeping in K4](https://github.com/boredowl-public/K4/wiki/Timekeeping-in-K4)
+
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current time as a unix epoch time (in seconds or milliseconds)        
