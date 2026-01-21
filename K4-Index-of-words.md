@@ -109,7 +109,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Frames
 
-[Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames)
+[Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames) are a powerful way to encapsulate code and isolate a section of the stack while you operate on it in a defined area. Inside a code frame, you can import arguments (stack values from outside the frame, operate on local values and return values when the frame exits.
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
