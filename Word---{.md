@@ -8,7 +8,7 @@ This is done by placing the "frame-pointer" at a location on the stack after the
 
 `<args> <locals> -> <new-stack-frame>`
 
-_The new stack frame is empty (ie trying to pop anything from the new frame is a stack underflow). The local variables exist on the stack
+_The new stack frame is empty (ie trying to pop anything from the new frame is a stack underflow). The local variables exist on the stack just before the new stack frame_
 
 ### Example:
 
