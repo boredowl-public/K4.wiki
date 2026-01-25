@@ -1,1 +1,0 @@
-K4 allows for variables to be written to persistent storage so that the retain their values between sessions.
