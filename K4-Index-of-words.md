@@ -52,6 +52,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Persistent Variables
 
+Persisted variables are described [here](https://github.com/boredowl-public/K4/wiki/Persistent-Variables).   
+
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`presume`](https://github.com/boredowl-public/K4/wiki/Word---presume) | Resume writing persistent values 
