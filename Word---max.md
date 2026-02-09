@@ -1,4 +1,4 @@
-# min
+# max
 
 Take the maximum of two values on top of stack and push result
 
