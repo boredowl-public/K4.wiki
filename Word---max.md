@@ -4,7 +4,7 @@ Take the maximum of two values on top of stack and push result
 
 ### Stack Notation
 
-`<p> <q> -> min(p,q)`
+`<p> <q> -> max(p,q)`
 
 ### Example:
 
