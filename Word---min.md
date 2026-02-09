@@ -19,4 +19,4 @@ Take the minimum of two values on top of stack and push result
 
 ### See also:
 
-[`max` max](https://github.com/boredowl-public/K4/wiki/Word---max)   
+[`max`](https://github.com/boredowl-public/K4/wiki/Word---max)   
