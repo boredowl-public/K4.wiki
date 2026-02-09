@@ -307,6 +307,8 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
 |✓[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Modulo \\(remainder\\) tos         
 |✓[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)(percent)) | Quotient and remainder tos            
+|✓[min](https://github.com/boredowl-public/K4/wiki/Word---min)  | Minimum of two values on tos
+|✓[max](https://github.com/boredowl-public/K4/wiki/Word---max)  | Maximum of two values on tos
 |✓[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
 |✓[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
 |✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract tos        
