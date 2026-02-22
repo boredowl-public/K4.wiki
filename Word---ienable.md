@@ -23,4 +23,4 @@ In the example, a simple word that prints `boo!` is created. It is attached to v
 
 ### See also:
 
-[vector](https://github.com/boredowl-public/K4/wiki/Word---vector).   
+[`vector`](https://github.com/boredowl-public/K4/wiki/Word---vector).   
