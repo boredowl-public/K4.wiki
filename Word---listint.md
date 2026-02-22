@@ -25,4 +25,5 @@ At each stage we use `listint` to show the interrupt table. For the sake of clar
 
 ### See also:
 
+[`vector`](https://github.com/boredowl-public/K4/wiki/Word---vector).   
 [`ienable`](https://github.com/boredowl-public/K4/wiki/Word---ienable).   
