@@ -144,7 +144,7 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 |✓[`interrupt`](https://github.com/boredowl-public/K4/wiki/Word---interrupt) | Fire an interrupt for given vector     
 |✓[`ienable`](https://github.com/boredowl-public/K4/wiki/Word---ienable) | Enable/Disable interrupts for a specific vector       
 |✓[`vector`](https://github.com/boredowl-public/K4/wiki/Word---vector) | Direct a specific vector to run a word      
-| [`listint`](https://github.com/boredowl-public/K4/wiki/Word---listint | List all vectored interrupts      
+| [`listint`](https://github.com/boredowl-public/K4/wiki/Word---listint) | List all vectored interrupts      
 |✓[`nop`](https://github.com/boredowl-public/K4/wiki/Word---nop) | No-operation word 
 
 ### Variables
