@@ -1,17 +1,20 @@
 # 1+
 
-`1+` - Increment the value on top of stack.
+`1+` - Given a variable address, increment it and push the stack. The variable is modified.
 
 ### Stack Notation
 
-`n1 -> n1+1`
+`n1 -> *n1+1` (the value of n1 is incremented, stored and pushed)
 
 ### Example:
 
-`>99 1+ .`   
-`100>`     
+`variable i`
+`0 i store`   
+`i 1+ .`      
+`1>i 1+ .`     
+`2>`   
 
-The value 99 is incremented. When the tos is printed we see 100.
+The value of i is incremented. When the tos is printed we see the incremented value.
 
 ### See also:
 
