@@ -18,4 +18,4 @@
 
 ### See also:
 
-[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)).   
+[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) - Push the address of the StringBuffer.   
