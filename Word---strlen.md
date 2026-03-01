@@ -4,13 +4,16 @@
 
 ### Stack Notation
 
-`%stack%`
+`<string> -> <n>`
 
 ### Example:
 
-`example`   
-
-
-...
+`>." 123456789"`   
+`>$> strlen .`   
+`9>`   
+`>." 1234567890"`       
+`>$> strlen .`   
+`10>`   
+`>`   
 
 ### See also:
