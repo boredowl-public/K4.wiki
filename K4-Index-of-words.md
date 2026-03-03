@@ -128,12 +128,13 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |[`blkwr`](https://github.com/boredowl-public/K4/wiki/Word---blkwr) | Write the block buffer to a given block         
-|[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read the block buffer from a given block         
+|[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read (and optionally execute) the block buffer from a given block         
 |[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the block buffer          
 |[`blkcl`](https://github.com/boredowl-public/K4/wiki/Word---blkcl) | Close the currently opened block file         
 |[`blkcr`](https://github.com/boredowl-public/K4/wiki/Word---blkcr) | Create a block file         
 |[`blkop`](https://github.com/boredowl-public/K4/wiki/Word---blkop) | Given a string, open a block file   
-|✓[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-blksz) | Reports the size of the block buffer and the length of block lines    
+|✓[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-blksz) | Reports the size of the block buffer and the length of block lines   
+| [`blkx`](https://github.com/boredowl-public/K4/wiki/Word---blkx | Executes the text in the block buffer
 
 ### Interrupts
 
