@@ -134,7 +134,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |[`blkcr`](https://github.com/boredowl-public/K4/wiki/Word---blkcr) | Create a block file         
 |[`blkop`](https://github.com/boredowl-public/K4/wiki/Word---blkop) | Given a string, open a block file   
 |✓[`blksz`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-blksz) | Reports the size of the block buffer and the length of block lines   
-| [`blkx`](https://github.com/boredowl-public/K4/wiki/Word---blkx | Executes the text in the block buffer
+| [`blkx`](https://github.com/boredowl-public/K4/wiki/Word---blkx) | Executes the text in the block buffer
 
 ### Interrupts
 
