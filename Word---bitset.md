@@ -20,5 +20,5 @@
 
 ### See also:
 
-[`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr)
+[`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr)   
 [`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl)
