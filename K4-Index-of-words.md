@@ -262,7 +262,10 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
 |✓[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
 |✓[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
-|✓[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and           
+|✓[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and      
+| [`bit+`](https://github.com/boredowl-public/K4/wiki/Word---bitset) | Set the nth bit on tos     
+| [`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr) | Clear the nth bit on tos     
+| [`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl) | Toggle the nth bit on tos    
 |✓[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) | Integer comparison             
 |✓[`>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)) | Integer greater than             
 |✓[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
