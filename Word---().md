@@ -5,7 +5,7 @@
 
 ### Stack Notation
 
-`%stack%`
+`n -> argument-n`
 
 ### Example:
 
