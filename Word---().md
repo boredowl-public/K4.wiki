@@ -23,3 +23,6 @@ This example shows a frame declaration in a word `g`. This frame has one argumen
 The second example shows how two arguments are handled. Note that the first argument (`1 ()`) is the left most argument (lowest on calling stack).
 
 ### See also:
+
+[Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).    
+[`{` - Start code frame](https://github.com/boredowl-public/K4/wiki/Word---%7B).    
