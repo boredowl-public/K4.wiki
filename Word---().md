@@ -16,7 +16,10 @@
 
 This example shows a frame declaration in a word `g`. This frame has one argument and it is loaded to the frame with `1 ()`. (Frame arguments are numbered from 1 upward). The word then prints the argument as a floating point number (using the co-declared f4 word). 
 
+`>: h 2 0 { 1 () f4 space 2 () f4 } ;`   
+`>1.1 2.2 h`   
+`2.2 1.1>`   
 
-...
+The second example shows how two arguments are handled. Note that the first argument (`1 ()`) is the left most argument (lowest on calling stack).
 
 ### See also:
