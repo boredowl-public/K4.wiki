@@ -127,7 +127,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`blkwr`](https://github.com/boredowl-public/K4/wiki/Word---blkwr) | Write the block buffer to a given block         
+|✓[`blkwr`](https://github.com/boredowl-public/K4/wiki/Word---blkwr) | Write the block buffer to a given block         
 |[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read (and optionally execute) the block buffer from a given block         
 |[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the block buffer          
 |[`blkcl`](https://github.com/boredowl-public/K4/wiki/Word---blkcl) | Close the currently opened block file         
