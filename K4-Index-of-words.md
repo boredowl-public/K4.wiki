@@ -108,7 +108,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word---strcmpx) | Compare two strings exactly 
 |[`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp) | Compare two strings ignoring case        
 |✓[`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen) | Push the length of the string. If not string, throw error 
-|✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Push the length of the string. If not string, throw error 
+|✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console. No buffering.   
 
 ### Frames
 
