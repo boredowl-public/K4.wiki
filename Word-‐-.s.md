@@ -12,6 +12,6 @@ The main advantage of '.s' is that it prints strings of any length. The OutputBu
 
 ### Example:
 
-`$> .s` - prints the StringBuffer direct to console
+`$> .s` - prints the StringBuffer direct to console.    
 `blk& .s` - prints the block buffer direct to console.
 
