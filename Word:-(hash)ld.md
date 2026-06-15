@@ -21,3 +21,4 @@ This example shows a frame declaration in a word `g`. This frame has one argumen
 
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).    
 [`{` - Start code frame](https://github.com/boredowl-public/K4/wiki/Word---%7B).    
+[`#st` - Store a local variable](https://github.com/boredowl-public/K4/wiki/Word:-(hash)st).  
