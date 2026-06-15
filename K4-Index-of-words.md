@@ -119,8 +119,8 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 | [`{`](https://github.com/boredowl-public/K4/wiki/Word---{) | Start a code frame 
 | [`}`](https://github.com/boredowl-public/K4/wiki/Word---}) | Close a code frame 
 | [`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)}) | Close a code frame, returning values           
-| [`#st`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)st) | Store the tos to a frame local variable           
-| [`#ld`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)ld) | Load a frame local variable to the tos 
+|✓[`#st`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)st) | Store the tos to a frame local variable           
+|✓[`#ld`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)ld) | Load a frame local variable to the tos 
 |✓[`()`](https://github.com/boredowl-public/K4/wiki/Word---()) | Load a frame argument to the tos            
 | [`{?`](https://github.com/boredowl-public/K4/wiki/Word---{(question_mark)) | like 'stack' but for current frame  
 
