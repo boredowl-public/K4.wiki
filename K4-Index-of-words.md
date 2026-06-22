@@ -204,8 +204,8 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 |✓[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
 |[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Given an address, copy string to StringBuffer, bypassing address checking           
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
-|[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
-|[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
+|✓[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
+|✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
 |[`<<n`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)n) | Shift tos left by a number           
 |[`>>n`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)n) | Shift tos right by a number           
 |[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift tos left by 1            
