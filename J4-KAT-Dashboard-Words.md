@@ -22,4 +22,10 @@ KAT allows you to make as many dashboards as you need, they just have to have un
 
 A widget is an object that is drawn into a dashboard cell. This object displays data in some form. Every time you create a widget it is given a name and that name becomes a word in the J4 dictionary.
 
-J4 has a catalog of widgets that you can choose from. 
+J4 has a catalog of widgets that you can choose from:    
+
+* DIGITS - "SevenSegment" style display with arbitrary digits and moveable decimal place
+* GAUGE - A "Gauge" style display (like a car speedometer) with variable scale
+* OGRAPH - An "Oscillograph" that displays a trace joining points in time as they arrive. Variable scale and time frame. The time window varies from now to a specified number of seconds in the past. Up to seven traces in different colours on one scale.
+* PLOT2D - The "Plot2D" Widget plots a dependent variable against an independent one. Up to seven separate plots on one scale with variable x and y scale ranges. It can display a point cloud or points joined by lines
+
