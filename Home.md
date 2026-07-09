@@ -1,6 +1,12 @@
 # Welcome to the K4 wiki!
 
-This wiki provides an on-line reference for the K4 language and operating system
+This wiki provides an on-line reference for the K4 language. 
+
+K4 is used as the operating system control language for EDDIE hardware that uses the K4/RT operating system. 
+
+You would use the KAT application terminal to communicate with this hardware and execute K4 words remotely. KAT also allows you to embed the words that you develop in flash on the EDDIE device by editing and downloading blocks of code.
+
+The J4 system is an offshoot of K4 that uses the same concepts, but it is tailored for automating the KAT terminal and building dashboards. Its technical reference can be found [here](https://github.com/boredowl-public/K4/wiki/J4-Language-Reference).
 
 ## Meet K4
 
