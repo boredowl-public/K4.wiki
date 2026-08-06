@@ -149,6 +149,18 @@ See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) f
 |✓[`listint`](https://github.com/boredowl-public/K4/wiki/Word---listint) | List all vectored interrupts      
 |✓[`nop`](https://github.com/boredowl-public/K4/wiki/Word---nop) | No-operation word 
 
+### Signals
+
+See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet formats, mailbox behaviour and examples.
+
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+|[`signal`](https://github.com/boredowl-public/K4/wiki/Word---signal) | Broadcast an application signal
+|[`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) | Send an application signal to a logical address
+|[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) | Report whether an application signal is pending
+|[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Peek at the oldest application signal without consuming it
+|[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal-(minus)) | Consume the application signal most recently returned by `signal@`
+
 ### Variables
 
 | Word | Function |
@@ -326,5 +338,4 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
-
 
