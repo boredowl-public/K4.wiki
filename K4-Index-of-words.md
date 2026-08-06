@@ -159,7 +159,7 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |[`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) | Send an application signal to a logical address
 |[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) | Report whether an application signal is pending
 |[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Peek at the oldest application signal without consuming it
-|[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal-(minus)) | Consume the application signal most recently returned by `signal@`
+|[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90(minus)) | Consume the application signal most recently returned by `signal@`
 
 ### Variables
 
@@ -338,4 +338,3 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
-
