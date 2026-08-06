@@ -155,11 +155,11 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`signal`](https://github.com/boredowl-public/K4/wiki/Word---signal) | Broadcast an application signal
-|[`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) | Send an application signal to a logical address
-|[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) | Report whether an application signal is pending
-|[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Peek at the oldest application signal without consuming it
-|[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90(minus)) | Consume the application signal most recently returned by `signal@`
+|✓[`signal`](https://github.com/boredowl-public/K4/wiki/Word---signal) | Broadcast an application signal
+|✓[`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) | Send an application signal to a logical address
+|✓[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) | Report whether an application signal is pending
+|✓[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Peek at the oldest application signal without consuming it
+|✓[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90%28minus%29) | Consume the application signal most recently returned by `signal@`
 
 ### Variables
 
