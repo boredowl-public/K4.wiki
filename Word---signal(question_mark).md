@@ -10,4 +10,4 @@ The returned value is true when at least one application signal is pending. This
 
 ### See also
 
-[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@), [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal-(minus)), [Signals](https://github.com/boredowl-public/K4/wiki/Signals).
+[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@), [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90(minus)), [Signals](https://github.com/boredowl-public/K4/wiki/Signals).
