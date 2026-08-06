@@ -21,4 +21,4 @@ It is an error to call `signal@` when the mailbox is empty.
 
 ### See also
 
-[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)), [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal-(minus)), [Signals](https://github.com/boredowl-public/K4/wiki/Signals).
+[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)), [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90(minus)), [Signals](https://github.com/boredowl-public/K4/wiki/Signals).
