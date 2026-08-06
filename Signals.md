@@ -37,4 +37,4 @@ If more signals are queued after `signal-`, the application-signal interrupt is 
 * [`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) — send an application signal to a logical address.
 * [`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) — test whether a signal is pending.
 * [`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) — peek at the oldest signal.
-* [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal-(minus)) — consume the oldest signal.
+* [`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90(minus)) — consume the oldest signal.
