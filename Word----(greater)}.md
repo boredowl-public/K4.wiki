@@ -1,29 +1,28 @@
 # ->}
 
-Close the current K4 frame and return a value to its caller. Place the result on the working stack, push a result count of 1, then execute `->}`. The word protects the result, removes the frame and its arguments, then restores the result to the caller's stack.
+Close the current K4 frame and return values to its caller. Place the results on the working stack, push the result count, then execute `->}`. The word protects the selected values, removes the frame and its arguments, then restores the results to the caller's stack in their original order.
 
 An active frame is required.
 
 ### Stack Notation
 
-`( result 1 -- result )`
+`( result-1 ... result-n n -- result-1 ... result-n )`
 
 The stack on the right is the restored caller's stack, above any values that predated the frame call.
 
 ### Example
 
 ```k4
-: doubled 1 0 {
-    1 () 2 *
-    1 ->}
+: bounds 1 0 {
+    1 () 1 -
+    1 () 1 +
+    2 ->}
 ;
 
-10 doubled
+10 bounds
 ```
 
-The call returns `20`.
-
-The interface accepts a result count and is intended to support multiple results. In the current POSIX source, counts greater than 1 cause a runtime failure. Until that implementation fault is corrected, use a count of 1.
+The call returns `9 11` in that order.
 
 ### See also
 
