@@ -83,18 +83,17 @@ After `doubled`, the caller has `14` on its stack.
 
 The closing `}` leaves no result for the caller.
 
-To return a value, place it on the frame's working stack, push a result count of 1, then use `->}`:
+To return values, place them on the frame's working stack, push the number of results, then use `->}`:
 
 ```k4
-: doubled 1 0 {
-    1 () 2 *
-    1 ->}
+: bounds 1 0 {
+    1 () 1 -
+    1 () 1 +
+    2 ->}
 ;
 ```
 
-`10 doubled` returns `20`. `->}` temporarily protects the result, closes the frame, and restores it to the caller's stack.
-
-The `->}` interface accepts a result count and is intended to support more than one result. In the current POSIX source, however, counts greater than 1 cause a runtime failure. Until that implementation fault is corrected, return one value per frame.
+`10 bounds` returns `9 11` in that order. `->}` temporarily protects the selected values, closes the frame, and restores them to the caller's stack in their original order.
 
 ## Inspecting a frame
 
