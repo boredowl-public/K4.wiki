@@ -7,6 +7,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Dictionaries-and-Words).   
+[Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies).
 [Defining new words](https://github.com/boredowl-public/K4/wiki/Creating-New-Words).  
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).  
@@ -26,17 +27,19 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ### Vocabularies, Execution and debug
 
+See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for namespace, lookup, qualification and vocabulary-switching rules.
+
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |✓[`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)        | list all the words in the current vocabulary  
-|✓[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab) | Push the root address of a named vocabulary        
+|✓[`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab) | Find a vocabulary by a name held in a string
 |✓[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs) | Print a list of the vocabularies in the system        
 |✓[`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab) | Given a string set the named vocabulary as default       
 |✓[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab) | Given a token, set the vocabulary as default      
 |✓[`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab) | Create a vocabulary given a string for its name        
 |✓[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab) | Create a vocabulary given a token for its name   
-|✓[`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater)) | Push the current vocabulary to the stack   
-|✓[`<v`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less)) | Pop the current vocabulary from the stack   
+|✓[`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater)) | Push the current vocabulary address to the data stack
+|✓[`<v`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less)) | Select the vocabulary whose address is on the data stack
 |✓[`include`](https://github.com/boredowl-public/K4/wiki/Word---include) | Execute words from a file       
 |✓[`execbuffer`](https://github.com/boredowl-public/K4/wiki/Word---execbuffer) | Execute words from a string    
              
