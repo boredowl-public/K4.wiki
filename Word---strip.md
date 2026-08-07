@@ -1,16 +1,22 @@
 # strip
 
-<s1> <s2> strip : removes whitespace from the beginning and end of <s1> and places the result in <s2>. Whitespace is ‘ ‘, ‘\t’, ‘\r’, ‘\n’
+Remove leading and trailing whitespace from `source` and copy the result to `destination`. K4 treats space, tab, carriage return and newline as whitespace. Source and destination may be the same address.
+
+The destination must have enough writable space for the result and terminating null.
 
 ### Stack Notation
 
-`%stack%`
+`( source destination -- )`
 
-### Example:
+### Example
 
-`example`   
+```k4
+."   K4 language   " dup strip
+$> .s
+```
 
+Because the two addresses are identical, the string is stripped in place. The example prints `K4 language`.
 
-...
+### See also
 
-### See also:
+[`String Handling`](https://github.com/boredowl-public/K4/wiki/String-Handling), [`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen), [`strcpy`](https://github.com/boredowl-public/K4/wiki/Word---strcpy)
