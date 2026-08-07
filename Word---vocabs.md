@@ -1,19 +1,26 @@
 # vocabs
 
-`vocabs`
+Print all vocabularies in creation order. Each line contains the vocabulary name, its number of words, and an indicator when it is current.
 
 ### Stack Notation
 
-n/a
+`( -- )`
 
-### Example:
+### Example
 
-`>vocab settings`  
-`>vocabs`  
-`               _::    194 words  (current)`  
-`        settings::      0 words`  
-`>`     
+```forth
+vocab settings
+setvocab settings
+vocabs
+```
 
-Example creates a new vocabulary called 'settings', `vocabs` word lists the default '_' and 'settings' vocabularies. 
+Example output:
 
-### See also:
+```text
+             _::    194 words
+      settings::      0 words    (current)
+```
+
+### See also
+
+[`Vocabularies`](https://github.com/boredowl-public/K4/wiki/Vocabularies), [`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab), [`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab), [`words`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-words)
