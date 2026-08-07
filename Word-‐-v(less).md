@@ -1,43 +1,24 @@
 # <v
 
-Pop the current vocabulary root from the stack.   
-This word is intended to allow the vocabulary to be restored from stack or storage when the program requires. 
+Consume a vocabulary object address from the data stack and make that vocabulary current. The address can come from `v>` or `?vocab`.
 
 ### Stack Notation
 
-`<vocab-root> ->`
+`( vocabulary-address -- )`
 
-### Example:
+### Example
 
-`>vocab foo`  
-`>vocab bar`  
-`>vocabs`  
-`               _::    204 words  (current)`  
-`             foo::      0 words`  
-`             bar::      0 words`  
-`>setvocab foo`  
-`foo>v>    # -- save the vocab foo on stack here`  
-`foo>vocabs`     
-`               _::    204 words`  
-`             foo::      0 words  (current)`  
-`             bar::      0 words`  
-`foo>setvocab bar`  
-`bar>vocabs`  
-`               _::    204 words`  
-`             foo::      0 words`  
-`             bar::      0 words  (current)`  
-`bar><v    # -- restore the vocab foo from stack here`  
-`foo>vocabs`  
-`               _::    204 words`  
-`             foo::      0 words  (current)`  
-`             bar::      0 words`  
-`foo>`  
+```forth
+vocab foo
+vocab bar
+setvocab foo
+v>
+setvocab bar
+<v
+```
 
-The example demonstrates the creation of two new vocabularies 'foo' and 'bar', these are listed with `vocabs`. Then we set the current vocab to 'foo', push that with `v>` and use `setvocab` to switch to `bar`. The `v<` operation then pulls 'foo' from the return stack and the system switches back to it.
+After `<v`, `foo` is current again. If the stack value does not identify a vocabulary, K4 reports `stack value is not a vocabulary`.
 
-### See Also:
+### See also
 
-[`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater))   
-[`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab)   
-[`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs)   
-[`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab)   
+[`Vocabularies`](https://github.com/boredowl-public/K4/wiki/Vocabularies), [`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater)), [`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab), [`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab)
