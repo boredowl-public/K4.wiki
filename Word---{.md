@@ -1,20 +1,28 @@
 # {
 
-`<args> <locals> {` - Creates a frame with <args> arguments and <locals> local variables. Args are on the stack before the frame is created. Locals are added to the stack when the frame is created.
+Open a K4 frame. The top two values specify the number of arguments and locals. `{` consumes those counts, protects the argument values below the new frame boundary, and reserves the requested local slots.
 
-This is done by placing the "frame-pointer" at a location on the stack after the argument values and the local values.
+Argument 1 is the most recently pushed, rightmost argument. Locals are numbered from 1 and should be initialised with `#st` before use.
 
 ### Stack Notation
 
-`<args> <locals> -> <new-stack-frame>`
+`( arguments number-of-arguments number-of-locals -- )`
 
-_The new stack frame is empty (ie trying to pop anything from the new frame is a stack underflow). The local variables exist on the stack just before the new stack frame_
+Execution continues with an empty protected working stack inside the frame.
 
-### Example:
+### Example
 
-`example`   
+```k4
+: difference 2 0 {
+    2 () 1 () -
+    1 ->}
+;
 
+10 3 difference
+```
 
-...
+The call returns `7`: argument 1 is `3`, and argument 2 is `10`.
 
-### See also:
+### See also
+
+[`K4 Frames`](https://github.com/boredowl-public/K4/wiki/K4-Frames), [`}`](https://github.com/boredowl-public/K4/wiki/Word---%7D), [`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)%7D), [`()`](https://github.com/boredowl-public/K4/wiki/Word---())
