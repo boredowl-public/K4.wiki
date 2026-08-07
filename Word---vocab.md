@@ -1,22 +1,27 @@
 # vocab
 
-`vocab <v>` - Creates a new vocabulary named by v
+Create a new vocabulary using the next token as its name. The new vocabulary is initially empty and is not selected automatically. Vocabulary names cannot be redefined.
 
 ### Stack Notation
 
-(n/a)
+`( -- )`
 
-### Example:
+### Example
 
-`>vocab settings`  
-`>vocabs`  
-`               _::    194 words  (current)`  
-`        settings::      0 words`  
-`>`     
+```forth
+vocab settings
+vocabs
+```
 
+Example output:
 
-Example creates a new vocabulary called 'settings', vocabs word lists the default '_' and 'settings' vocabularies.
+```text
+             _::    194 words    (current)
+      settings::      0 words
+```
 
+Use `setvocab settings` to make the new vocabulary current.
 
+### See also
 
-### See also:
+[`Vocabularies`](https://github.com/boredowl-public/K4/wiki/Vocabularies), [`$vocab`](https://github.com/boredowl-public/K4/wiki/Word---$vocab), [`setvocab`](https://github.com/boredowl-public/K4/wiki/Word---setvocab), [`vocabs`](https://github.com/boredowl-public/K4/wiki/Word---vocabs)
