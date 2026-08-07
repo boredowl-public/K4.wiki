@@ -1,22 +1,28 @@
 # stoi
 
-<s> stoi : attempts to parse <s> as a number (including hex‘0x’ prefixed number). If it is successful the tos will be true and the next element will be the number value. If it cannot parse a number the top of stack is false. Can be used with an if statement:
-			>: testint stoi if .x else \! emit then ;
-			>.” 0x123” testint
-			0x123>
-			>.” Ants” testint
-			!>
+Parse a string as a K4 integer token. Decimal values may begin with `+` or `-`; a value beginning with `0x` is hexadecimal.
 
+On success, `stoi` pushes the integer followed by `true`. On failure it pushes only `false`. This makes the success flag immediately usable by a conditional.
 
 ### Stack Notation
 
-`%stack%`
+Success: `( string-address -- value true )`
 
-### Example:
+Failure: `( string-address -- false )`
 
-`example`   
+### Example
 
+```k4
+." 0x123" stoi
+if
+    .x
+else
+    ." invalid number" .s
+then
+```
 
-...
+The example prints `0x123`.
 
-### See also:
+### See also
+
+[`String Handling`](https://github.com/boredowl-public/K4/wiki/String-Handling), [`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof), [`if`](https://github.com/boredowl-public/K4/wiki/Word---if), [`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x)
