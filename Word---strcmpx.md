@@ -1,24 +1,25 @@
 # strcmpx
 
-<s1> <s2> strcmpx
-		if s1 == s2, push 0
-		if s1 < s2, push -1
-		if s1 > s2, push +1
-		Note that .” A” .” B” strcmp results in 0, since both of the
-		strings are in the StringBuffer, and in fact the comparison
-		is .“ B” == .” B”. Use a string literal (one compiled string
-		in at least one argument)
+Compare two strings using case-sensitive character values.
 
+The intended result is `-1` when `left` is less than `right`, zero when they are equal, and `1` when `left` is greater than `right`.
 
 ### Stack Notation
 
-`%stack%`
+`( left right -- -1 | 0 | 1 )`
 
-### Example:
+### Example
 
-`example`   
+```k4
+: compare-exact ." Alpha" ." alpha" strcmpx . ;
+```
 
+Use compiled string literals, variables or separate buffers when supplying two operands. Entering two interactive `."` strings consecutively reuses `StringBuffer`, so both stack addresses would refer to the second string.
 
-...
+### Current-source note
 
-### See also:
+The current comparison helper tests `left < right` twice and never tests `left > right`. Consequently, some greater-than comparisons of equal-length strings incorrectly return zero. The `1` result above is the contract stated by the source comments and requires that branch to be corrected.
+
+### See also
+
+[`String Handling`](https://github.com/boredowl-public/K4/wiki/String-Handling), [`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp), [`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen)
