@@ -1,22 +1,25 @@
 # $vocab
 
-`<string-v> vocab` - Creates a new vocabulary named by the string v
+Create a vocabulary whose name is supplied as a string address. The new vocabulary is initially empty and is not selected automatically. Vocabulary names cannot be redefined.
 
 ### Stack Notation
 
-v ->
+`( string-address -- )`
 
-### Example:
+### Example
 
-`>." settings" $vocab`  
-`>vocabs`  
-`               _::    194 words  (current)`  
-`        settings::      0 words`  
-`>`     
+```forth
+." settings" $vocab
+vocabs
+```
 
+Example output:
 
-Example creates a new vocabulary called 'settings', vocabs word lists the default '_' and 'settings' vocabularies.
+```text
+             _::    194 words    (current)
+      settings::      0 words
+```
 
+### See also
 
-
-### See also:
+[`Vocabularies`](https://github.com/boredowl-public/K4/wiki/Vocabularies), [`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab), [`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab), [`?vocab`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)vocab)
