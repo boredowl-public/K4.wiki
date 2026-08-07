@@ -119,13 +119,13 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-| [`{`](https://github.com/boredowl-public/K4/wiki/Word---{) | Start a code frame 
-| [`}`](https://github.com/boredowl-public/K4/wiki/Word---}) | Close a code frame 
-| [`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)}) | Close a code frame, returning values           
+|✓[`{`](https://github.com/boredowl-public/K4/wiki/Word---{) | Open a K4 frame with declared arguments and locals
+|✓[`}`](https://github.com/boredowl-public/K4/wiki/Word---}) | Close a K4 frame and discard its contents
+|✓[`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)}) | Close a K4 frame and return selected values
 |✓[`#st`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)st) | Store the tos to a frame local variable           
 |✓[`#ld`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)ld) | Load a frame local variable to the tos 
 |✓[`()`](https://github.com/boredowl-public/K4/wiki/Word---()) | Load a frame argument to the tos            
-| [`{?`](https://github.com/boredowl-public/K4/wiki/Word---{(question_mark)) | like 'stack' but for current frame  
+|✓[`{?`](https://github.com/boredowl-public/K4/wiki/Word---{(question_mark)) | Print the current frame's arguments and locals
 
 ### Blocks
 
