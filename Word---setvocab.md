@@ -1,25 +1,28 @@
 # setvocab
 
-`setvocab <name>`  
+Select the vocabulary named by the next token. New definitions are added to the selected vocabulary, and unqualified lookup searches it before the system vocabulary.
 
 ### Stack Notation
 
-` -> `
+`( -- )`
 
-### Example:
+### Example
 
-`>vocabs`  
-`               _::    193 words  (current)`  
-`>vocab foo`  
-`>vocabs`  
-`               _::    193 words  (current)`  
-`             foo::      0 words`  
-`>setvocab foo`  
-`foo>vocabs`  
-`               _::    193 words`  
-`             foo::      0 words  (current)`  
-`foo>`  
+```forth
+vocab foo
+setvocab foo
+: answer 42 ;
+vocabs
+```
 
-The example demonstrates how a vocabulary foo is created (`vocab foo`), how the vocabularies are listed (`vocabs`) and how setvocab sets the default vocabulary to `foo`. Notice that the system prompt becomes `foo>` when a named vocabulary other than the system root vocabulary is selected.
+Example output includes:
 
-### See also:
+```text
+           foo::      1 words    (current)
+```
+
+Selecting a name that is not a vocabulary produces an error. On interactive systems the prompt may change to show the selected vocabulary.
+
+### See also
+
+[`Vocabularies`](https://github.com/boredowl-public/K4/wiki/Vocabularies), [`vocab`](https://github.com/boredowl-public/K4/wiki/Word---vocab), [`!vocab`](https://github.com/boredowl-public/K4/wiki/Word---!vocab), [`v>`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(greater)), [`<v`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-v(less))
