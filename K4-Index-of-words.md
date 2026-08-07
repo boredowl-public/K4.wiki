@@ -99,17 +99,17 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`&`](https://github.com/boredowl-public/K4/wiki/Word---&) | Special string operator. See Strings   
-|[`slen`](https://github.com/boredowl-public/K4/wiki/Word---slen) | Push length of given string. If not string push 0                    
-|[`sreplace`](https://github.com/boredowl-public/K4/wiki/Word---sreplace) | Replace occurences of one string in another      
-|[`strip`](https://github.com/boredowl-public/K4/wiki/Word---strip) | Strip whitespace from a string 
-|[`stoi`](https://github.com/boredowl-public/K4/wiki/Word---stoi) | Parse a string to an integer          
-|[`substr`](https://github.com/boredowl-public/K4/wiki/Word---substr) | Slice a portion of a string 
-|[`strloc`](https://github.com/boredowl-public/K4/wiki/Word---strloc) | Find the first occurrence of one string in another        
-|[`strcpy`](https://github.com/boredowl-public/K4/wiki/Word---strcpy) | Copy a string into a new variable 
-|[`strapp`](https://github.com/boredowl-public/K4/wiki/Word---strapp) | Append on string onto another        
-|[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word---strcmpx) | Compare two strings exactly 
-|[`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp) | Compare two strings ignoring case        
+|✓[`&`](https://github.com/boredowl-public/K4/wiki/Word---&) | Suppress automatic dereferencing for the next direct variable
+|✓[`slen`](https://github.com/boredowl-public/K4/wiki/Word---slen) | Preserve a string address and push its length, or zero when it is not a string
+|✓[`sreplace`](https://github.com/boredowl-public/K4/wiki/Word---sreplace) | Replace occurrences of one string within another
+|✓[`strip`](https://github.com/boredowl-public/K4/wiki/Word---strip) | Remove leading and trailing whitespace
+|✓[`stoi`](https://github.com/boredowl-public/K4/wiki/Word---stoi) | Parse a string as a K4 integer and report success
+|✓[`substr`](https://github.com/boredowl-public/K4/wiki/Word---substr) | Copy a selected substring to `StringBuffer`
+|✓[`strloc`](https://github.com/boredowl-public/K4/wiki/Word---strloc) | Find the first occurrence of one string in another
+|✓[`strcpy`](https://github.com/boredowl-public/K4/wiki/Word---strcpy) | Copy a string to writable storage
+|✓[`strapp`](https://github.com/boredowl-public/K4/wiki/Word---strapp) | Append one string to another
+|✓[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word---strcmpx) | Compare two strings with case sensitivity
+|✓[`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp) | Compare two strings without regard to case
 |✓[`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen) | Push the length of the string. If not string, throw error 
 |✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console. No buffering.   
 
