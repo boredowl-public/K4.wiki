@@ -1,24 +1,24 @@
-# bit+
+# bit~
 
-`<x> <n> bit~` - Toggles the nth bit in the value x. The least significant bit of x is 0.
+Toggle one bit in a K4 integer. The bit index is zero-based: bit 0 is the least-significant bit. A clear selected bit becomes set, while a set selected bit becomes clear.
 
 ### Stack Notation
 
-`x b -> x ^ (1<<n)`
+`( value bit-index -- result )`
 
-### Example:
+The result is equivalent to `value xor (1 << bit-index)`. The original value and index are consumed; no memory location is modified.
 
-`>0 1 bit+ .x`   
-`0x0000000000000002>0 0 bit+ .x`   
-`0x0000000000000001>0 7 bit+ ..x`   
-`0x0000000000000080>7 bit- ..x`   
-`0x0000000000000000>7 bit~ ..x`   
-`0x0000000000000080>6 bit+ ..x`   
-`0x00000000000000c0>7 bit- ..x`   
-`0x0000000000000040>`   
- 
+### Example
 
-### See also:
+```k4
+0x10 4 bit~ .x
+0 4 bit~ .x
+```
 
-[`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr)
-[`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bitset)
+The first operation prints `0`; the second prints `0x10`.
+
+In the current source, the mask is formed from a C++ `int` literal. Use bit indices `0..30` for defined portable behavior. Supporting higher `impl_t` bits requires the mask expression to use `impl_t`.
+
+### See also
+
+[`bit+`](https://github.com/boredowl-public/K4/wiki/Word---bitset), [`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr), [`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor), [`<<n`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)n)
