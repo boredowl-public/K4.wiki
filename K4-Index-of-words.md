@@ -228,7 +228,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement variable           
 |✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
 |✓[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Remove a word and all later volatile dictionary allocations
-|✓[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the parameter-field address of the next named word
 |✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
 |✓[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display bytes in hexadecimal from an address
 |✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
@@ -237,6 +236,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
+|✓[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the parameter-field address of the next named word
+|✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Convert a word-header address to its parameter-field address
 |✓[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
 |[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Extend an existing word with a new value             
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
@@ -292,7 +293,6 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
 |✓[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |✓[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
-|✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Given a word address, push its parameter address
 |[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos       
 |[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
 |[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Given the address of a word, push address of next word in dictionary        
