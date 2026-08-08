@@ -266,10 +266,10 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Print the identifier in a volatile dictionary word header
 |✓[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos
 |✓[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
-|[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Extend an existing word with a new value             
-|[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
-|[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate c bytes after the most recently created word        
-|[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word        
+|✓[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Append one native value to the most recently created word
+|✓[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate native integer cells after the most recently created word
+|✓[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate aligned byte storage after the most recently created word
+|✓[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word that pushes its parameter address
 |[`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit) | Clear the return stack          
 
 ### Control Structures
