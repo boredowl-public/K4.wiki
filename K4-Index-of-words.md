@@ -204,6 +204,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`constant`](https://github.com/boredowl-public/K4/wiki/Word---constant) | Create a word with a constant value      
 |✓[`?flags`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)flags) | Preserve a word address and push its flags byte
 |✓[`flags`](https://github.com/boredowl-public/K4/wiki/Word---flags) | Replace, set, clear, or toggle a word's flag bits
+|✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment a stored native integer and push its new value
+|✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1--(minus)) | Decrement a stored native integer and push its new value
 
 ### Files
 
@@ -249,8 +251,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
 |✓[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
 |✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
-|✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement variable           
-|✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
 |✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
 
 ### Dictionary
