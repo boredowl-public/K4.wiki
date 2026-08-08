@@ -1,24 +1,23 @@
-# bit+
+# bit-
 
-`<x> <n> bit-` - Clears the nth bit in the value x. The least significant bit of x is 0.
+Clear one bit in a K4 integer. The bit index is zero-based: bit 0 is the least-significant bit. Other bits retain their previous values.
 
 ### Stack Notation
 
-`x b -> x & ~(1<<n)`
+`( value bit-index -- result )`
 
-### Example:
+The result is equivalent to `value and ~(1 << bit-index)`. The original value and index are consumed; no memory location is modified.
 
-`>0 1 bit+ .x`   
-`0x0000000000000002>0 0 bit+ .x`   
-`0x0000000000000001>0 7 bit+ ..x`   
-`0x0000000000000080>7 bit- ..x`   
-`0x0000000000000000>7 bit~ ..x`   
-`0x0000000000000080>6 bit+ ..x`   
-`0x00000000000000c0>7 bit- ..x`   
-`0x0000000000000040>`   
- 
+### Example
 
-### See also:
+```k4
+0xff 3 bit- .x
+```
 
-[`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitset)    
-[`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl)
+This prints `0xf7`.
+
+In the current source, the mask is formed from a C++ `int` literal. Use bit indices `0..30` for defined portable behavior. Supporting higher `impl_t` bits requires the mask expression to use `impl_t`.
+
+### See also
+
+[`bit+`](https://github.com/boredowl-public/K4/wiki/Word---bitset), [`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl), [`and`](https://github.com/boredowl-public/K4/wiki/Word---and), [`~`](https://github.com/boredowl-public/K4/wiki/Word---~)
