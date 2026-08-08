@@ -235,8 +235,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 | -------------- | ---------------------------------------------------------- |
 |✓[`red`](https://github.com/boredowl-public/K4/wiki/Word---red) | Output from . words is redirected to the OutputBuffer           
 |✓[`*>`](https://github.com/boredowl-public/K4/wiki/Word---*(greater)) | Push the address of the OutputBuffer   
-|✓[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Prints the command line history         
-|✓[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | The nth element in command history is put in StringBuffer          
 |✓[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Copy a recognised string into StringBuffer
 |✓[`$!`](https://github.com/boredowl-public/K4/wiki/Word---$!) | Copy StringBuffer into recognised writable string storage
 |✓[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) | Push the address of StringBuffer
@@ -329,6 +327,8 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
 |✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Request platform-defined K4 termination or system reset
 |✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
+|✓[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Print the command-line history
+|✓[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | Copy a selected command-history entry into StringBuffer
 
 ### Stack Manipulation
 
