@@ -69,9 +69,9 @@ See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for 
 | ✓[`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
 |✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos
 |✓[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)
-|[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number
+|✓[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number
 |✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number
-|[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos
+|✓[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos
 |✓[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number
 |✓[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number
 |✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console without buffering
