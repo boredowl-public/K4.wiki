@@ -261,6 +261,10 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 | -------------- | ---------------------------------------------------------- |
 |✓[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the parameter-field address of the next named word
 |✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Convert a word-header address to its parameter-field address
+|✓[`addr`](https://github.com/boredowl-public/K4/wiki/Word---addr) | Push the dictionary-header address of the next named word
+|✓[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Follow a link between dictionary word headers
+|✓[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Print the identifier in a volatile dictionary word header
+|✓[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos
 |✓[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
 |[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Extend an existing word with a new value             
 |[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate n numbers after the most recently created word        
@@ -316,10 +320,6 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
 |✓[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |✓[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
-|[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos       
-|[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
-|[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Given the address of a word, push address of next word in dictionary        
-|[`addr`](https://github.com/boredowl-public/K4/wiki/Word---addr) | Puts the address of a word given by the next token on tos          
 
 ### System
 
