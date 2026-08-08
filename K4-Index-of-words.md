@@ -39,6 +39,10 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`max`](https://github.com/boredowl-public/K4/wiki/Word---max) | Produce the greater of two stack values
 |✓[`0-`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-0%E2%80%90) | Arithmetically negate the top stack value
 |✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Bitwise invert the top stack value
+|✓[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift a K4 integer left by one bit
+|✓[`>>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)) | Shift a K4 integer right by one bit
+|✓[`<<n`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)n) | Shift a K4 integer left by a supplied bit count
+|✓[`>>n`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)n) | Shift a K4 integer right by a supplied bit count
 
 ### Vocabularies, Execution and debug
 
@@ -243,10 +247,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
 |✓[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
 |✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
-|✓[`<<n`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)n) | Shift a K4 integer left by a supplied bit count
-|✓[`>>n`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)n) | Shift a K4 integer right by a supplied bit count
-|✓[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift a K4 integer left by one bit
-|✓[`>>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)) | Shift a K4 integer right by one bit
 |✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement variable           
 |✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
 |✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
