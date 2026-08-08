@@ -295,7 +295,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Given a word address, push its parameter address
 |[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print debug information for a word         
 |[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution debug information for a word         
-|[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Exit K4. In embedded environments, force a system reset.           
+|[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Exit K4 \\(if in a non-embedded environment\\)          
 |[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos       
 |[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
 |[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Given the address of a word, push address of next word in dictionary        
@@ -340,4 +340,4 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
 |✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
-|[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Print the state of the interpreter         
+|✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
