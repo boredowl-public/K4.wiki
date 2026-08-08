@@ -348,6 +348,11 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
 |[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
 |✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
+
+### Compiler
+
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+|✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
-|✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
