@@ -67,6 +67,17 @@ See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for 
 | ✓[`space`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-space) | print one space on console   
 | ✓[`flush`](https://github.com/boredowl-public/K4/wiki/Word---flush) | flush output to console  
 | ✓[`emit`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-emit) | emit a single character  
+|✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos
+|✓[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)
+|[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number
+|✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number
+|[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos
+|✓[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number
+|✓[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number
+|✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision
+|✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console without buffering
+|✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format and print the OutputBuffer
+|✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value
 
 ### Persistent Variables
 
@@ -104,7 +115,6 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |✓[`ftoi`](https://github.com/boredowl-public/K4/wiki/Word---ftoi) | Convert a float to an integer on stack            
 |✓[`itof`](https://github.com/boredowl-public/K4/wiki/Word---itof) | Convert an integer to a float on stack 
 |✓[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
-|✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision 
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
 |✓[`nan`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-nan) | push true if top of stack is 'NaN'
 |✓[`fdo`](https://github.com/boredowl-public/K4/wiki/Word-fdo) | Do loop with floating point index and increment 
@@ -126,7 +136,6 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |✓[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word---strcmpx) | Compare two strings with case sensitivity
 |✓[`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp) | Compare two strings without regard to case
 |✓[`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen) | Push the length of the string. If not string, throw error 
-|✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console. No buffering.   
 
 ### Frames
 
@@ -225,7 +234,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 | -------------- | ---------------------------------------------------------- |
 |✓[`red`](https://github.com/boredowl-public/K4/wiki/Word---red) | Output from . words is redirected to the OutputBuffer           
 |✓[`*>`](https://github.com/boredowl-public/K4/wiki/Word---*(greater)) | Push the address of the OutputBuffer   
-|✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format the OutputBuffer (leading/trailing characters, justification and width) and print         
 |✓[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Prints the command line history         
 |✓[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | The nth element in command history is put in StringBuffer          
 |✓[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Copy a recognised string into StringBuffer
@@ -320,6 +328,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print the internal dictionary representation of a named word
 |✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
 |✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Request platform-defined K4 termination or system reset
+|✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
 
 ### Stack Manipulation
 
@@ -338,16 +347,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Push value on top of return stack to stack \\(no pop\\)            
 |[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
 |[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
-|✓[`.?`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(question_mark)) | Print tos as boolean \\(true/false\\)            
-|✓[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number           
-|✓[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number           
-|[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos            
-|[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
-|✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
-|✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
 |✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
-|✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
-|✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
