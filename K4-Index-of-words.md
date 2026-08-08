@@ -293,14 +293,19 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |✓[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
 |✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Given a word address, push its parameter address
-|✓[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print the internal dictionary representation of a named word
-|✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
-|[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Exit K4 \\(if in a non-embedded environment\\)          
 |[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos       
 |[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
 |[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Given the address of a word, push address of next word in dictionary        
 |[`addr`](https://github.com/boredowl-public/K4/wiki/Word---addr) | Puts the address of a word given by the next token on tos          
 |[`0-`](https://github.com/boredowl-public/K4/wiki/Word---0-) | Negate \\(arithmetically\\) the tos            
+
+### System
+
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+|✓[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print the internal dictionary representation of a named word
+|✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
+|✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Request platform-defined K4 termination or system reset
 
 ### Stack manipulation
 
