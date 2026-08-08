@@ -293,8 +293,8 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch) | Fetch a number from address         
 |✓[`lookup`](https://github.com/boredowl-public/K4/wiki/Word---lookup) | Lookup a word given a string value        
 |✓[`''`](https://github.com/boredowl-public/K4/wiki/Word-'') | Given a word address, push its parameter address
-|[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print debug information for a word         
-|[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution debug information for a word         
+|✓[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print the internal dictionary representation of a named word
+|✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
 |[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Exit K4 \\(if in a non-embedded environment\\)          
 |[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos       
 |[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
