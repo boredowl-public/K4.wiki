@@ -270,7 +270,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate native integer cells after the most recently created word
 |✓[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate aligned byte storage after the most recently created word
 |✓[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word that pushes its parameter address
-|[`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit) | Clear the return stack          
 
 ### Control Structures
 
@@ -337,6 +336,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack) | Print the stack        
 |[`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack) | Print the return stack        
 |[`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear) | Clear the stack         
+|✓[`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit) | Stop execution and clear the return stack while preserving the data stack
 |[`roll`](https://github.com/boredowl-public/K4/wiki/Word---roll) | Rotate the nth \\(from tos\\) element to tos \\(n\\>1\\)          
 |[`pick`](https://github.com/boredowl-public/K4/wiki/Word---pick) | Duplicate the nth item down the stack          
 |[`rot`](https://github.com/boredowl-public/K4/wiki/Word---rot) | Rotate the top 3 numbers on the stack bringing the third to the top           
