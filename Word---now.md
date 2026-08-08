@@ -19,7 +19,7 @@ The actual values depend on the system clock at the time the commands are execut
 
 ### Notes
 
-`now` is present only when timekeeping support is included in the particular K4 implementation. Use [`time?`](https://github.com/boredowl-public/K4/wiki/Word---time(question_mark)) before relying on it in portable K4 code.
+`now` is present only when timekeeping support is included in the particular K4 implementation. Use [`time?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-time%3F) before relying on it in portable K4 code.
 
 The range available for the returned value depends on the implementation's integer width. Current epoch milliseconds require a 64-bit K4 integer; consult the documentation for the target system.
 
