@@ -160,11 +160,13 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 
 ### Blocks
 
+Block operations use the platform-owned BlockBuffer described under [System Buffers](#system-buffers). [`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) exposes its address; the other block words load, save, size, or execute its contents.
+
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |✓[`blkwr`](https://github.com/boredowl-public/K4/wiki/Word---blkwr) | Write the block buffer to a given block         
 |[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read (and optionally execute) the block buffer from a given block         
-|[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the block buffer          
+|✓[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the platform-owned BlockBuffer
 |[`blkcl`](https://github.com/boredowl-public/K4/wiki/Word---blkcl) | Close the currently opened block file         
 |[`blkcr`](https://github.com/boredowl-public/K4/wiki/Word---blkcr) | Create a block file         
 |[`blkop`](https://github.com/boredowl-public/K4/wiki/Word---blkop) | Given a string, open a block file   
@@ -237,7 +239,16 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time in seconds for a time string
 
-### Memory referencing and Console I/O
+### System Buffers
+
+K4 provides shared working buffers whose contents may be replaced by later operations:
+
+- **StringBuffer** is the general string workspace used by string literals, string-processing results, and words such as `$>`, `$@`, and `$!`.
+- **InputBuffer** is a ring of input lines retained as command history. `$hist` displays that history and `$cmd` copies a selected entry into StringBuffer.
+- **OutputBuffer** receives formatted output after `red`; `*>` exposes its address and `.*` formats and emits its contents.
+- **BlockBuffer** is platform-owned working storage for block I/O and execution. [`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) exposes its address, while the [Blocks](#blocks) section contains the words that operate on it.
+
+StringBuffer, InputBuffer, and OutputBuffer are bounded by the implementation's maximum string size reported by `MAXSTR`. BlockBuffer has its own size and line length reported by `blksz`.
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
