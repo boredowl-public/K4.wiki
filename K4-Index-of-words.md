@@ -213,9 +213,9 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format the OutputBuffer (leading/trailing characters, justification and width) and print         
 |✓[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Prints the command line history         
 |✓[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | The nth element in command history is put in StringBuffer          
-|[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Given a string at an address it is copied to the StringBuffer            
-|[`$!`](https://github.com/boredowl-public/K4/wiki/Word---$!) | Given a the address of a variable, the StringBuffer is copied into it            
-|[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) | Push the address of the StringBuffer            
+|✓[`$@`](https://github.com/boredowl-public/K4/wiki/Word---$@) | Copy a recognised string into StringBuffer
+|✓[`$!`](https://github.com/boredowl-public/K4/wiki/Word---$!) | Copy StringBuffer into recognised writable string storage
+|✓[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) | Push the address of StringBuffer
 |✓[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
 |[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Given an address, copy string to StringBuffer, bypassing address checking           
 |[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
