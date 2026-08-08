@@ -37,7 +37,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Produce the integer remainder
 |✓[`min`](https://github.com/boredowl-public/K4/wiki/Word---min) | Produce the lesser of two stack values
 |✓[`max`](https://github.com/boredowl-public/K4/wiki/Word---max) | Produce the greater of two stack values
-|✓[`0-`](https://github.com/boredowl-public/K4/wiki/Word---0-) | Arithmetically negate the top stack value
+|✓[`0-`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-0%E2%80%90) | Arithmetically negate the top stack value
 |✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Bitwise invert the top stack value
 
 ### Vocabularies, Execution and debug
