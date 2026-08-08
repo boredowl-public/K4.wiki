@@ -74,7 +74,6 @@ See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for 
 |[`..`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)) | Duplicate and print tos
 |✓[`..d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)d) | Duplicate and print tos as decimal number
 |✓[`..x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(dot)x) | Duplicate and print tos as hexadecimal number
-|✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision
 |✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console without buffering
 |✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format and print the OutputBuffer
 |✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value
@@ -115,6 +114,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |✓[`ftoi`](https://github.com/boredowl-public/K4/wiki/Word---ftoi) | Convert a float to an integer on stack            
 |✓[`itof`](https://github.com/boredowl-public/K4/wiki/Word---itof) | Convert an integer to a float on stack 
 |✓[`stof`](https://github.com/boredowl-public/K4/wiki/Word---stof) | Parse a string to a float on the stack          
+|✓[`.f`](https://github.com/boredowl-public/K4/wiki/Word---(dot)f) | Print the tos as a float with given precision
 |✓[`floats?`](https://github.com/boredowl-public/K4/wiki/Word---floats(question_mark)) | Push true/false if floating point is supported 
 |✓[`nan`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-nan) | push true if top of stack is 'NaN'
 |✓[`fdo`](https://github.com/boredowl-public/K4/wiki/Word-fdo) | Do loop with floating point index and increment 
