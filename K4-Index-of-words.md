@@ -279,9 +279,9 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
 |✓[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
 |✓[`and`](https://github.com/boredowl-public/K4/wiki/Word---and) | Logical/Boolean bitwise and      
-| [`bit+`](https://github.com/boredowl-public/K4/wiki/Word---bitset) | Set the nth bit on tos     
-| [`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr) | Clear the nth bit on tos     
-| [`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl) | Toggle the nth bit on tos    
+|✓[`bit+`](https://github.com/boredowl-public/K4/wiki/Word---bitset) | Set a zero-based bit in a K4 integer
+|✓[`bit-`](https://github.com/boredowl-public/K4/wiki/Word---bitclr) | Clear a zero-based bit in a K4 integer
+|✓[`bit~`](https://github.com/boredowl-public/K4/wiki/Word---bittgl) | Toggle a zero-based bit in a K4 integer
 |✓[`=`](https://github.com/boredowl-public/K4/wiki/Word---=) | Integer comparison             
 |✓[`>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)) | Integer greater than             
 |✓[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
