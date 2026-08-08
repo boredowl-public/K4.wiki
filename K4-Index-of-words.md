@@ -166,7 +166,7 @@ Block operations use the platform-owned BlockBuffer described under [System Buff
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |✓[`blkwr`](https://github.com/boredowl-public/K4/wiki/Word---blkwr) | Write the block buffer to a given block         
-|[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read (and optionally execute) the block buffer from a given block         
+|✓[`blkrd`](https://github.com/boredowl-public/K4/wiki/Word---blkrd) | Read a block into BlockBuffer and optionally execute a consecutive block chain
 |✓[`blk&`](https://github.com/boredowl-public/K4/wiki/Word---blk&) | Push the address of the platform-owned BlockBuffer
 |[`blkcl`](https://github.com/boredowl-public/K4/wiki/Word---blkcl) | Close the currently opened block file         
 |[`blkcr`](https://github.com/boredowl-public/K4/wiki/Word---blkcr) | Create a block file         
@@ -236,7 +236,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current time as a unix epoch time (in seconds or milliseconds)        
+|✓[`time?`](https://github.com/boredowl-public/K4/wiki/Word---time(question_mark)) | Report whether this K4 implementation includes timekeeping
+|✓[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current Unix epoch time in seconds or milliseconds
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time in seconds for a time string
 
