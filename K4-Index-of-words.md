@@ -278,23 +278,23 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`leave`](https://github.com/boredowl-public/K4/wiki/Word---leave) | exits a loop         
-|[`repeat`](https://github.com/boredowl-public/K4/wiki/Word---repeat) | End of begin .. while .. repeat block        
-|[`while`](https://github.com/boredowl-public/K4/wiki/Word---while) | begins a loop and continues while a condition is true         
-|[`until`](https://github.com/boredowl-public/K4/wiki/Word---until) | match a 'begin' word. Loops until 'true' on tos         
-|[`begin`](https://github.com/boredowl-public/K4/wiki/Word---begin) | begin a loop         
-|[`abort`](https://github.com/boredowl-public/K4/wiki/Word---abort) | Clear the return and normal stack         
-|[`-J`](https://github.com/boredowl-public/K4/wiki/Word----J) | Push the limit-index of outer loop            
-|[`-I`](https://github.com/boredowl-public/K4/wiki/Word----I) | Push the limit-index of inner loop            
-|[`J`](https://github.com/boredowl-public/K4/wiki/Word---J) | Push a copy of the next outermost loop             
-|[`I`](https://github.com/boredowl-public/K4/wiki/Word---I) | Push a copy of the nearest loop variable             
-|[`loop+`](https://github.com/boredowl-public/K4/wiki/Word---loop+) | Add value to return stack and return to nearest do word         
-|[`loop`](https://github.com/boredowl-public/K4/wiki/Word---loop) | Increment return stack and return to nearest do word          
-|[`do`](https://github.com/boredowl-public/K4/wiki/Word---do) | Check that the return stack has not exceeded limit and execute block            
-|[`else`](https://github.com/boredowl-public/K4/wiki/Word---else) | Breaks an if word block, code executes if if was false          
-|[`then`](https://github.com/boredowl-public/K4/wiki/Word---then) | Ends an if, ifnz, ifz word block          
-|[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz) | If the tos is not 0, executes code conditionally          
-|[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | If the tos is 0, executes code conditionally           
+|✓[`leave`](https://github.com/boredowl-public/K4/wiki/Word---leave) | Terminate the nearest counted loop at its next loop boundary
+|✓[`repeat`](https://github.com/boredowl-public/K4/wiki/Word---repeat) | Close a `begin ... while ... repeat` loop
+|✓[`while`](https://github.com/boredowl-public/K4/wiki/Word---while) | Continue a `begin` loop while a flag is non-zero
+|✓[`until`](https://github.com/boredowl-public/K4/wiki/Word---until) | Repeat a `begin` loop until a flag is non-zero
+|✓[`begin`](https://github.com/boredowl-public/K4/wiki/Word---begin) | Mark the start of an indefinite loop
+|✓[`abort`](https://github.com/boredowl-public/K4/wiki/Word---abort) | Stop execution and clear both stacks
+|✓[`-J`](https://github.com/boredowl-public/K4/wiki/Word----J) | Push the outer loop's limit minus its index
+|✓[`-I`](https://github.com/boredowl-public/K4/wiki/Word----I) | Push the nearest loop's limit minus its index
+|✓[`J`](https://github.com/boredowl-public/K4/wiki/Word---J) | Push the next outer loop index
+|✓[`I`](https://github.com/boredowl-public/K4/wiki/Word---I) | Push the nearest loop index
+|✓[`loop+`](https://github.com/boredowl-public/K4/wiki/Word---loop+) | Advance a counted loop by a supplied increment
+|✓[`loop`](https://github.com/boredowl-public/K4/wiki/Word---loop) | Advance a counted loop by one
+|✓[`do`](https://github.com/boredowl-public/K4/wiki/Word---do) | Begin a counted loop from a start index to a limit
+|✓[`else`](https://github.com/boredowl-public/K4/wiki/Word---else) | Begin the false branch of a conditional
+|✓[`then`](https://github.com/boredowl-public/K4/wiki/Word---then) | Close a compiled conditional
+|✓[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz) | Execute conditionally when tos is non-zero
+|✓[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | Execute conditionally when tos is zero
 |✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Push zero; also used internally by compiled `ifz` and `ifnz`
 |✓[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |✓[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) | Convert numeric values to boolean          
