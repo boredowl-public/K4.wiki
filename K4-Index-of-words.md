@@ -81,6 +81,8 @@ See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for 
 |✓[`.s`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.s) | Print a raw string to console without buffering
 |✓[`.*`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-.*) | Format and print the OutputBuffer
 |✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value
+|✓[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display bytes in hexadecimal from an address
+|✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
 
 ### Persistent Variables
 
@@ -249,8 +251,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
 |✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement variable           
 |✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
-|✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
-|✓[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display bytes in hexadecimal from an address
 |✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
 
 ### Dictionary
