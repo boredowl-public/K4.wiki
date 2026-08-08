@@ -283,6 +283,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`then`](https://github.com/boredowl-public/K4/wiki/Word---then) | Ends an if, ifnz, ifz word block          
 |[`ifnz`](https://github.com/boredowl-public/K4/wiki/Word---ifnz) | If the tos is not 0, executes code conditionally          
 |[`ifz`](https://github.com/boredowl-public/K4/wiki/Word---ifz) | If the tos is 0, executes code conditionally           
+|✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Push zero; also used internally by compiled `ifz` and `ifnz`
 |✓[`if`](https://github.com/boredowl-public/K4/wiki/Word---if) | Using a boolean, executes code conditionally            
 |✓[`zero`](https://github.com/boredowl-public/K4/wiki/Word---zero) | Convert numeric values to boolean          
 
@@ -349,5 +350,4 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
 |✓[`-:`](https://github.com/boredowl-public/K4/wiki/Word----(colon)) | Decompile a word          
 |✓[`:`](https://github.com/boredowl-public/K4/wiki/Word---(colon)) | Start compiling a word            
-|✓[`zz`](https://github.com/boredowl-public/K4/wiki/Word---zz) | Load integer 0 to tos         
 |✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
