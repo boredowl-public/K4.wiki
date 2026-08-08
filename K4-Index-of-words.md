@@ -25,6 +25,21 @@ This wiki provides an on-line reference for the K4 language and operating system
 |✓[`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
 |✓[`impl`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-impl) | push the number of bits in a number in this implementation    
 
+### Arithmetic Operators
+
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+|✓[`+`](https://github.com/boredowl-public/K4/wiki/Word--(plus)) | Add the top two stack values
+|✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract the top stack value from the next stack value
+|✓[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply the top two stack values
+|✓[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide the next stack value by the top stack value
+|✓[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)(percent)) | Produce the quotient and remainder
+|✓[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Produce the integer remainder
+|✓[`min`](https://github.com/boredowl-public/K4/wiki/Word---min) | Produce the lesser of two stack values
+|✓[`max`](https://github.com/boredowl-public/K4/wiki/Word---max) | Produce the greater of two stack values
+|✓[`0-`](https://github.com/boredowl-public/K4/wiki/Word---0-) | Arithmetically negate the top stack value
+|✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Bitwise invert the top stack value
+
 ### Vocabularies, Execution and debug
 
 See [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies) for namespace, lookup, qualification and vocabulary-switching rules.
@@ -275,7 +290,6 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Negate \\(binary ones complement\\)             
 |✓[`not`](https://github.com/boredowl-public/K4/wiki/Word---not) | Boolean negate true \\<-\\> false           
 |✓[`xor`](https://github.com/boredowl-public/K4/wiki/Word---xor) | Logical bitwise xor           
 |✓[`or`](https://github.com/boredowl-public/K4/wiki/Word---or) | Logical/Boolean bitwise or            
@@ -297,7 +311,6 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Given and address, print the data at that address as a word identifier         
 |[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Given the address of a word, push address of next word in dictionary        
 |[`addr`](https://github.com/boredowl-public/K4/wiki/Word---addr) | Puts the address of a word given by the next token on tos          
-|[`0-`](https://github.com/boredowl-public/K4/wiki/Word---0-) | Negate \\(arithmetically\\) the tos            
 
 ### System
 
@@ -307,7 +320,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
 |✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Request platform-defined K4 termination or system reset
 
-### Stack manipulation
+### Stack Manipulation
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
@@ -331,14 +344,6 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |[`.d`](https://github.com/boredowl-public/K4/wiki/Word---(dot)d) | Print tos as decimal number            
 |✓[`.x`](https://github.com/boredowl-public/K4/wiki/Word---(dot)x) | Print tos as hexadecimal number           
 |✓[`.`](https://github.com/boredowl-public/K4/wiki/Word---(dot)) | Print tos         
-|✓[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Modulo \\(remainder\\) tos         
-|✓[`/%`](https://github.com/boredowl-public/K4/wiki/Word---(slash)(percent)) | Quotient and remainder tos            
-|✓[min](https://github.com/boredowl-public/K4/wiki/Word---min)  | Minimum of two values on tos
-|✓[max](https://github.com/boredowl-public/K4/wiki/Word---max)  | Maximum of two values on tos
-|✓[`/`](https://github.com/boredowl-public/K4/wiki/Word---(slash)) | Divide tos         
-|✓[`*`](https://github.com/boredowl-public/K4/wiki/Word---(star)) | Multiply tos          
-|✓[`-`](https://github.com/boredowl-public/K4/wiki/Word----(minus)) | Subtract tos        
-|✓[`+`](https://github.com/boredowl-public/K4/wiki/Word--(plus)) | Add tos          
 |✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
 |✓[`."`](https://github.com/boredowl-public/K4/wiki/Word---(dot)(double_quote)) | Start a string value          
 |✓[`;`](https://github.com/boredowl-public/K4/wiki/Word---;) | End compilation          
