@@ -1,20 +1,33 @@
 # ' (tick)
 
-`' <word>` - Load the address of the parameter field of the referred word. Words all contain a single number known as the parameter. This word allows addressing that field. Knowing that address allows loading and saving values to that location.
-
-* The parameter address is the last value in a word. Using the 'allotn' and 'allotc' extends the free memory above that address for use as storage (in arrays etc). The `]` and `]c` words facilitate indexing that space.
-
-* Note that built-in words (words declared before loading definitions from a block file or the console) may be in flash or read only memory. While you can still index the address of these words, writing to the location will (in the least) fail and at worst cause a processor bus fault. 
+Push the address of the parameter field of a named K4 word. Tick reads the next token as the word name; the name is not taken from the data stack.
 
 ### Stack Notation
 
-`%stack%`
+`( -- parameter-address )`
 
-### Example:
+The general form is:
 
-`example`   
+```k4
+' word-name
+```
 
+### Example
 
-...
+```k4
+variable sample drop
+123 sample store
+' sample fetch .
+```
 
-### See also:
+This prints `123`. `' sample` produces the same parameter address that the variable supplies when invoked normally.
+
+Every word has an initial `impl_t` parameter field. Storage added with `allotn` or `allotc` follows that field, and `]` or `]c` can calculate indexed addresses within such storage.
+
+Tick returns a parameter address, not the word-header address used by words such as `execute`, `?flags`, and `wordd`. Use `addr` when the word-header address is required, or `''` to convert an existing word-header address to its parameter address.
+
+Built-in words may reside in flash or read-only memory. Their parameter fields can be addressed and read, but attempting to modify read-only storage can fail or cause a processor fault.
+
+### See also
+
+[`''`](https://github.com/boredowl-public/K4/wiki/Word-''), [`addr`](https://github.com/boredowl-public/K4/wiki/Word---addr), [`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch), [`store`](https://github.com/boredowl-public/K4/wiki/Word---store), [`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn), [`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc)
