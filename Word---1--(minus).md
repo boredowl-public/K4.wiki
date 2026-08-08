@@ -1,21 +1,24 @@
 # 1-
 
-`1-` - Given a variable address, decrement it and push the stack. The variable is modified.
+Decrement the native K4 integer stored at an address, write the new value back to that address, and push the new value.
 
 ### Stack Notation
 
-`n1 -> *n1-1` (the value of n1 is decremented, stored and pushed)
+`( address -- decremented-value )`
 
-### Example:
+### Example
 
-`variable i`
-`0 i store`   
-`i 1- .`      
-`-1>i 1- .`     
-`-2>`   
+```k4
+variable counter drop
+0 counter store
+counter 1- .
+counter fetch .
+```
 
-The value of i is incremented. When the tos is printed we see the incremented value.
+This prints `-1-1`: `1-` first prints the new value and `fetch` confirms that the variable itself was updated.
 
-### See also:
+`1-` expects an aligned address to writable storage for a native K4 integer. It does not validate the address before reading and writing it. The stored value must remain within the representable range of the implementation.
 
-[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-%28plus%29)
+### See also
+
+[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)), [`variable`](https://github.com/boredowl-public/K4/wiki/Word---variable), [`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch), [`store`](https://github.com/boredowl-public/K4/wiki/Word---store)
