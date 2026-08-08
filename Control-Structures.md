@@ -1,11 +1,65 @@
 # Control Structures
 
-There are words in K4 that operate together to control the flow of execution. The structures include conditional execution ('if') and looping execution ('do', 'begin', 'while' etc). Since they operate together, this page discusses each group as structures rather than each word individually.
+K4 control structures are compiled into word definitions. They provide conditional execution, counted loops, and indefinite loops. Opening and closing words must be correctly paired; K4 reports a compilation error for an unmatched structure or when `;` is reached with a structure still open.
 
-You can see all the control words in the index [here](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words#control-structures)
+## Conditional execution
 
-## The return stack
+The general forms are:
 
-## Conditional Execution
+```k4
+flag if
+    true-branch
+then
+```
 
-## Looping Execution
+```k4
+flag if
+    true-branch
+else
+    false-branch
+then
+```
+
+`if` consumes a flag and takes the true branch for any non-zero K4 value. `ifz` and `ifnz` test specifically for zero or non-zero and preserve the tested value on the data stack. All three forms may use `else` and must close with `then`.
+
+## Counted loops
+
+```k4
+limit start do
+    loop-body
+loop
+```
+
+`do` stores the limit and current index on the return stack. `loop` increments the index by one; `loop+` instead consumes an increment from the data stack. `I` reads the nearest loop index and `J` reads the next outer loop index. `-I` and `-J` produce the corresponding limit-minus-index values.
+
+The current counted-loop implementation tests the limit only after running the body, so the body executes once even when `start >= limit`. `loop+` terminates when the updated index reaches or exceeds the limit and is therefore intended for positive increments. `leave` arranges termination at the next loop boundary rather than jumping immediately.
+
+Counted loops use the same return stack exposed by `>r`, `r<`, and `r@`. User values placed there must remain balanced and must not obscure the loop index and limit expected by the control words.
+
+## Indefinite loops
+
+`begin ... until` tests at the end and repeats while its flag is zero:
+
+```k4
+begin
+    loop-body
+    finished-flag
+until
+```
+
+`begin ... while ... repeat` tests before the second portion of the body and exits when its flag is zero:
+
+```k4
+begin
+    test-code
+    continue-flag
+while
+    loop-body
+repeat
+```
+
+## Stopping execution
+
+`abort` stops the current execution chain and clears both the data and return stacks. `quit` also stops execution and clears the return stack, but preserves data-stack values.
+
+See the [K4 Index of Words](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words#control-structures) for the individual word pages.
