@@ -125,6 +125,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |✓[`&`](https://github.com/boredowl-public/K4/wiki/Word---&) | Suppress automatic dereferencing for the next direct variable
+|✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if the object addressed on tos is a string
 |✓[`slen`](https://github.com/boredowl-public/K4/wiki/Word---slen) | Preserve a string address and push its length, or zero when it is not a string
 |✓[`sreplace`](https://github.com/boredowl-public/K4/wiki/Word---sreplace) | Replace occurrences of one string within another
 |✓[`strip`](https://github.com/boredowl-public/K4/wiki/Word---strip) | Remove leading and trailing whitespace
@@ -334,20 +335,19 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
 |✓[`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack) | Print the stack        
-|[`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack) | Print the return stack        
-|[`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear) | Clear the stack         
+|✓[`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack) | Print the return stack
+|✓[`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear) | Clear the data stack
 |✓[`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit) | Stop execution and clear the return stack while preserving the data stack
-|[`roll`](https://github.com/boredowl-public/K4/wiki/Word---roll) | Rotate the nth \\(from tos\\) element to tos \\(n\\>1\\)          
-|[`pick`](https://github.com/boredowl-public/K4/wiki/Word---pick) | Duplicate the nth item down the stack          
-|[`rot`](https://github.com/boredowl-public/K4/wiki/Word---rot) | Rotate the top 3 numbers on the stack bringing the third to the top           
+|✓[`roll`](https://github.com/boredowl-public/K4/wiki/Word---roll) | Move the one-based nth stack value to tos
+|✓[`pick`](https://github.com/boredowl-public/K4/wiki/Word---pick) | Copy the one-based nth stack value to tos
+|✓[`rot`](https://github.com/boredowl-public/K4/wiki/Word---rot) | Rotate the top three stack values
 |✓[`over`](https://github.com/boredowl-public/K4/wiki/Word---over) | Duplicate the second item on the stack to tos          
-|[`drop`](https://github.com/boredowl-public/K4/wiki/Word---drop) | Pop tos and discard          
+|✓[`drop`](https://github.com/boredowl-public/K4/wiki/Word---drop) | Pop tos and discard
 |✓[`swap`](https://github.com/boredowl-public/K4/wiki/Word---swap) | Swap tos and tos-1          
 |✓[`dup`](https://github.com/boredowl-public/K4/wiki/Word---dup) | Duplicate tos           
-|[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Push value on top of return stack to stack \\(no pop\\)            
-|[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Pop return stack, push stack            
-|[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Push tos to return stack            
-|✓[`"?`](https://github.com/boredowl-public/K4/wiki/Word---(double_quote)(question_mark)) | Push true if object addressed on tos is a string          
+|✓[`r@`](https://github.com/boredowl-public/K4/wiki/Word---r@) | Copy the return-stack top to the data stack
+|✓[`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less)) | Move the return-stack top to the data stack
+|✓[`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r) | Move tos to the return stack
 
 ### Compiler
 
