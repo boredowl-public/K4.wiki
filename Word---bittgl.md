@@ -17,7 +17,7 @@ The result is equivalent to `value xor (1 << bit-index)`. The original value and
 
 The first operation prints `0`; the second prints `0x10`.
 
-In the current source, the mask is formed from a C++ `int` literal. Use bit indices `0..30` for defined portable behavior. Supporting higher `impl_t` bits requires the mask expression to use `impl_t`.
+The bit index must be between 0 and one less than the number of bits reported by `impl`. An index outside that range produces an invalid-argument error. The operation supports the complete K4 integer width, including the highest bit.
 
 ### See also
 
