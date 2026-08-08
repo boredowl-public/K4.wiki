@@ -143,6 +143,7 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |✓[`strcmpx`](https://github.com/boredowl-public/K4/wiki/Word---strcmpx) | Compare two strings with case sensitivity
 |✓[`strcmp`](https://github.com/boredowl-public/K4/wiki/Word---strcmp) | Compare two strings without regard to case
 |✓[`strlen`](https://github.com/boredowl-public/K4/wiki/Word---strlen) | Push the length of the string. If not string, throw error 
+|✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Print null-terminated text from an unchecked address
 
 ### Frames
 
@@ -258,11 +259,10 @@ StringBuffer, InputBuffer, and OutputBuffer are bounded by the implementation's 
 |✓[`$!`](https://github.com/boredowl-public/K4/wiki/Word---$!) | Copy StringBuffer into recognised writable string storage
 |✓[`$>`](https://github.com/boredowl-public/K4/wiki/Word---$(greater)) | Push the address of StringBuffer
 |✓[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
-|[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Given an address, copy string to StringBuffer, bypassing address checking           
-|[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Given an address, copy string to StringBuffer            
+|✓[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Copy unchecked source bytes into StringBuffer
+|✓[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Copy a recognised K4 string into StringBuffer
 |✓[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
 |✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
-|✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
 
 ### Dictionary
 
