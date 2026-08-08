@@ -1,16 +1,24 @@
 # exit
 
-%description%
+Request that the current K4 environment end. The core word sets K4's ended flag; the surrounding platform determines how that request is completed.
 
 ### Stack Notation
 
-`%stack%`
+`( -- )`
 
-### Example:
+`exit` does not return to the following K4 word under normal platform handling.
 
-`example`   
+### Example
 
+```k4
+." finished" .s
+exit
+```
 
-...
+On desktop environments, `exit` normally stops the K4 command loop and terminates the K4 process. On most embedded environments, the host runtime responds by resetting the system. For example, the shared EDDIE embedded runtime calls the processor's system-reset operation after observing the ended flag.
 
-### See also:
+The final behavior is platform-defined and may include target-specific shutdown, flushing, reset, or supervisory actions. Consult the documentation for the individual K4 system before relying on a particular effect.
+
+### See also
+
+[`state`](https://github.com/boredowl-public/K4/wiki/Word---state), [`abort`](https://github.com/boredowl-public/K4/wiki/Word---abort), [`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit)
