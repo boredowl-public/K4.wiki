@@ -229,8 +229,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
 |[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Forget a word in the dictionary        
 |[`'`](https://github.com/boredowl-public/K4/wiki/Word---(tick)) | Push the address of the parameter field of word             
-|[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display n numbers at an address      
-|[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display n bytes in hexadecimal at an address       
+|✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
+|✓[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display bytes in hexadecimal from an address
 |✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
 
 ### Dictionary
