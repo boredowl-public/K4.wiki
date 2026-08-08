@@ -240,6 +240,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current Unix epoch time in seconds or milliseconds
 |[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time in seconds for a time string
+|[`tz`](https://github.com/boredowl-public/K4/wiki/Word---tz) | Reserved for setting the timezone or minute offset; currently unimplemented
+|[`toffs`](https://github.com/boredowl-public/K4/wiki/Word---toffs) | Reserved for reporting the GMT offset with POSIX polarity; currently unimplemented
 
 ### System Buffers
 
