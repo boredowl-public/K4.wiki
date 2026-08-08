@@ -249,7 +249,6 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`>>`](https://github.com/boredowl-public/K4/wiki/Word---(greater)(greater)) | Shift a K4 integer right by one bit
 |✓[`1-`](https://github.com/boredowl-public/K4/wiki/Word---1-(minus)) | Decrement variable           
 |✓[`1+`](https://github.com/boredowl-public/K4/wiki/Word---1-(plus)) | Increment variable           
-|✓[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Remove a word and all later volatile dictionary allocations
 |✓[`longdump`](https://github.com/boredowl-public/K4/wiki/Word---longdump) | Display native K4 cells from an address
 |✓[`hexdump`](https://github.com/boredowl-public/K4/wiki/Word---hexdump) | Display bytes in hexadecimal from an address
 |✓[`type`](https://github.com/boredowl-public/K4/wiki/Word---type) | Given an address, print a null terminated string from that address          
@@ -264,6 +263,7 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`follow`](https://github.com/boredowl-public/K4/wiki/Word---follow) | Follow a link between dictionary word headers
 |✓[`ident`](https://github.com/boredowl-public/K4/wiki/Word---ident) | Print the identifier in a volatile dictionary word header
 |✓[`execute`](https://github.com/boredowl-public/K4/wiki/Word---execute) | Execute the word addressed by the tos
+|✓[`forget`](https://github.com/boredowl-public/K4/wiki/Word---forget) | Remove a word and all later volatile dictionary allocations
 |✓[`allotable`](https://github.com/boredowl-public/K4/wiki/Word---allotable) | Push the available space in the dictionary \\(in bytes\\)     
 |✓[`,`](https://github.com/boredowl-public/K4/wiki/Word---,) | Append one native value to the most recently created word
 |✓[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate native integer cells after the most recently created word
