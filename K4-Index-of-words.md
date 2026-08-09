@@ -221,8 +221,8 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |[`readd`](https://github.com/boredowl-public/K4/wiki/Word---readd) | Read bytes up to delimiter or size into memory          
 |[`openw`](https://github.com/boredowl-public/K4/wiki/Word---openw) | Open a file for writing         
 |[`openr`](https://github.com/boredowl-public/K4/wiki/Word---openr) | Open a file for reading         
-|[`file?`](https://github.com/boredowl-public/K4/wiki/Word---file(question_mark)) | Push true if system supports file operations         
-|[`filesys?`](https://github.com/boredowl-public/K4/wiki/Word---filesys(question_mark)) | Push true if a file system is mounted \\(eg SD card\\) 
+|✓[`filesys?`](https://github.com/boredowl-public/K4/wiki/Word---filesys(question_mark)) | Report whether the current platform provides filesystem operations
+|✓[`file?`](https://github.com/boredowl-public/K4/wiki/Word---file(question_mark)) | Test whether a supplied filesystem path exists
 
 ### Utility
 
