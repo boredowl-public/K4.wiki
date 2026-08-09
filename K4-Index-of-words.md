@@ -238,7 +238,7 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 | -------------- | ---------------------------------------------------------- |
 |✓[`time?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-time%3F) | Report whether this K4 implementation includes timekeeping
 |✓[`now`](https://github.com/boredowl-public/K4/wiki/Word---now) | Push the current Unix epoch time in seconds or milliseconds
-|[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Push a number between 0 and 86399 which is the second of the day        
+|✓[`daysec`](https://github.com/boredowl-public/K4/wiki/Word---daysec) | Convert a validated time string to the second of the day, from 0 through 86399
 |[`epoch`](https://github.com/boredowl-public/K4/wiki/Word---epoch) | The Unix epoch time in seconds for a time string
 |[`tz`](https://github.com/boredowl-public/K4/wiki/Word---tz) | Reserved for setting the timezone or minute offset; currently unimplemented
 |[`toffs`](https://github.com/boredowl-public/K4/wiki/Word---toffs) | Reserved for reporting the GMT offset with POSIX polarity; currently unimplemented
