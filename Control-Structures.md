@@ -58,6 +58,18 @@ while
 repeat
 ```
 
+## Returning from a word
+
+`return` immediately ends the currently executing compiled word:
+
+```k4
+: showflag if ." True" return then ." False" ;
+```
+
+Only the current word returns; if it was called by another compiled word, its caller continues after the call. Frames opened by the returning word are closed automatically, and counted-loop state created by that word is removed from the return stack. Caller frames and loop state are preserved.
+
+See [`return`](https://github.com/boredowl-public/K4/wiki/Word---return) for the full word reference.
+
 ## Stopping execution
 
 `abort` stops the current execution chain and clears both the data and return stacks. `quit` also stops execution and clears the return stack, but preserves data-stack values.
