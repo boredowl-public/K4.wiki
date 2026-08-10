@@ -290,6 +290,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
+|✓[`return`](https://github.com/boredowl-public/K4/wiki/Word---return) | Exit the current compiled word, unwinding frames and loop state created by it
 |✓[`leave`](https://github.com/boredowl-public/K4/wiki/Word---leave) | Terminate the nearest counted loop at its next loop boundary
 |✓[`repeat`](https://github.com/boredowl-public/K4/wiki/Word---repeat) | Close a `begin ... while ... repeat` loop
 |✓[`while`](https://github.com/boredowl-public/K4/wiki/Word---while) | Continue a `begin` loop while a flag is non-zero
