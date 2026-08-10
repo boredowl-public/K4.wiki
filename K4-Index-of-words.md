@@ -290,11 +290,11 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|✓[`switch`](https://github.com/boredowl-public/K4/wiki/Word---switch) | Begin selector-based conditional execution
-|✓[`case`](https://github.com/boredowl-public/K4/wiki/Word---case) | Begin a branch that runs when its value matches the current switch selector
-|✓[`default`](https://github.com/boredowl-public/K4/wiki/Word---default) | Begin the final branch used when no case matches
-|✓[`endcase`](https://github.com/boredowl-public/K4/wiki/Word---endcase) | Close a case or default branch
-|✓[`endswitch`](https://github.com/boredowl-public/K4/wiki/Word---endswitch) | Close a switch structure and discard its selector
+|✓[`switch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-switch) | Begin selector-based conditional execution
+|✓[`case`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-case) | Begin a branch that runs when its value matches the current switch selector
+|✓[`default`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-default) | Begin the final branch used when no case matches
+|✓[`endcase`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endcase) | Close a case or default branch
+|✓[`endswitch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endswitch) | Close a switch structure and discard its selector
 |✓[`return`](https://github.com/boredowl-public/K4/wiki/Word---return) | Exit the current compiled word, unwinding frames and loop state created by it
 |✓[`leave`](https://github.com/boredowl-public/K4/wiki/Word---leave) | Terminate the nearest counted loop at its next loop boundary
 |✓[`repeat`](https://github.com/boredowl-public/K4/wiki/Word---repeat) | Close a `begin ... while ... repeat` loop
