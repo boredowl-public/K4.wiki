@@ -80,7 +80,7 @@ endswitch
 
 `endswitch` closes the structure and releases its selector. Switches may be nested, and `return` also removes switch state created by the returning word.
 
-See [`switch`](https://github.com/boredowl-public/K4/wiki/Word---switch), [`case`](https://github.com/boredowl-public/K4/wiki/Word---case), [`default`](https://github.com/boredowl-public/K4/wiki/Word---default), [`endcase`](https://github.com/boredowl-public/K4/wiki/Word---endcase), and [`endswitch`](https://github.com/boredowl-public/K4/wiki/Word---endswitch) for the individual word references.
+See [`switch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-switch), [`case`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-case), [`default`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-default), [`endcase`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endcase), and [`endswitch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endswitch) for the individual word references.
 
 ## Returning from a word
 
