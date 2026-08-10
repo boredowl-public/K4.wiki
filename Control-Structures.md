@@ -58,6 +58,30 @@ while
 repeat
 ```
 
+## Selector-based execution
+
+`switch` selects one branch by comparing case values with a selector:
+
+```k4
+selector switch
+    value case
+        matching-branch
+    endcase
+    value case
+        matching-branch
+    endcase
+    default
+        fallback-branch
+    endcase
+endswitch
+```
+
+`switch` consumes the selector and retains it for the lifetime of the structure. Each `case` consumes its case value and compares it with that selector. Only the first matching branch executes; `endcase` prevents fall-through to later branches. If no case matches, the optional final `default` branch executes. A switch may have at most one `default`, and no `case` may follow it.
+
+`endswitch` closes the structure and releases its selector. Switches may be nested, and `return` also removes switch state created by the returning word.
+
+See [`switch`](https://github.com/boredowl-public/K4/wiki/Word---switch), [`case`](https://github.com/boredowl-public/K4/wiki/Word---case), [`default`](https://github.com/boredowl-public/K4/wiki/Word---default), [`endcase`](https://github.com/boredowl-public/K4/wiki/Word---endcase), and [`endswitch`](https://github.com/boredowl-public/K4/wiki/Word---endswitch) for the individual word references.
+
 ## Returning from a word
 
 `return` immediately ends the currently executing compiled word:
