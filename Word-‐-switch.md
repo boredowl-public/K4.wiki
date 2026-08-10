@@ -37,4 +37,4 @@ endswitch ;
 
 ### See also
 
-[`case`](https://github.com/boredowl-public/K4/wiki/Word---case), [`default`](https://github.com/boredowl-public/K4/wiki/Word---default), [`endcase`](https://github.com/boredowl-public/K4/wiki/Word---endcase), [`endswitch`](https://github.com/boredowl-public/K4/wiki/Word---endswitch), [`return`](https://github.com/boredowl-public/K4/wiki/Word---return), [Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures)
+[`case`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-case), [`default`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-default), [`endcase`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endcase), [`endswitch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-endswitch), [`return`](https://github.com/boredowl-public/K4/wiki/Word---return), [Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures)
