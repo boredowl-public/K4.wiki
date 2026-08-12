@@ -1,17 +1,17 @@
-# +
+# /
 
 [← J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words) | [K4 Index of words](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words)
 
-Add two numbers.
+Divide the preceding number by the top number.
 
 ## Stack effect
 
 ~~~text
-( a b -- sum )
+( a b -- quotient )
 ~~~
 
 ## Example
 
 ~~~forth
-2 3 + .
+20 4 / .
 ~~~
