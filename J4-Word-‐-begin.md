@@ -2,7 +2,7 @@
 
 [← J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words) | [K4 Index of words](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words)
 
-Begin an indefinite loop structure.
+Begin a loop that is completed by until or by while/repeat.
 
 ## Stack effect
 
@@ -13,5 +13,5 @@ Begin an indefinite loop structure.
 ## Example
 
 ~~~forth
-: countdown begin 1 - dup ifz leave then repeat ;
+: once begin true until ; once
 ~~~
