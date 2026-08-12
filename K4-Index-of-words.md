@@ -1,3 +1,5 @@
+[J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words) | **K4 Index of words**
+
 ### Welcome to the K4 wiki!
 
 This wiki provides an on-line reference for the K4 language and operating system
