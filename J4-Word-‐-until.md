@@ -13,5 +13,5 @@ Repeat a begin block until its Boolean condition is true.
 ## Example
 
 ~~~forth
-: waitzero begin 1 - dup 0 = until ;
+: once begin true until ; once
 ~~~
