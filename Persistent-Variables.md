@@ -7,3 +7,18 @@ The persistence words normalize the interface to flash or EEPROM spaces. The spe
 ## Marking a persisted variable
 
 ## Saving and restoring
+
+
+## Clearing a J4 persisted value at startup
+
+KAT can remove a named J4 persisted value before the J4 interpreter starts. Pass the word name with:
+
+    --clear-j4-persistent=<word>
+
+For example, to clear the saved value belonging to runnumber:
+
+    --clear-j4-persistent=runnumber
+
+The named entry is removed from persistent storage immediately. Other persisted values are left unchanged, and naming a value that does not exist is harmless. Supply the option more than once to clear several values in one KAT launch:
+
+    --clear-j4-persistent=runnumber --clear-j4-persistent=experiment
