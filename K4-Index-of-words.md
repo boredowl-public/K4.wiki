@@ -4,7 +4,7 @@
 
 This wiki provides an on-line reference for the K4 language and operating system
 
-##K4 vs J4.  
+## K4 vs J4.  
 
 "K4" is the embedded version of the language used on EDDIE hubs and probes. It understands integer, boolean, float, string as native types. It does provide any complex types (arrays, lists etc) without extending its dictionary.
 
