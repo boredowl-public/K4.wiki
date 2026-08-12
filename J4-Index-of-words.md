@@ -94,6 +94,8 @@ This index documents the words installed by the current J4 implementation used b
 | --- | --- |
 | [:](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-:) | Begin compiling a named J4 word. |
 | [;](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-;) | Finish the current compiled definition. |
+| [create](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-create) | Mark where a defining word creates and names a new word. |
+| [does>](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-does%3E) | Begin the runtime behaviour of words produced by create. |
 | [variable](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-variable) | Create a named variable whose execution pushes its variable reference. |
 | [constant](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-constant) | Bind the top object to a name; executing the name pushes that object. |
 | [persistent](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistent) | Create a variable whose value can be restored from the OptionsStore. |
