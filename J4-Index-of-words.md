@@ -102,6 +102,9 @@ This index documents the words installed by the current J4 implementation used b
 | [persists](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persists) | Write registered persistent-variable values to the OptionsStore. |
 | [fetch](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-fetch) | Fetch and push a variable's stored value. |
 | [store](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-store) | Store a value in a variable. |
+| [!self](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-!self) | Store an object inside the enclosing compiled word. |
+| [@self](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-@self) | Fetch the object stored inside the enclosing compiled word. |
+| [persistself](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistself) | Restore and register the enclosing word's self object for persistence. |
 | [createRecord](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-createRecord) | Create a mutable Record with keys declared by a comma-separated string. |
 | [record](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-record) | Store a number, Boolean, or String under an existing Record key. |
 | [tuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tuple) | Combine the current stack contents into one tuple object. |
