@@ -107,6 +107,13 @@ This index documents the words installed by the current J4 implementation used b
 | [persistself](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistself) | Restore and register the enclosing word's self object for persistence. |
 | [createRecord](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-createRecord) | Create a mutable Record with keys declared by a comma-separated string. |
 | [record](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-record) | Store a number, Boolean, or String under an existing Record key. |
+| [stamp](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-stamp) | Assign the current epoch-millisecond timestamp to a Record. |
+| [experiment](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-experiment) | Insert an Experiment row and report success. |
+| [databaseexception](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-databaseexception) | Variable containing the last database error, or a blank String. |
+| [ed-settings](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ed%E2%80%90settings) | Select the system and run for ExperimentalData inserts. |
+| [ed-insert](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ed%E2%80%90insert) | Insert a Record as JSON into ExperimentalData. |
+| [env-settings](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-env%E2%80%90settings) | Select the system for Environment inserts. |
+| [env-record](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-env%E2%80%90record) | Insert a Record as JSON into Environment. |
 | [tuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tuple) | Combine the current stack contents into one tuple object. |
 | [detuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-detuple) | Push a selected tuple element. |
 
