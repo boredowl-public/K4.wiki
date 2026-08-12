@@ -9,7 +9,7 @@ This index documents the words installed by the current J4 implementation used b
 | Word | Function |
 | --- | --- |
 | [(*](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%28%2A%29 | Begin a comment block. |
-| [*)](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%2A%29) | End a comment block begun by `(*`. |
+| [\*)](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%2A%29) | End a comment block begun by `(*`. |
 | [words](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-words) | List the words currently installed in the J4 dictionary. |
 | [debugw](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-debugw) | Display diagnostic information for a named word. |
 | [forget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-forget) | Remove a named word from the dictionary. |
