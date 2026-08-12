@@ -147,6 +147,9 @@ This index documents the words installed by the current J4 implementation used b
 
 ## Signals and dashboards
 
+See [Dashboard widgets](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-widgets) for the common description syntax, placement rules, parameters, generated words, and examples for every available widget.
+
+
 | Word | Function |
 | --- | --- |
 | [signal](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-signal) | Send a signal through the current K4 connection. |
