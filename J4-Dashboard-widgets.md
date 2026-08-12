@@ -47,6 +47,7 @@ This creates J4 input words named **Root.trace1**, **Root.trace2**, and so on. B
 | [BUTTON](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-BUTTON) | A push button or two-state slide switch that calls a named J4 word. |
 | [DIGITS](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-DIGITS) | A fixed-width seven-segment numeric display. |
 | [GAUGE](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-GAUGE) | A bounded analogue gauge for a single numeric value. |
+| [LABEL](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-LABEL) | A read-only, full-width text box for displaying formatted J4 values. |
 | [OGRAPH](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-OGRAPH) | A scrolling time-axis oscillograph with up to seven traces. |
 | [PLOT2D](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-PLOT2D) | An x-y plot with up to seven traces and optional connecting lines. |
 
