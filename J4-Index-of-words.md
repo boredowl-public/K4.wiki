@@ -111,6 +111,7 @@ This index documents the words installed by the current J4 implementation used b
 | [experiment](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-experiment) | Insert an Experiment row and report success. |
 | [databaseexception](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-databaseexception) | Variable containing the last database error, or a blank String. |
 | [ed-settings](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ed%E2%80%90settings) | Select the system and run for ExperimentalData inserts. |
+| [ed-row](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ed%E2%80%90row) | Push the row number for the next ExperimentalData insert. |
 | [ed-insert](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ed%E2%80%90insert) | Insert a Record as JSON into ExperimentalData. |
 | [env-settings](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-env%E2%80%90settings) | Select the system for Environment inserts. |
 | [env-record](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-env%E2%80%90record) | Insert a Record as JSON into Environment. |
