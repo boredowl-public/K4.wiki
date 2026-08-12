@@ -4,6 +4,12 @@
 
 This wiki provides an on-line reference for the K4 language and operating system
 
+##K4 vs J4.  
+
+"K4" is the embedded version of the language used on EDDIE hubs and probes. It understands integer, boolean, float, string as native types. It does provide any complex types (arrays, lists etc) without extending its dictionary.
+
+"J4" is the Java implementation of the language, used in the KAT desktop for automation and dashboard management. It supports the same native types as K4 (except that all numbers are floats). However the type of an object in J4 is carried with the object and use of an object where type semantics are important will cause an error.
+
 ## Language Topics
 
 [Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
