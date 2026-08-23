@@ -168,6 +168,8 @@ See [Dashboard widgets](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-
 | [signal](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-signal) | Send a signal through the current K4 connection. |
 | [dashboard](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-dashboard) | Create or select a named dashboard. |
 | [widget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-widget) | Create a dashboard widget and its associated J4 words. |
+| [twidget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-twidget) | Create a dashboard widget on a named tab. |
+| [tabs](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tabs) | Assign named tabs to a dashboard cell. |
 | [render](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-render) | Render or refresh the current dashboard. |
 | [attach](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-attach) | Associate an incoming signal number with a handler word. |
 | [detach](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-detach) | Remove a signal-handler association. |
