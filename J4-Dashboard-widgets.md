@@ -32,6 +32,8 @@ Row and column positions are zero-based. Spans smaller than one are treated as o
 
 ## Tabbed cells
 
+Dashboard cells can contain several stacked layers of widgets. The layers are called tabs, and have label with the tab name. Clicking on that label brings that tab to the top and hides all others.
+
 Use **tabs** to assign one or more named tabs to a dashboard cell. The horizontal and vertical spans follow the row and column, and the final string is a comma-separated list of tab names:
 
 ~~~forth
