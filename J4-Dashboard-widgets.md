@@ -2,7 +2,7 @@
 
 [← J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words)
 
-J4 creates KAT dashboard widgets with the **widget** word. A dashboard must first be created or selected with **dashboard**.
+J4 creates KAT dashboard widgets with the **widget** word. Widgets can also be placed on named tabs with **tabs** and **twidget**. A dashboard must first be created or selected with **dashboard**.
 
 ## General description syntax
 
@@ -29,6 +29,22 @@ row column horizontal-span vertical-span ." #Name:TYPE(...)" widget
 ~~~
 
 Row and column positions are zero-based. Spans smaller than one are treated as one.
+
+## Tabbed cells
+
+Use **tabs** to assign one or more named tabs to a dashboard cell. The horizontal and vertical spans follow the row and column, and the final string is a comma-separated list of tab names:
+
+~~~forth
+row column horizontal-span vertical-span ." TabName1,TabName2" tabs
+~~~
+
+Each tab name must be globally unique and must not conflict with an existing J4 word. Defining the tabs creates a J4 word for each tab name. Use that word with **twidget** to place widgets on the tab:
+
+~~~forth
+TabName1 ." Name:TYPE(...)" twidget
+~~~
+
+Multiple widgets can be assigned to the same tab. A widget with the same root name replaces the previous widget on that tab. Use **twidget**, rather than **widget**, for a cell containing tabs. Recreating a dashboard removes its previous tab-name words so the same dashboard definition can be run again.
 
 ## Multiple traces
 
@@ -57,6 +73,8 @@ This creates J4 input words named **Root.trace1**, **Root.trace2**, and so on. B
 2 2 ." Laboratory" dashboard
 0 0 ." RPM:DIGITS(n=5,dec=0)" widget
 1 0 ." Speed:GAUGE(units=RPM,min=0,max=500)" widget
-0 1 2 1 ." #Shaft:OGRAPH(min=0,max=500,time=60)" widget
+0 1 2 1 ." Overview,History" tabs
+Overview ." Shaft:OGRAPH(min=0,max=500,time=60)" twidget
+History ." Saved:LABEL(Size=Medium,Align=Centre,Prefix=Saved:_,Suffix=_records)" twidget
 render
 ~~~
