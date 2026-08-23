@@ -1,5 +1,7 @@
 [μEDDIE system words](https://github.com/boredowl-public/K4/wiki/muEDDIE-System-Words)
 
+[Uniprobe system words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
+
 [J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words) | **K4 Index of words**
 
 ### Welcome to the K4 wiki!
