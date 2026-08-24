@@ -19,7 +19,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Dictionaries-and-Words).   
-[Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies).
+[Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies).   
 [Defining new words](https://github.com/boredowl-public/K4/wiki/Creating-New-Words).  
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).  
