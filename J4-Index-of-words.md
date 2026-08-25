@@ -23,6 +23,9 @@ This index documents the words installed by the current J4 implementation used b
 | [-](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%E2%80%90) | Subtract the top number from the preceding number. |
 | [*](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-*) | Multiply two numbers. |
 | [/](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90--) | Divide the preceding number by the top number. |
+| [>](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-greater%E2%80%90than) | Test whether the preceding number is greater than the top number. |
+| [<](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-less%E2%80%90than) | Test whether the preceding number is less than the top number. |
+| [=](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-equals) | Test whether two numbers are equal. |
 | [pi](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-pi) | Push the mathematical constant pi. |
 | [e](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-e) | Push Euler's number. |
 | [sin](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-sin) | Calculate the sine of an angle in radians. |
@@ -101,7 +104,9 @@ This index documents the words installed by the current J4 implementation used b
 | [persistent](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistent) | Create a variable whose value can be restored from the OptionsStore. |
 | [persists](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persists) | Write registered persistent-variable values to the OptionsStore. |
 | [fetch](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-fetch) | Fetch and push a variable's stored value. |
+| [@](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-@) | Fetch and push a variable's stored value; alias for `fetch`. |
 | [store](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-store) | Store a value in a variable. |
+| [!](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-!) | Store a value in a variable; alias for `store`. |
 | [!self](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-!self) | Store an object inside the enclosing compiled word. |
 | [@self](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-@self) | Fetch the object stored inside the enclosing compiled word. |
 | [persistself](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistself) | Restore and register the enclosing word's self object for persistence. |
