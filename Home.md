@@ -31,3 +31,7 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).   
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames)
+
+## Examples and Cheat Sheets
+
+[KAT data recording cheat sheet](https://github.com/boredowl-public/K4/wiki/KAT-Data-Recording-Cheat-Sheet) — Create experiment runs, record J4 data, understand when recording stops, and export CSV files from KAT.
