@@ -171,6 +171,9 @@ See [Dashboard widgets](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-
 | Word | Function |
 | --- | --- |
 | [signal](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-signal) | Send a signal through the current K4 connection. |
+| [xexec](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-xexec) | Run a command on a K4 logical unit and wait for acknowledgement. |
+| [xexec!](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-xexec%21) | Run a command on a K4 logical unit without waiting for acknowledgement. |
+| [xinterrupt](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-xinterrupt) | Send an execution interrupt to a K4 logical unit. |
 | [dashboard](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-dashboard) | Create or select a named dashboard. |
 | [widget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-widget) | Create a dashboard widget and its associated J4 words. |
 | [twidget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-twidget) | Create a dashboard widget on a named tab. |
