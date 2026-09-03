@@ -123,6 +123,23 @@ This index documents the words installed by the current J4 implementation used b
 | [tuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tuple) | Combine the current stack contents into one tuple object. |
 | [detuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-detuple) | Push a selected tuple element. |
 
+## Arrays
+
+See [KAT Arrays](https://github.com/boredowl-public/K4/wiki/J4-KAT-Array-Words) for array concepts, multidimensional indexing, mutability, iteration, and complete examples.
+
+| Word | Function |
+| --- | --- |
+| [array](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-array) | Define a named, fixed-size multidimensional array. |
+| [dynarray](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-dynarray) | Define a named array with a growing highest dimension. |
+| [append](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-append) | Append one complete slice to a dynamic array. |
+| [arrayfill](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-arrayfill) | Fill every cell of a static array with independent copies. |
+| [arrayclear](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-arrayclear) | Empty a dynamic array or unassign every cell of a static array. |
+| [arrayfreeze](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-arrayfreeze) | Convert a dynamic array to a static array in place. |
+| [.size](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-.size) | Return the current size of an array dimension. |
+| ['](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%27) | Push a word reference without executing it. |
+| [apply](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-apply) | Invoke a word once for every array element. |
+| [arrayput](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-arrayput) | Replace the current array element from an applied word. |
+
 ## Conditionals and loops
 
 | Word | Function |
