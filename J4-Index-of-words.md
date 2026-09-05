@@ -122,6 +122,20 @@ This index documents the words installed by the current J4 implementation used b
 | [env-record](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-env%E2%80%90record) | Insert a Record as JSON into Environment. |
 | [tuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tuple) | Combine the current stack contents into one tuple object. |
 | [detuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-detuple) | Push a selected tuple element. |
+| [untuple](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-untuple) | Remove a tuple and push all of its elements in tuple order. |
+
+## Frames
+
+J4 frames follow the K4 frame model. See [J4 Frames](https://github.com/boredowl-public/K4/wiki/J4-Frames) for concepts and examples.
+
+| Word | Function |
+| --- | --- |
+| [{](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%7B) | Open a frame with arguments and locals. |
+| [}](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%7D) | Close the current frame and discard its working values. |
+| [()](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%28%29) | Fetch a frame argument by its one-based index. |
+| [#ld](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%23ld) | Fetch a frame local by its one-based index. |
+| [#st](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%23st) | Store a value in a frame local by its one-based index. |
+| [->}](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-%E2%80%90%3E%7D) | Close the frame while preserving a specified number of return values. |
 
 ## Arrays
 
