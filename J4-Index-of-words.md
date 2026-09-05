@@ -176,8 +176,8 @@ See [KAT Arrays](https://github.com/boredowl-public/K4/wiki/J4-KAT-Array-Words) 
 | [while](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-while) | Continue a begin block while its Boolean condition is true. |
 | [repeat](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-repeat) | Complete a begin/while loop. |
 | [>r](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90--r) | Move the top data-stack object to the return stack. |
-| [r>](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-r-) | Move the top return-stack object to the data stack. |
-| [@r](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-@r) | Copy the top return-stack object to the data stack. |
+| [r<](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-r%28less%29) | Move the top return-stack object to the data stack. |
+| [r@](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-r@) | Copy the top return-stack object to the data stack. |
 
 ## Strings
 
