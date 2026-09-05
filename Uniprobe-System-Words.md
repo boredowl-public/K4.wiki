@@ -15,11 +15,13 @@ Uniprobe adds the following target-specific words to the standard K4 dictionary.
 
 Uniprobe uses `SERCOM3` for I²C. I²C addresses are masked to 10 bits.
 
+`iicr` and `iicwr` return the address of a shared internal read buffer, not the received bytes packed into a K4 integer. Read individual bytes from that address with memory-access words such as `@c`. The buffer remains valid only until the next `iicr` or `iicwr` operation.
+
 | Word | Stack effect | Description |
 | --- | --- | --- |
 | `iicw` | `i2c-address data byte-count -> success` | Writes `byte-count` bytes from the 32-bit `data` value, most-significant byte first, and returns true on success. `byte-count` must not exceed 4. A failed or timed-out transfer reports an execution error. |
-| `iicr` | `i2c-address byte-count -> data` | Reads up to 16 bytes, then returns the received bytes as one big-endian integer. Because a K4 integer is 32 bits on Uniprobe, use a byte count no greater than 4 when the returned value is required. A failed or timed-out transfer reports an execution error. |
-| `iicwr` | `i2c-address write-data write-byte-count read-byte-count -> read-data` | Performs one combined write/read transaction. Both byte counts must be in the range 1–4. The least-significant `write-byte-count` bytes of `write-data` are sent in big-endian order; received bytes are returned as a big-endian integer. |
+| `iicr` | `i2c-address byte-count -> read-buffer-address` | Reads 1 to 16 bytes into the shared internal read buffer and returns its address. The first received byte is at `read-buffer-address`, the second at `read-buffer-address 1+`, and so on. A failed or timed-out transfer reports an execution error. |
+| `iicwr` | `i2c-address write-data write-byte-count read-byte-count -> read-buffer-address` | Performs one combined write/read transaction and returns the address of the shared internal read buffer. `write-byte-count` must be 1 to 4 and `read-byte-count` must be 1 to 16. The least-significant `write-byte-count` bytes of `write-data` are sent in big-endian order. |
 | `iibs` | `range ->` | Scans the I²C bus and prints the responding addresses. The high byte of `range` is the first address and the low byte is the last; for example, `0x0877 iibs` scans `0x08` through `0x77`. |
 
 ## Non-volatile EEPROM
