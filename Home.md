@@ -2,6 +2,8 @@
 
 This wiki provides an on-line reference for the K4 language. 
 
+> **Learn and explore:** Read the [K4 Book](https://k4book.online/) for guided instruction, or visit the [KAT Wiki](https://github.com/boredowl-public/KAT/wiki) for the desktop application guide.
+
 K4 is used as the operating system control language for EDDIE hardware that uses the K4/RT operating system. 
 
 You would use the KAT application terminal to communicate with this hardware and execute K4 words remotely. KAT also allows you to embed the words that you develop in flash on the EDDIE device by editing and downloading blocks of code.
