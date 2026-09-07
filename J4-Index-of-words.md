@@ -193,6 +193,7 @@ See [KAT Arrays](https://github.com/boredowl-public/K4/wiki/J4-KAT-Array-Words) 
 | [stoi](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-stoi) | Parse a decimal or 0x-prefixed integer String and report success. |
 | [strip](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-strip) | Remove leading and trailing whitespace. |
 | [sreplace](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-sreplace) | Replace text and limit the result to a maximum length. |
+| [sysenv](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-sysenv) | Look up an operating-system environment variable, returning an empty String when it is unset. |
 
 ## Signals and dashboards
 
