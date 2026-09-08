@@ -226,13 +226,13 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
-|[`closew`](https://github.com/boredowl-public/K4/wiki/Word---closew) | Closes a write file with a given file descriptor        
-|[`closer`](https://github.com/boredowl-public/K4/wiki/Word---closer) | Closes a read file with a given file descriptor        
-|[`write`](https://github.com/boredowl-public/K4/wiki/Word---write) | Write bytes from address to file         
-|[`readn`](https://github.com/boredowl-public/K4/wiki/Word---readn) | Read n bytes into memory         
-|[`readd`](https://github.com/boredowl-public/K4/wiki/Word---readd) | Read bytes up to delimiter or size into memory          
-|[`openw`](https://github.com/boredowl-public/K4/wiki/Word---openw) | Open a file for writing         
-|[`openr`](https://github.com/boredowl-public/K4/wiki/Word---openr) | Open a file for reading         
+|✓[`closew`](https://github.com/boredowl-public/K4/wiki/Word---closew) | Closes a write file with a given file descriptor        
+|✓[`closer`](https://github.com/boredowl-public/K4/wiki/Word---closer) | Closes a read file with a given file descriptor        
+|✓[`write`](https://github.com/boredowl-public/K4/wiki/Word---write) | Write bytes from address to file         
+|✓[`readn`](https://github.com/boredowl-public/K4/wiki/Word---readn) | Read n bytes into memory         
+|✓[`readd`](https://github.com/boredowl-public/K4/wiki/Word---readd) | Read bytes up to delimiter or size into memory          
+|✓[`openw`](https://github.com/boredowl-public/K4/wiki/Word---openw) | Open a file for writing         
+|✓[`openr`](https://github.com/boredowl-public/K4/wiki/Word---openr) | Open a file for reading         
 |✓[`filesys?`](https://github.com/boredowl-public/K4/wiki/Word---filesys(question_mark)) | Report whether the current platform provides filesystem operations
 |✓[`file?`](https://github.com/boredowl-public/K4/wiki/Word---file(question_mark)) | Test whether a supplied filesystem path exists
 
