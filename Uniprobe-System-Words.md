@@ -10,6 +10,7 @@ Uniprobe adds the following target-specific words to the standard K4 dictionary.
 | --- | --- | --- |
 | `gpio` | `state output-number ->` | Reserved for setting a local output. The current Uniprobe implementation consumes both arguments but performs no I/O. |
 | `delay` | `milliseconds ->` | Sleeps the current K4 task for approximately the requested time. The minimum delay is one ThreadX tick, and execution can be interrupted. A negative duration reports an execution error. |
+| `spin` | `->` | Disables interrupts and spins the processor indefinitely. Because the processor no longer services the watchdog, the watchdog eventually resets and reboots the unit. |
 
 ## I²C
 
