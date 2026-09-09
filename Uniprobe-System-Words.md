@@ -12,6 +12,12 @@ Uniprobe adds the following target-specific words to the standard K4 dictionary.
 | `delay` | `milliseconds ->` | Sleeps the current K4 task for approximately the requested time. The minimum delay is one ThreadX tick, and execution can be interrupted. A negative duration reports an execution error. |
 | `spin` | `->` | Disables interrupts and spins the processor indefinitely. Because the processor no longer services the watchdog, the watchdog eventually resets and reboots the unit. |
 
+## Manufacturing
+
+| Word | Stack effect | Description |
+| --- | --- | --- |
+| `fe-sign` | `major minor -> success` | Writes the board-type major and minor values, together with a computed CRC, to the frontend identity EEPROM. Both values must be in `0..255`. The new identity takes effect after the board is rebooted. This word is used while the board is manufactured to set its board-type information and is not intended for general public use. *Jumper `J2` must be shorted while using `fe-sign`, and opened when the board is released from production.* |
+
 ## I²C
 
 Uniprobe uses `SERCOM3` for I²C. I²C addresses are masked to 10 bits.
