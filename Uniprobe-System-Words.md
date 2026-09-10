@@ -19,6 +19,15 @@ Uniprobe adds the following target-specific words to the standard K4 dictionary.
 | `fe-sign` | `major minor -> success` | Writes the board-type major and minor values, together with a computed CRC, to the frontend identity EEPROM. Both values must be in `0..255`. The new identity takes effect after the board is rebooted. This word is used while the board is manufactured to set its board-type information and is not intended for general public use. *Jumper `J2` must be shorted while using `fe-sign`, and opened when the board is released from production.* |
 | `fe-confirm` | `major minor -> matches` | Reads the frontend identity EEPROM immediately and returns true when it contains a validly signed board type matching `major` and `minor`; otherwise it returns false. Both values must be in `0..255`. No reboot is needed. |
 
+## Persistent system options
+
+These words use the backend-resident system-options record. The frontend override is a fallback: a valid identity read from the frontend EEPROM always takes priority.
+
+| Word | Stack effect | Description |
+| --- | --- | --- |
+| [`system-option`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-system%E2%80%90option) | `major minor -> success` | Stores a persistent fallback frontend major/minor identity. Values must be in `0..255`; the change takes effect after reboot and preserves any stored logical-address override. |
+| [`sysopt?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-sysopt%3F) | `-> valid` | Prints the stored frontend and logical-address overrides and returns whether the record has valid magic and CRC values. |
+
 ## I²C
 
 Uniprobe uses `SERCOM3` for I²C. I²C addresses are masked to 10 bits.
@@ -77,6 +86,19 @@ Uniprobe provides two IN1 frequency measurements. `ifreq` is the filtered recipr
 | `freq` | `-> hertz` | Returns the gated IN1 frequency, rounded to the nearest whole hertz. The default measurement interval is 250 ms. |
 | `freq-period` | `milliseconds ->` | Sets the gated frequency measurement interval and restarts the measurement. Values less than 1 select 1 ms; excessively large values are clamped to the timer's supported maximum. |
 | `freq-timeout` | `milliseconds ->` | Sets the stopped-shaft timeout for IN1. When no rising edge arrives within the interval, frequency measurements become zero. Zero or a negative value disables the timeout; excessively large values are clamped. |
+
+## APQ232 digital I/O and PWM
+
+These words are installed only when the backend resolves an APQ232 frontend. PWM channel 0 is PA06 on TCC1. Channels 1 and 2 are PA00 and PA01 on TCC2; they have independent duty values but share a frequency.
+
+| Word | Stack effect | Description |
+| --- | --- | --- |
+| [`wrio`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-wrio) | `state index ->` | Controls a backend output. Index 0 is the active-low `ADCRESET` signal; the supplied state is logical rather than electrical. |
+| [`rdio`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-rdio) | `-> input-bits` | Returns backend inputs as logical asserted bits. Bit 0 is the active-low `ADCINT` input. |
+| [`pwmset`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwmset) | `hertz -> success` | Sets all three PWM channels to one frequency. |
+| [`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90freq) | `channel hertz -> success` | Sets a channel's timer frequency; channels 1 and 2 necessarily change together. |
+| [`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90per) | `channel -> period-count` | Returns the channel's current 16-bit timer period value. |
+| [`pwm`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm) | `channel counts -> success` | Sets a channel's duty compare count from zero through its current period. |
 
 ## Logical-unit identity
 
