@@ -302,6 +302,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
   
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
+|✓[`assert`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-assert) | Continue when the Boolean condition is true; terminate execution when it is false
 |✓[`switch`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-switch) | Begin selector-based conditional execution
 |✓[`case`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-case) | Begin a branch that runs when its value matches the current switch selector
 |✓[`default`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-default) | Begin the final branch used when no case matches
