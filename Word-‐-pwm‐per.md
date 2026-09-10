@@ -18,4 +18,4 @@ The APQ232 timers are 16-bit, so the returned value is at most 65535. This word 
 
 ### See also
 
-[`pwm`](https://github.com/boredowl-public/K4/wiki/Word---pwm), [`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word---pwm-freq), [`pwmset`](https://github.com/boredowl-public/K4/wiki/Word---pwmset)
+[`pwm`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm), [`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90freq), [`pwmset`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwmset)
