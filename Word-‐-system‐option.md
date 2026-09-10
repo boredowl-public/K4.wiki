@@ -20,4 +20,4 @@ An invalid argument or EEPROM transfer failure reports an execution error.
 
 ### See also
 
-[`sysopt?`](https://github.com/boredowl-public/K4/wiki/Word---sysopt(question_mark)), [`fe-sign`](https://github.com/boredowl-public/K4/wiki/Word---fe-sign), [`fe-confirm`](https://github.com/boredowl-public/K4/wiki/Word---fe-confirm), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
+[`sysopt?`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-sysopt%3F), `fe-sign`, `fe-confirm`, [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
