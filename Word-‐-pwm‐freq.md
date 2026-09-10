@@ -18,4 +18,4 @@ This word is installed only for the APQ232 frontend.
 
 ### See also
 
-[`pwmset`](https://github.com/boredowl-public/K4/wiki/Word---pwmset), [`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word---pwm-per), [`pwm`](https://github.com/boredowl-public/K4/wiki/Word---pwm)
+[`pwmset`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwmset), [`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90per), [`pwm`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm)
