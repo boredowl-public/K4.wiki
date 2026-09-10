@@ -158,6 +158,7 @@ See [KAT Arrays](https://github.com/boredowl-public/K4/wiki/J4-KAT-Array-Words) 
 
 | Word | Function |
 | --- | --- |
+| [assert](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-assert) | Continue when the Boolean condition is true; terminate execution when it is false. |
 | [if](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-if) | Execute the following clause when the Boolean condition is true. |
 | [ifz](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ifz) | Execute the following clause when the numeric value is zero. |
 | [ifnz](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-ifnz) | Execute the following clause when the numeric value is non-zero. |
