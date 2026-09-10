@@ -18,4 +18,4 @@ An EEPROM transfer failure reports an execution error rather than returning fals
 
 ### See also
 
-[`system-option`](https://github.com/boredowl-public/K4/wiki/Word---system-option), [`lu-address`](https://github.com/boredowl-public/K4/wiki/Word---lu-address), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
+[`system-option`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-system%E2%80%90option), `lu-address`, [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
