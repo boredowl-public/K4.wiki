@@ -18,4 +18,4 @@ This word is installed only for the APQ232 frontend. The PWM channels start at 1
 
 ### See also
 
-[`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word---pwm-freq), [`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word---pwm-per), [`pwm`](https://github.com/boredowl-public/K4/wiki/Word---pwm)
+[`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90freq), [`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90per), [`pwm`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm)
