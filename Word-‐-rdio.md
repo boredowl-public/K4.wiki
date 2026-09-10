@@ -18,4 +18,4 @@ This word is installed only when the Uniprobe resolves an APQ232 frontend.
 
 ### See also
 
-[`wrio`](https://github.com/boredowl-public/K4/wiki/Word---wrio), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
+[`wrio`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-wrio), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
