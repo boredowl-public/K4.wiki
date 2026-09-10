@@ -18,4 +18,4 @@ Channels 1 and 2 have independent duty registers but share their frequency. This
 
 ### See also
 
-[`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word---pwm-per), [`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word---pwm-freq), [`pwmset`](https://github.com/boredowl-public/K4/wiki/Word---pwmset)
+[`pwm-per`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90per), [`pwm-freq`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwm%E2%80%90freq), [`pwmset`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-pwmset)
