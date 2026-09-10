@@ -21,4 +21,4 @@ An unsupported index reports an execution error. This word is installed only whe
 
 ### See also
 
-[`rdio`](https://github.com/boredowl-public/K4/wiki/Word---rdio), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
+[`rdio`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-rdio), [Uniprobe System Words](https://github.com/boredowl-public/K4/wiki/Uniprobe-System-Words)
