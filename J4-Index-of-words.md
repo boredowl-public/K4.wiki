@@ -101,6 +101,10 @@ This index documents the words installed by the current J4 implementation used b
 | [does>](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-does-) | Begin the runtime behaviour of words produced by create. |
 | [variable](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-variable) | Create a named variable whose execution pushes its variable reference. |
 | [constant](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-constant) | Bind the top object to a name; executing the name pushes that object. |
+| [parameter](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-parameter) | Define a mutable value that is read directly and changed with its `.set` method. |
+| [.set](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-.set) | Replace a parameter instance's value. |
+| [class](https://github.com/boredowl-public/K4/wiki/J4-Objects#defining-a-class) | Mark the enclosing named colon definition as a class and constructor. |
+| [field](https://github.com/boredowl-public/K4/wiki/J4-Objects) | Declare a private per-instance class field with `Class.member field`. |
 | [persistent](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persistent) | Create a variable whose value can be restored from the OptionsStore. |
 | [persists](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-persists) | Write registered persistent-variable values to the OptionsStore. |
 | [fetch](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-fetch) | Fetch and push a variable's stored value. |
@@ -212,6 +216,11 @@ See [Dashboard widgets](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-
 | [twidget](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-twidget) | Create a dashboard widget on a named tab. |
 | [tabs](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-tabs) | Assign named tabs to a dashboard cell. |
 | [render](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-render) | Render or refresh the current dashboard. |
+| [sprite](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS#static-objects-and-sprites) | Record subsequent compiled canvas-method drawings as redrawable sprites. |
+| [unsprite](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS#static-objects-and-sprites) | Return subsequent canvas drawings to static geometry. |
+| [mouse-x](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS#mouse-position-and-clicks) | Variable containing the latest canvas mouse x coordinate. |
+| [mouse-y](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS#mouse-position-and-clicks) | Variable containing the latest canvas mouse y coordinate. |
+| [dashboard-click](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS#mouse-position-and-clicks) | Push the dashboard-local primary-click signal number. |
 | [attach](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-attach) | Associate an incoming signal number with a handler word. |
 | [detach](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-detach) | Remove a signal-handler association. |
 | [list-handlers](https://github.com/boredowl-public/K4/wiki/J4-Word-%E2%80%90-list%E2%80%90handlers) | List all registered signal handlers. |
