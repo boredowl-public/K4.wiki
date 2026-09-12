@@ -63,6 +63,7 @@ This creates J4 input words named **Root.trace1**, **Root.trace2**, and so on. B
 | Type | Purpose |
 | --- | --- |
 | [BUTTON](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-BUTTON) | A push button or two-state slide switch that calls a named J4 word. |
+| [CANVAS](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS) | A scalable retained drawing surface for static objects and redrawable sprites. |
 | [DIGITS](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-DIGITS) | A fixed-width seven-segment numeric display. |
 | [GAUGE](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-GAUGE) | A bounded analogue gauge for a single numeric value. |
 | [LABEL](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-LABEL) | A read-only, full-width text box for displaying formatted J4 values. |
