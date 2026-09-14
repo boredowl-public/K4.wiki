@@ -21,6 +21,7 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Dictionaries-and-Words).   
 [Vocabularies](https://github.com/boredowl-public/K4/wiki/Vocabularies).   
 [Defining new words](https://github.com/boredowl-public/K4/wiki/Creating-New-Words).  
+[Classes](https://github.com/boredowl-public/K4/wiki/K4-Classes).
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).  
 [Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures).    
@@ -295,6 +296,16 @@ StringBuffer, InputBuffer, and OutputBuffer are bounded by the implementation's 
 |✓[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate native integer cells after the most recently created word
 |✓[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate aligned byte storage after the most recently created word
 |✓[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word that pushes its parameter address
+
+### Classes
+
+Refer to [Classes in K4](https://github.com/boredowl-public/K4/wiki/K4-Classes) for constructors, member types, methods, visibility, instances, bound references, and native-extension support.
+
+| Word | Function |
+| -------------- | ---------------------------------------------------------- |
+|✓[`class`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-class) | Mark a named colon definition as a class constructor
+|✓[`field`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-field) | Declare a private, independently stored field for each class instance
+|✓[`parameter`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-parameter) | Create an independently stored value with a public `.set` selector
 
 ### Control Structures
 
