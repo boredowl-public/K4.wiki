@@ -64,7 +64,7 @@ Declare members at interpreter level after defining the class. A declaration is 
 | `class-name.shared variable` | One shared cell, initially zero | Public. Selecting it pushes its address for `@` or `!`. |
 | `class-name.scratch field` | One independent cell in each instance, initially zero | Private. Inside the class, selecting it pushes its address for `@` or `!`. |
 | `value constant class-name.factor` | One shared value | Private and read-only. Inside the class, selecting it pushes the value. |
-| `value parameter class-name.amount` | One independent value in each instance | Public. Selecting it reads the value; `.amount` reads, `.amount.set` writes. |
+| `value parameter class-name.amount` | One independent value in each instance | Public. Selecting it reads the value; `.set` writes it. |
 
 For example:
 
