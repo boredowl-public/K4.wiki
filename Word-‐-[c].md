@@ -1,4 +1,6 @@
-# ]c
+# [c]
+
+> **Update — 20 September 2026:** The byte-indexing word `]c` has been renamed to `[c]`. Its stack effect and indexing behaviour are unchanged. Update existing K4 source to use `[c]`; the old spelling is no longer registered.
 
 Pop a number of characters (bytes) from the stack and then a memory address. Calculates the memory address that many characters ahead of the given address and pushes it.
 
@@ -6,19 +8,19 @@ Allows for byte array indexing and string lookup.
 
 ### Stack Notation
 
-`<address> <n> ] -> <address+n(bytes)>`   
+`<address> <n> [c] -> <address+n(bytes)>`   
 
 ### Example:
 
 `>." ABCDEFGHIJK"`      
 `>$> .`      
 `ABCDEFGHIJK>`      
-`>$> 3 ]c fetch emit `      
-`D>
-`>$> 4 ]c .s`      
+`>$> 3 [c] @c emit `      
+`D>`
+`>$> 4 [c] .s`      
 `EFGHIJK>`      
 `>`      
-`>\Z $> 4 ]c !c $> .s`     
+`>\Z $> 4 [c] !c $> .s`     
 `ABCDZFGHIJK>`    
 
 The example puts the string 'ABCDEFGHIJK' into the system StringBuffer.    
@@ -28,8 +30,5 @@ The final line stores the character `Z` at the position of the original `E` and 
 
 ### See also:
 
-]
-fetch
-!c
-$>
+[`[]`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-%5B%5D) `@c` `!c` `$>`
 
