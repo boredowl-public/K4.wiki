@@ -277,8 +277,8 @@ StringBuffer, InputBuffer, and OutputBuffer are bounded by the implementation's 
 |✓[`MAXSTR`](https://github.com/boredowl-public/K4/wiki/Word---MAXSTR) | Push the size of the largest string to be stored in either the StringBuffer or OutputBuffer         
 |✓[`!->`](https://github.com/boredowl-public/K4/wiki/Word---!-(greater)) | Copy unchecked source bytes into StringBuffer
 |✓[`->`](https://github.com/boredowl-public/K4/wiki/Word----(greater)) | Copy a recognised K4 string into StringBuffer
-|✓[`]c`](https://github.com/boredowl-public/K4/wiki/Word---]c) | Calculate the offset in bytes from an address. For character array indexing            
-|✓[`]`](https://github.com/boredowl-public/K4/wiki/Word---]) | Calculate the offset in numbers from an address. For integer/float array indexing             
+|✓[`[c]`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-%5Bc%5D) | Calculate the offset in bytes from an address. For character array indexing            
+|✓[`[]`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-%5B%5D) | Calculate the offset in numbers from an address. For integer/float array indexing             
 
 ### Dictionary
 
