@@ -24,6 +24,6 @@ The example declares a variable `a` with five numbers in total (original paramet
 
 ### See also:
 
-[`[c]`](https://github.com/boredowl-public/K4/wiki/Word---%5Dc)   
+[`[c]`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-%5Bc%5D)   
 [`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc)   
 [`fetch`](https://github.com/boredowl-public/K4/wiki/Word---fetch)   
