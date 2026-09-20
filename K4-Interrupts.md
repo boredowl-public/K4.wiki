@@ -12,11 +12,56 @@ When the interrupt 'fires', the K4 system is made aware of this event, it sees i
 
 ## What is an interrupt vector?
 
-Each interrupt source has an associated 'vector'. K4 uses a number for each vector (typically 0 to 16, but the upper value may be higher or lower depending on your system). For instance in all K4 systems, interrupt vector 0 is a one second tick, other vectors depend on the system. To each vector we can attach a K4 word that is executed when the interrupt fires.
+Each interrupt source has an associated 'vector'. K4 uses a number for each vector (0 to 31 in the current standard implementation, or `0x00` to `0x1F`). For instance in all K4 systems, interrupt vector 0 is a one second tick, other vectors depend on the system. To each vector we can attach a K4 word that is executed when the interrupt fires.
 
-If a vector has no associated word, nothing happens and the event is lost.
+An interrupt runs only when its vector has an enabled handler. Received application signals use the fallback and mailbox rules below.
 
 To associate a vector with a word, we use the `vector` word. This takes a word and a number and creates an association. If we want do dis-associate a vector from a word, we simply assign the word `nop` to the vector and the vector is unassigned.
+
+## Interrupts fired by received signals
+
+> **Update — 20 September 2026:** Standard K4 supports 32 vectors, `0x00`–`0x1F` (decimal 0–31). The shared EDDIE runtime, used by systems such as μEDDIE, routes received application signal groups to vectors `0x08`–`0x1F`.
+
+The dedicated range is **`0x8080`–`0x81FF`**, not the whole `0x8xxx` region. Each group contains 16 signal numbers: `x` below means any hexadecimal digit from `0` to `F`.
+
+| Received signal group | Interrupt vector |
+| --- | --- |
+| `0x808x` | `0x08` (8) |
+| `0x809x` | `0x09` (9) |
+| `0x80Ax` | `0x0A` (10) |
+| … | … |
+| `0x80Fx` | `0x0F` (15) |
+| `0x810x` | `0x10` (16) |
+| … | … |
+| `0x81Fx` | `0x1F` (31) |
+
+Within this range, the vector is `(signal_number >> 4) & 0x1F`. The low four bits distinguish signals within a group; the handler reads the complete signal number to distinguish them.
+
+The group vector is used only when it has an assigned handler other than `nop` and is enabled. Otherwise the application signal falls back to **vector 3**. Application signals outside this range also use vector 3. Assign and enable vector 3 to run a fallback handler. Runtime control/protocol signals handled internally are not application-mailbox notifications.
+
+### Registering a signal handler
+
+This example consumes one signal from the `0x808x` group. Replace the four `drop` words with application processing that preserves stack balance:
+
+```forth
+: receive808
+    signal? if
+        signal@
+        drop drop drop drop
+        signal-
+    then
+;
+0x08 vector receive808
+true 0x08 ienable
+```
+
+`vector` assigns the handler and initially disables that vector, so enable it afterwards with `ienable`. Register a fallback handler separately with `3 vector <handler-name>` and `true 3 ienable`.
+
+`signal@` claims the oldest pending signal and pushes `( source signal-number length payload-address )`, with the payload address on top. Process or copy the payload before calling `signal-`. This consumes the claimed signal and schedules the vector for the next queued signal, if any. The mailbox remains FIFO; these are not separate queues per vector.
+
+Inside an interrupt handler, `signal?` is true only when the head signal belongs to that handler's vector. A handler must not drain signals assigned to another vector. Foreground code may inspect signals regardless of their selected vector. Interrupt handlers do not nest; keep each handler short and leave the data stack balanced.
+
+See [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for sending and mailbox details.
 
 ## When do interrupts execute?
 
@@ -28,7 +73,7 @@ Each interrupt vector can be enabled or disabled using the `ienable` word.
 
 ## An Example
 
-`: tick \. emit` - creates a word that will print a '.' when it runs.   
+`: tick \. emit ;` - creates a word that will print a '.' when it runs.   
 
 `0 vector tick` - associates the `tick` word with interrupt vector 0 (the system 1s tick).    
 
