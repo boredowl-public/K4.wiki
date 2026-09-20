@@ -190,6 +190,8 @@ Block operations use the platform-owned BlockBuffer described under [System Buff
 ### Interrupts
 
 See: [K4 Interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts) for an explanation of interrupts in K4 systems.
+
+Standard K4 supports 32 vectors (`0x00`–`0x1F`). In the shared EDDIE runtime, received application signals `0x8080`–`0x81FF` select vectors `0x08`–`0x1F` in groups of 16: `0x808x` → `0x08`, through `0x81Fx` → `0x1F`, where `x` is `0`–`F`. A group without an assigned, enabled handler falls back to vector `3`; other application signals also use vector `3`. See [signal-triggered interrupts](https://github.com/boredowl-public/K4/wiki/K4-Interrupts#interrupts-fired-by-received-signals) for the mapping, fallback rules and handler example.
         
 | Word | Function |
 | -------------- | ---------------------------------------------------------- |
