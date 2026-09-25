@@ -4,7 +4,77 @@
 
 J4 classes group behaviour and storage. A class can create named instances, provide methods, share static members, and give every instance its own parameters and private fields.
 
-## Defining a class## Members through stack references
+## Defining a class
+
+Put `class` inside a named colon definition:
+
+~~~forth
+: Point class
+  _.y.set
+  _.x.set
+  7 _.hidden !
+;
+~~~
+
+The class body is its constructor. It runs whenever the class creates an instance. Constructor arguments remain on the data stack and are consumed normally.
+
+## Declaring members
+
+Members are declared with a qualified `Class.member` name.
+
+~~~forth
+0 parameter Point.x
+0 parameter Point.y
+Point.hidden field
+Point.count variable
+42 constant Point.answer
+~~~
+
+| Declaration | Visibility | Storage |
+| --- | --- | --- |
+| `Class.member variable` | Public | Static: shared by the class and all instances |
+| `value constant Class.member` | Available inside class methods | Static: one shared value |
+| `value parameter Class.member` | Public getter and `.set` method | Instance: independent value for every instance |
+| `Class.member field` | Private to methods running on that instance | Instance: independent variable storage |
+
+Declare all instance members before creating instances. Members added later are available only to instances created afterward.
+
+## Defining methods
+
+Define a method with a qualified name:
+
+~~~forth
+: Point.secret _.hidden @ ;
+: Point.move-y _.y.set ;
+~~~
+
+Inside a constructor or method, `_` means the current receiver. Use `_.member` to access its parameters, fields and methods. A private field cannot be addressed from outside the instance, even by using another instance name inside a method.
+
+## Creating and using instances
+
+Execute the class followed by a new instance name. The constructor runs immediately.
+
+~~~forth
+10 20 Point p1
+30 40 Point p2
+
+p1.x .
+p1.y .
+99 p1.x.set
+p1.secret .
+~~~
+
+Executing an instance name by itself pushes an object reference. Public methods and members are selected with dot notation, such as `p1.x`, `p1.x.set` and `p1.secret`.
+
+Each instance has independent instance storage, while static variables are shared:
+
+~~~forth
+1 Point.count !
+p1.count @ .
+p2.count @ .
+~~~
+
+## Members through stack references
 
 Use `$.<selector>` when a class or instance reference is already on top of the data stack. The selector is written directly in the token, for example `$.secret`, `$.x` or `$.x.set`; it is not a string taken from the stack.
 
@@ -74,76 +144,6 @@ Member resolution checks privacy before entering the selected method, and restor
 ### Invalid selectors
 
 An empty stack, a value that is not a class or instance reference, an unknown member, or inaccessible instance storage causes an error. `$.`, a trailing dot, and empty path segments such as `$.x..set` are invalid. Stack selectors cannot be used as definition names or quoted as existing dictionary words. The selector spelling inside a string remains ordinary text.
-
-
-
-Put `class` inside a named colon definition:
-
-~~~forth
-: Point class
-  _.y.set
-  _.x.set
-  7 _.hidden !
-;
-~~~
-
-The class body is its constructor. It runs whenever the class creates an instance. Constructor arguments remain on the data stack and are consumed normally.
-
-## Declaring members
-
-Members are declared with a qualified `Class.member` name.
-
-~~~forth
-0 parameter Point.x
-0 parameter Point.y
-Point.hidden field
-Point.count variable
-42 constant Point.answer
-~~~
-
-| Declaration | Visibility | Storage |
-| --- | --- | --- |
-| `Class.member variable` | Public | Static: shared by the class and all instances |
-| `value constant Class.member` | Available inside class methods | Static: one shared value |
-| `value parameter Class.member` | Public getter and `.set` method | Instance: independent value for every instance |
-| `Class.member field` | Private to methods running on that instance | Instance: independent variable storage |
-
-Declare all instance members before creating instances. Members added later are available only to instances created afterward.
-
-## Defining methods
-
-Define a method with a qualified name:
-
-~~~forth
-: Point.secret _.hidden @ ;
-: Point.move-y _.y.set ;
-~~~
-
-Inside a constructor or method, `_` means the current receiver. Use `_.member` to access its parameters, fields and methods. A private field cannot be addressed from outside the instance, even by using another instance name inside a method.
-
-## Creating and using instances
-
-Execute the class followed by a new instance name. The constructor runs immediately.
-
-~~~forth
-10 20 Point p1
-30 40 Point p2
-
-p1.x .
-p1.y .
-99 p1.x.set
-p1.secret .
-~~~
-
-Executing an instance name by itself pushes an object reference. Public methods and members are selected with dot notation, such as `p1.x`, `p1.x.set` and `p1.secret`.
-
-Each instance has independent instance storage, while static variables are shared:
-
-~~~forth
-1 Point.count !
-p1.count @ .
-p2.count @ .
-~~~
 
 ## Complete example
 
