@@ -11,6 +11,7 @@ The technical reference for K4 can be found [here](https://github.com/boredowl-p
 - [Variables, constants and parameters](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants)
 - [Objects, classes and instances](https://github.com/boredowl-public/K4/wiki/J4-Objects)
 
+- [Members through stack references: `$.<selector>`](https://github.com/boredowl-public/K4/wiki/J4-Objects#members-through-stack-references)
 
 ## KAT Dashboards and Widgets
 
