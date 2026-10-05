@@ -18,3 +18,7 @@ The technical reference for K4 can be found [here](https://github.com/boredowl-p
 A dashboard is a customisable window in the KAT application. When KAT is used as a development environment, these windows are viewable components of the entire application. For deployment of user facing systems, KAT can be run in "kiosk" mode that only displays the dashboard window. It is also possible to use KAT in "headless" mode where it has no visible components, but runs as a communications gateway between EDDIE hardware and wider communications networks. In all three modes, J4 plays a role in customizing KAT's behaviour to suit your application.
 
 The [J4 dashboard control words and widget types](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-widgets) are documented separately. Canvas drawing, including static objects and sprites, is described on the [CANVAS widget page](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-CANVAS).
+
+## ZeroMQ publishing
+
+See [J4 ZeroMQ](J4-ZeroMQ) for the `ZMQ` vocabulary, `publisher`, `.send`, `.close` and `.reopen`, including stack effects, delivery limits, a J4 publisher example and a matching Python subscriber.
