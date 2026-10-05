@@ -12,6 +12,19 @@ This index documents the words installed by the current J4 implementation used b
 
 `$.<selector>` is interpreter/compiler syntax rather than an installed dictionary word.
 
+## ZeroMQ publishing
+
+See [J4 ZeroMQ](J4-ZeroMQ) for support limits and J4 publisher/Python subscriber examples.
+
+| Word | Function |
+| --- | --- |
+| [vocab ZMQ](J4-ZeroMQ#vocab-and-setvocab) | Create the ZMQ vocabulary and load its words. |
+| [setvocab ZMQ](J4-ZeroMQ#vocab-and-setvocab) | Select the existing ZMQ vocabulary. |
+| [publisher](J4-ZeroMQ#publisher) | `( endpoint -- )` Bind a named PUB socket. |
+| [.send](J4-ZeroMQ#send) | `( topic value -- )` Send topic and value as two UTF-8 frames. |
+| [.close](J4-ZeroMQ#close) | `( -- )` Close the publisher. |
+| [.reopen](J4-ZeroMQ#reopen) | `( -- )` Rebind the original endpoint. |
+
 ## Core
 
 | Word | Function |
