@@ -1,4 +1,4 @@
-J4 supports ZeroMQ (0MQ) publishing through the **ZMQ vocabulary**, backed by the pure-Java **JeroMQ 0.6.0** implementation. External subscribers, including Python programs using PyZMQ, can receive these messages over TCP.
+J4 supports ZeroMQ (0MQ) publishing through an explicitly installed **publisher class**, backed by the pure-Java **JeroMQ 0.6.0** implementation. External subscribers, including Python programs using PyZMQ, can receive these messages over TCP.
 
 [ J4 language reference ](J4-Language-Reference) | [ J4 word index ](J4-Index-of-words)
 
@@ -6,8 +6,9 @@ J4 supports ZeroMQ (0MQ) publishing through the **ZMQ vocabulary**, backed by th
 
 | Word or syntax | Stack effect | Purpose |
 |---|---|---|
-| `vocab ZMQ` | `( -- )` | Create the vocabulary and load its words. Repeating it is an error. |
+| `vocab ZMQ` | `( -- )` | Create an empty vocabulary. Repeating it is an error. |
 | `setvocab ZMQ` | `( -- )` | Select the existing vocabulary. |
+| `install publisher` | `( -- )` | Install the publisher class in the current vocabulary. |
 | `publisher name` | `( endpoint -- )` | Bind a named PUB socket to the endpoint string. |
 | `name.send` | `( topic value -- )` | Publish a string topic and printable value. |
 | `name.close` | `( -- )` | Close the publisher. |
@@ -15,7 +16,15 @@ J4 supports ZeroMQ (0MQ) publishing through the **ZMQ vocabulary**, backed by th
 
 ## vocab and setvocab
 
-Run `vocab ZMQ` once to create the vocabulary and load the publisher class, then `setvocab ZMQ` to select it. Return to an existing vocabulary with `setvocab ZMQ`; repeating `vocab ZMQ` is an error. Vocabulary creation and selection are interpreter declarations.
+`vocab name` and `setvocab name` are general-purpose vocabulary words. `vocab ZMQ` creates an empty vocabulary; the name ZMQ has no special behaviour. `setvocab ZMQ` selects it. Repeating vocabulary creation is an error. `vocab` is an interpreter declaration; `setvocab` can also be compiled into a word, and `!vocab` selects a vocabulary using a string from the stack.
+
+## install
+
+**Syntax:** `install publisher`. **Stack:** `( -- )`.
+
+Explicitly installs the publisher class in the current vocabulary. This is an interpreter-only declaration. Unknown installer names and an existing local word named `publisher` are errors. Installation does not open a socket; creating a publisher instance does.
+
+You can use any vocabulary name, or install directly into the root vocabulary `_`. Creating or selecting a vocabulary never installs publisher automatically. In a fresh interpreter, `install publisher` alone is sufficient before creating a publisher instance. Existing scripts that relied on `vocab ZMQ` to load publisher must add `install publisher` after selecting the intended vocabulary.
 
 ## publisher
 
@@ -48,6 +57,7 @@ Create the publisher in J4:
 ~~~forth
 vocab ZMQ
 setvocab ZMQ
+install publisher
 ." tcp://*:5555" publisher updates
 ~~~
 
