@@ -18,8 +18,9 @@ See [J4 ZeroMQ](J4-ZeroMQ) for support limits and J4 publisher/Python subscriber
 
 | Word | Function |
 | --- | --- |
-| [vocab ZMQ](J4-ZeroMQ#vocab-and-setvocab) | Create the ZMQ vocabulary and load its words. |
+| [vocab ZMQ](J4-ZeroMQ#vocab-and-setvocab) | Create an empty vocabulary; ZMQ is an ordinary user-chosen name. |
 | [setvocab ZMQ](J4-ZeroMQ#vocab-and-setvocab) | Select the existing ZMQ vocabulary. |
+| [install publisher](J4-ZeroMQ#install) | `( -- )` Explicitly install publisher in the current vocabulary. |
 | [publisher](J4-ZeroMQ#publisher) | `( endpoint -- )` Bind a named PUB socket. |
 | [.send](J4-ZeroMQ#send) | `( topic value -- )` Send topic and value as two UTF-8 frames. |
 | [.close](J4-ZeroMQ#close) | `( -- )` Close the publisher. |
