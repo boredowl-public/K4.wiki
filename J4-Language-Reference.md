@@ -21,4 +21,4 @@ The [J4 dashboard control words and widget types](https://github.com/boredowl-pu
 
 ## ZeroMQ publishing
 
-See [J4 ZeroMQ](J4-ZeroMQ) for the `ZMQ` vocabulary, `publisher`, `.send`, `.close` and `.reopen`, including stack effects, delivery limits, a J4 publisher example and a matching Python subscriber.
+See [J4 ZeroMQ](J4-ZeroMQ) for explicit `install publisher` installation into any selected vocabulary, `publisher`, `.send`, `.close` and `.reopen`, including stack effects, delivery limits, a J4 publisher example and a matching Python subscriber.
