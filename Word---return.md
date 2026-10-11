@@ -25,3 +25,5 @@ Using `return` outside a compiled word reports an error.
 ### See also
 
 [`if`](https://github.com/boredowl-public/K4/wiki/Word---if), [`else`](https://github.com/boredowl-public/K4/wiki/Word---else), [`then`](https://github.com/boredowl-public/K4/wiki/Word---then), [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames)
+
+`return` also removes active exception handlers belonging to the returning word, including when returning from inside `try`. See [K4 Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).

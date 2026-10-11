@@ -25,3 +25,5 @@ Use `abort` when both the data stack and return stack must be cleared.
 ### See also
 
 [`abort`](https://github.com/boredowl-public/K4/wiki/Word---abort), [`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear), [`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack), [`>r`](https://github.com/boredowl-public/K4/wiki/Word---(greater)r), [`r<`](https://github.com/boredowl-public/K4/wiki/Word---r(less))
+
+`quit` is not caught by `try ... catch ... endtry`. See [K4 Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).

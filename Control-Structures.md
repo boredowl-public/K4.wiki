@@ -99,3 +99,19 @@ See [`return`](https://github.com/boredowl-public/K4/wiki/Word---return) for the
 `abort` stops the current execution chain and clears both the data and return stacks. `quit` also stops execution and clears the return stack, but preserves data-stack values.
 
 See the [K4 Index of Words](https://github.com/boredowl-public/K4/wiki/K4-Index-of-words#control-structures) for the individual word pages.
+
+## Exception handling
+
+```k4
+: guarded
+    try
+        3 throw
+    catch
+        drop 0
+    endtry
+;
+```
+
+`try ... catch ... endtry` protects a body and handles exceptions from it or words it calls. On success the handler is skipped. On failure the saved stack positions are restored and the exception code is pushed before the handler runs. Built-in runtime failures use code `-1`; `errmsg` supplies their message. A handler can rethrow to an outer `try`. `return` removes handlers belonging to the returning word; `abort`, `quit`, and Ctrl+C are not caught.
+
+See [K4 Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions) for examples, stack-restoration details, and the five word references.

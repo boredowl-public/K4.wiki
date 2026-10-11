@@ -28,6 +28,9 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 
 ## Language Topics
 
+[Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).
+
+
 [Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  

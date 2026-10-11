@@ -16,6 +16,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ## Language Topics
 
+[Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).
+
+
 [Stacks and Stack Notation](https://github.com/boredowl-public/K4/wiki/The-Stack-and-Stack-Notation).  
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [Dictionaries and Words](https://github.com/boredowl-public/K4/wiki/Dictionaries-and-Words).   
@@ -28,6 +31,16 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).   
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
 ## Index of words:
+
+### Exceptions
+
+| Word | Function |
+| --- | --- |
+| [`try`](https://github.com/boredowl-public/K4/wiki/Word---try) | Begin a protected body |
+| [`catch`](https://github.com/boredowl-public/K4/wiki/Word---catch) | Handle an exception with its code on the restored stack |
+| [`endtry`](https://github.com/boredowl-public/K4/wiki/Word---endtry) | Close a try/catch structure |
+| [`throw`](https://github.com/boredowl-public/K4/wiki/Word---throw) | Raise a non-zero exception code; zero does nothing |
+| [`errmsg`](https://github.com/boredowl-public/K4/wiki/Word---errmsg) | Push the failure message as a string address |
 
 ### Basic
 

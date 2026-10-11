@@ -80,3 +80,7 @@ Each interrupt vector can be enabled or disabled using the `ienable` word.
 `true 0 ienable` - enables interrupt vector 0....... Your console will be plagued with `.` characters every second. Don't worry - these aren't getting into your typed input so you can type:    
 
 `false 0 ienable` to stop the plague of `.`s!
+
+## Exception handling
+
+Interrupts keep their own exception state. An interrupt cannot catch a foreground exception, and the foreground cannot catch an exception raised in an interrupt. Handle failures within their own execution context. See [K4 Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).

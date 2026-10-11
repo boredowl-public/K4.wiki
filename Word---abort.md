@@ -23,3 +23,5 @@ Internally, `abort` sets the execution state to abort and resets the exception s
 ### See also
 
 [`quit`](https://github.com/boredowl-public/K4/wiki/Word---quit), [`clear`](https://github.com/boredowl-public/K4/wiki/Word---clear), [`stack`](https://github.com/boredowl-public/K4/wiki/Word---stack), [`rstack`](https://github.com/boredowl-public/K4/wiki/Word---rstack)
+
+`abort` is not caught by `try ... catch ... endtry`. See [K4 Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).
