@@ -35,7 +35,13 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 [Tokens, Numbers and Strings](https://github.com/boredowl-public/K4/wiki/Tokens).  
 [String Handling](https://github.com/boredowl-public/K4/wiki/String-Handling).  
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).   
-[Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames)
+[Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).
+
+[Classes](https://github.com/boredowl-public/K4/wiki/K4-Classes).
+
+[Structs: payloads, methods, local state and automatic reception](https://github.com/boredowl-public/K4/wiki/K4-Structs).
+
+[Signals](https://github.com/boredowl-public/K4/wiki/Signals)
 
 ## Examples and Cheat Sheets
 

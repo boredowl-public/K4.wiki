@@ -223,7 +223,7 @@ See: [Signals](https://github.com/boredowl-public/K4/wiki/Signals) for packet fo
 |✓[`signal`](https://github.com/boredowl-public/K4/wiki/Word---signal) | Broadcast an application signal
 |✓[`tsignal`](https://github.com/boredowl-public/K4/wiki/Word---tsignal) | Send an application signal to a logical address
 |✓[`signal?`](https://github.com/boredowl-public/K4/wiki/Word---signal(question_mark)) | Report whether an application signal is pending
-|✓[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Peek at the oldest application signal without consuming it
+|✓[`signal@`](https://github.com/boredowl-public/K4/wiki/Word---signal@) | Claim the oldest application signal without consuming it
 |✓[`signal-`](https://github.com/boredowl-public/K4/wiki/Word---signal%E2%80%90%28minus%29) | Consume the application signal most recently returned by `signal@`
 
 ### Variables
@@ -311,6 +311,20 @@ StringBuffer, InputBuffer, and OutputBuffer are bounded by the implementation's 
 |✓[`allotn`](https://github.com/boredowl-public/K4/wiki/Word---allotn) | Allocate native integer cells after the most recently created word
 |✓[`allotc`](https://github.com/boredowl-public/K4/wiki/Word---allotc) | Allocate aligned byte storage after the most recently created word
 |✓[`create`](https://github.com/boredowl-public/K4/wiki/Word---create) | Create a word that pushes its parameter address
+
+### Structs
+
+See [Structs in K4](K4-Structs) for packed layouts, methods, non-payload fields and
+parameters, and complete sender/receiver examples.
+
+| Word | Purpose |
+| --- | --- |
+| [`struct`](Word---struct) | Define a packed binary type |
+| `struct-from` | Recreate a packed type and instance from validated constructor metadata |
+| `instance.receive` | Validate/copy a payload and record source/signum; no mailbox release or callback |
+| [`signal-bind`](Word---signal-bind) | Register a static-schema receiving instance |
+| [`signal-unbind`](Word---signal-unbind) | Disable a receiver registration |
+| [`signal-run`](Word---signal-run) | EDDIE mailbox dispatch: copy, release, invoke `.received` |
 
 ### Classes
 

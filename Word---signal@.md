@@ -1,14 +1,14 @@
 # signal@
 
-Peek at the oldest application signal in the receive mailbox without consuming it.
+Claim the oldest application signal in the receive mailbox without consuming it.
 
 ### Stack Notation
 
 `-> <source> <signal-number> <length> <payload-address>`
 
-The payload address points directly into the current mailbox entry. It remains valid until `signal-` consumes that entry. Process or copy the payload before calling `signal-`, and do not retain the address afterwards. Repeated calls to `signal@` before `signal-` return the same entry.
+The payload address points directly into the current mailbox entry. It remains valid until `signal-` consumes that entry. Process or copy the payload before calling `signal-`, and do not retain the address afterwards. A second `signal@` before `signal-` reports that the signal is already claimed.
 
-It is an error to call `signal@` when the mailbox is empty.
+It is an error to call `signal@` when the mailbox is empty. Within a signal-vector handler, the head must belong to that vector.
 
 ### Example
 

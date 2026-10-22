@@ -257,3 +257,17 @@ The `PrivateDictionary` provides:
 The descriptor, method words, constructor, and invocation word must outlive every instance. Define the complete native method set before constructing instances. Native methods obtain the receiver with `Kairos4::methodReceiver()` and its storage with `Kairos4::instanceData(receiver)->values`. Use `Kairos4::executeWord()` and `Kairos4::executeMethod()` when dispatching class-aware words from firmware.
 
 For aggregate initialisation, a four-element `PrivateDictionary` initializer leaves the trailing user-class metadata zero-initialised. Native classes do not use user-declared fields, constants, parameters, or late method definitions.
+
+## Packed structs with methods and local state
+
+[Structs in K4](K4-Structs) use the same method and member syntax, but retain a
+separate packed payload at the start of instance storage. Added fields and
+parameters are excluded from `.bytes`, `.size` and `.copy!`. As with ordinary
+classes, later state declarations apply only to future allocations; methods are
+shared by existing instances. The struct guide includes complete signal sender
+and automatic receiver examples.
+
+Native/struct instances no longer allocate every method binding eagerly. Ordinary
+calls use shared implementations; explicit executable references allocate reusable
+receiver-bound handles when requested. This affects dictionary storage, not the
+public calling syntax.

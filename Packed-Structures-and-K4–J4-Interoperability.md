@@ -2,6 +2,10 @@
 
 K4 and J4 use the same packed-structure definition language and binary wire format. A structure created in either language can therefore be transmitted as a signal payload and decoded by the other without field-by-field conversion.
 
+For K4-defined methods, local fields/parameters and automatic static-schema
+reception, see [Structs in K4](K4-Structs). Those K4 additions do not change the
+shared binary layout or imply equivalent J4 APIs.
+
 ## Defining a structure
 
 The declaration syntax is identical in K4 and J4:
@@ -93,7 +97,11 @@ A field definition alone is insufficient to create a complete receiver because i
 
 This is valid constructor metadata in both K4 and J4. The receiver passes it to `struct-from`, which validates that it is strictly a structure declaration before creating anything. It does not accept arbitrary executable source.
 
-The resulting instance is zero-initialised and ready for the following data signal.
+The resulting instance has a zero-initialised payload. Constructor metadata does
+not carry K4-added local members, method definitions or receiver registrations.
+Recreate those separately before constructing instances that require their state.
+Metadata exchange here is explicit; automatic requests to discover an unknown
+schema are not implemented by the K4 receiver dispatcher.
 
 ## J4 to K4
 
