@@ -16,6 +16,8 @@ This wiki provides an on-line reference for the K4 language and operating system
 
 ## Language Topics
 
+[Tasks: fork, coordination and worked example](https://github.com/boredowl-public/K4/wiki/K4-Tasks).
+
 [Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).
 
 
@@ -31,6 +33,24 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).   
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
 ## Index of words:
+
+### Tasks and coordination
+
+See [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks) for an explanation and worked example.
+
+| Word | Stack effect |
+| --- | --- |
+| [`fork`](https://github.com/boredowl-public/K4/wiki/Word---fork) | `( arg1 ... argN n priority xt -- pid )` |
+| [`kill`](https://github.com/boredowl-public/K4/wiki/Word---kill) | `( pid -- )` |
+| [`?alive`](https://github.com/boredowl-public/K4/wiki/Word---(question_mark)alive) | `( pid -- flag )` |
+| [`ps`](https://github.com/boredowl-public/K4/wiki/Word---ps) | `( -- )` |
+| [`send`](https://github.com/boredowl-public/K4/wiki/Word---send) | `( pid signal-number -- )` |
+| [`trap`](https://github.com/boredowl-public/K4/wiki/Word---trap) | `( xt signal-number -- )` |
+| [`contexts`](https://github.com/boredowl-public/K4/wiki/Word---contexts) | `( -- n )` |
+| [`pause`](https://github.com/boredowl-public/K4/wiki/Word---pause) | `( -- )` |
+| [`lock`](https://github.com/boredowl-public/K4/wiki/Word---lock) | `( address -- )` |
+| [`try-lock`](https://github.com/boredowl-public/K4/wiki/Word---try-lock) | `( address -- flag )` |
+| [`unlock`](https://github.com/boredowl-public/K4/wiki/Word---unlock) | `( address -- )` |
 
 ### Exceptions
 
@@ -398,7 +418,7 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 | -------------- | ---------------------------------------------------------- |
 |✓[`wordd`](https://github.com/boredowl-public/K4/wiki/Word---wordd) | Print the internal dictionary representation of a named word
 |✓[`execd`](https://github.com/boredowl-public/K4/wiki/Word---execd) | Print execution diagnostics for a named word
-|✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | Request platform-defined K4 termination or system reset
+|✓[`exit`](https://github.com/boredowl-public/K4/wiki/Word---exit) | End the calling task, or request platform-defined K4 termination/reset at the REPL
 |✓[`state`](https://github.com/boredowl-public/K4/wiki/Word---state) | Push the current K4 compile and deferred-state flags
 |✓[`$hist`](https://github.com/boredowl-public/K4/wiki/Word---$hist) | Print the command-line history
 |✓[`$cmd`](https://github.com/boredowl-public/K4/wiki/Word---$cmd) | Copy a selected command-history entry into StringBuffer

@@ -1,5 +1,7 @@
 # Signals
 
+For local task notifications with `send` and `trap`, see [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks). These process-signal numbers are separate from application signal IDs and interrupt vector numbers.
+
 Signals are numbered packets of binary data carried over K4 communications links such as USB, serial and CAN. Application signal numbers are separate from protocol signals used internally for text, blocks, discovery and interrupts.
 
 ## Sending application signals

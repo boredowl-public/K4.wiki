@@ -1,6 +1,8 @@
 # exit
 
-Request that the current K4 environment end. The core word sets K4's ended flag; the surrounding platform determines how that request is completed.
+In a forked task, end that task and release its context; other tasks and the REPL continue. This does not invoke the TERM handler. See [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks).
+
+At the REPL, request that the current K4 environment end. The core word sets K4's ended flag; the surrounding platform determines how that request is completed.
 
 ### Stack Notation
 

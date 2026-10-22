@@ -28,6 +28,8 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 
 ## Language Topics
 
+[Tasks: fork, coordination and worked example](https://github.com/boredowl-public/K4/wiki/K4-Tasks).
+
 [Exceptions](https://github.com/boredowl-public/K4/wiki/K4-Exceptions).
 
 

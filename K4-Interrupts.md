@@ -1,5 +1,7 @@
 # Interrupts in K4 Systems
 
+For local task notifications with `send` and `trap`, see [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks). These process-signal numbers are separate from application signal IDs and interrupt vector numbers.
+
 Central to any real-time or responsive system is the notion of interrupts. These may come from many sources including system tick events, hardware I/O events and communications system events. The exact collection of available events is dependent on the system, and is documented alongside that system.
 
 ## What is an Interrupt?
