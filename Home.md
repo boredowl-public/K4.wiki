@@ -1,5 +1,7 @@
 # Welcome to the K4 wiki!
 
+[J4 structs: packed payloads, methods and automatic reception](J4-Structs).
+
 This wiki provides an on-line reference for the K4 language. 
 
 > **Learn and explore:** Read the [K4 Book](https://k4book.online/) for guided instruction, or visit the [KAT Wiki](https://github.com/boredowl-public/KAT/wiki) for the desktop application guide.

@@ -2,9 +2,7 @@
 
 K4 and J4 use the same packed-structure definition language and binary wire format. A structure created in either language can therefore be transmitted as a signal payload and decoded by the other without field-by-field conversion.
 
-For K4-defined methods, local fields/parameters and automatic static-schema
-reception, see [Structs in K4](K4-Structs). Those K4 additions do not change the
-shared binary layout or imply equivalent J4 APIs.
+Both implementations support custom struct methods, local fields/parameters and automatic static-schema reception. See [K4 structs](K4-Structs) and [J4 structs](J4-Structs) for the language-specific APIs. Local state and methods are not included in the packed payload.
 
 ## Defining a structure
 
@@ -98,7 +96,7 @@ A field definition alone is insufficient to create a complete receiver because i
 This is valid constructor metadata in both K4 and J4. The receiver passes it to `struct-from`, which validates that it is strictly a structure declaration before creating anything. It does not accept arbitrary executable source.
 
 The resulting instance has a zero-initialised payload. Constructor metadata does
-not carry K4-added local members, method definitions or receiver registrations.
+not carry added local members, method definitions or receiver registrations.
 Recreate those separately before constructing instances that require their state.
 Metadata exchange here is explicit; automatic requests to discover an unknown
 schema are not implemented by the K4 receiver dispatcher.
@@ -158,7 +156,7 @@ Send the packed data afterwards:
 0x210 fit.size fit.bytes signal
 ```
 
-The J4 metadata handler converts the current signal payload to a UTF-8 string and constructs the class and instance:
+At the J4 top level, a current metadata payload can be converted to a UTF-8 string and used to construct the class and instance. Do not put `struct-from` inside a compiled handler; it is a top-level defining word:
 
 ```forth
 payload>string struct-from
@@ -213,17 +211,28 @@ Intercept @ fit.intercept!
 0x210 fit signal
 ```
 
-Receiver logic in J4, when K4 is the sender:
+For a static-schema receiver in J4, use the complete [automatic reception example](J4-Structs#worked-example-automatic-reception-of-a-k4-payload).
+
+For explicit metadata exchange, a compiled handler may save the metadata string in a parameter declared beforehand:
 
 ```forth
-: receive-hyperfit-meta
-    payload>string struct-from
-;
-
-: receive-hyperfit-data
-    fit payload>struct
-;
+." " parameter pending-meta
+: receive-meta payload>string pending-meta.set ;
 ```
+
+After that handler has received metadata, process it at the **top level**, before accepting data:
+
+```forth
+pending-meta struct-from
+```
+
+This constructs only the layout and empty instance. It does not add local members, methods or a binding. With `fit` now defined, a manual data handler can use:
+
+```forth
+: receive-data fit payload>struct ;
+```
+
+Attach these handlers through the application's normal signal setup. Metadata and data require coordination: merely transmitting metadata first does not ensure the top-level construction has completed before data arrives. Existing class/instance names must not collide.
 
 After receiving the data:
 

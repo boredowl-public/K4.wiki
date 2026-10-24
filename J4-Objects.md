@@ -1,5 +1,7 @@
 # J4 Objects
 
+[J4 structs: packed payloads, methods and automatic reception](J4-Structs).
+
 [← J4 Language Reference](https://github.com/boredowl-public/K4/wiki/J4-Language-Reference) | [J4 Index of words](https://github.com/boredowl-public/K4/wiki/J4-Index-of-words)
 
 J4 classes group behaviour and storage. A class can create named instances, provide methods, share static members, and give every instance its own parameters and private fields.

@@ -1,5 +1,7 @@
 # Structs in K4
 
+For the desktop implementation, see [Structs in J4](J4-Structs), including local members and automatic reception.
+
 A struct is a named, packed binary layout with field accessors. It can also have
 K4-defined methods and ordinary class fields and parameters outside its payload.
 This makes a struct useful both as a signal payload and as the object that handles

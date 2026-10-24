@@ -4,6 +4,19 @@
 
 This index documents the words installed by the current J4 implementation used by KAT. Stack effects are shown on each word page.
 
+## Packed structs and reception
+
+See [J4 structs](J4-Structs) for layouts, local members and worked examples.
+
+| Word | Stack effect |
+| --- | --- |
+| [`struct`](J4-Word---struct) | `( definition-string -- ) struct ClassName` |
+| [`struct-from`](J4-Word---struct-from) | `( constructor-string -- )` |
+| [`payload>struct`](J4-Word---payload-to-struct) | `( struct -- )` |
+| [`payload>string`](J4-Word---payload-to-string) | `( -- string )` |
+| [`signal-bind`](J4-Word---signal-bind) | `( signum receiver -- )` |
+| [`signal-unbind`](J4-Word---signal-unbind) | `( signum -- )` |
+
 ## Object member syntax
 
 | Syntax | Function |
