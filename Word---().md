@@ -20,9 +20,13 @@ This example shows a frame declaration in a word `g`. This frame has one argumen
 `>1.1 2.2 h`   
 `2.2 1.1>`   
 
-The second example shows how two arguments are handled. Note that the first argument (`1 ()`) is the left most argument (lowest on calling stack).
+The second example shows how two arguments are handled. Note that the first argument (`1 ()`) is the rightmost argument (topmost on the calling stack).
 
 ### See also:
 
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).    
 [`{` - Start code frame](https://github.com/boredowl-public/K4/wiki/Word---%7B).    
+
+## Named frame symbols
+
+A named argument such as `|inputval` performs this fetch automatically; do not follow it with another `()`. See [named arguments and locals](K4-Frames#named-arguments-and-locals).
