@@ -31,6 +31,9 @@ This wiki provides an on-line reference for the K4 language and operating system
 [Variables and Constants](https://github.com/boredowl-public/K4/wiki/Variables-and-Constants).  
 [Control Structures](https://github.com/boredowl-public/K4/wiki/Control-Structures).    
 [Code Frames](https://github.com/boredowl-public/K4/wiki/K4-Frames).   
+
+Frames support [named arguments and locals](K4-Frames#named-arguments-and-locals) with `arg`, `local` and `|name`; numeric counts and indices remain available.
+
 [Floating Point Numbers](https://github.com/boredowl-public/K4/wiki/Floating-point-numbers)
 ## Index of words:
 
@@ -200,6 +203,8 @@ Persisted variables are described [here](https://github.com/boredowl-public/K4/w
 |✓[`{`](https://github.com/boredowl-public/K4/wiki/Word---{) | Open a K4 frame with declared arguments and locals
 |✓[`}`](https://github.com/boredowl-public/K4/wiki/Word---}) | Close a K4 frame and discard its contents
 |✓[`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)}) | Close a K4 frame and return selected values
+| [`arg`](Word%E2%80%90%E2%80%90%E2%80%90arg) | Name the arguments of the next frame |
+| [`local`](Word%E2%80%90%E2%80%90%E2%80%90local) | Name its local slots; use `#ld`/`#st` to access values |
 |✓[`#st`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)st) | Store the tos to a frame local variable           
 |✓[`#ld`](https://github.com/boredowl-public/K4/wiki/Word:-(hash)ld) | Load a frame local variable to the tos 
 |✓[`()`](https://github.com/boredowl-public/K4/wiki/Word---()) | Load a frame argument to the tos            
