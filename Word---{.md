@@ -26,3 +26,7 @@ The call returns `7`: argument 1 is `3`, and argument 2 is `10`.
 ### See also
 
 [`K4 Frames`](https://github.com/boredowl-public/K4/wiki/K4-Frames), [`}`](https://github.com/boredowl-public/K4/wiki/Word---%7D), [`->}`](https://github.com/boredowl-public/K4/wiki/Word----(greater)%7D), [`()`](https://github.com/boredowl-public/K4/wiki/Word---())
+
+## Named frame symbols
+
+Use `arg a b local temporary {` to derive the counts from named declarations instead of supplying them numerically. See [named arguments and locals](K4-Frames#named-arguments-and-locals).
