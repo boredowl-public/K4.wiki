@@ -220,8 +220,8 @@ This is a diagnostic operation; use `stack` separately when the ordinary working
 
 | Word | Function |
 | --- | --- |
-| [`arg`](Word---arg) | Declare names for the following frame’s arguments. |
-| [`local`](Word---local) | Declare names for the following frame’s local slots. |
+| [`arg`](Word%E2%80%90%E2%80%90%E2%80%90arg) | Declare names for the following frame’s arguments. |
+| [`local`](Word%E2%80%90%E2%80%90%E2%80%90local) | Declare names for the following frame’s local slots. |
 | [`\|name`](K4-Frames#named-arguments-and-locals) | Fetch a named argument or push a named local slot index. |
 | [`{`](https://github.com/boredowl-public/K4/wiki/Word---%7B) | Open a frame with declared argument and local counts. |
 | [`}`](https://github.com/boredowl-public/K4/wiki/Word---%7D) | Close a frame and discard its contents. |
