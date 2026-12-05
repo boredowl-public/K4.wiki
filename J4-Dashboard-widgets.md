@@ -70,6 +70,16 @@ This creates J4 input words named **Root.trace1**, **Root.trace2**, and so on. B
 | [OGRAPH](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-OGRAPH) | A scrolling time-axis oscillograph with up to seven traces. |
 | [PLOT2D](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Widget-%E2%80%90-PLOT2D) | An x-y plot with up to seven traces and optional connecting lines. |
 
+## Dashboard plug-ins
+
+Additional widget types can be installed from separate Java JARs. See [Dashboard plug-ins](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Plug-ins) for registration, updating, the Java API and links to the individual guides:
+
+| Plug-in | Purpose |
+| --- | --- |
+| [2DPOLAR / RADAR](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Plugin-2DPOLAR) | Polar plots, radar sweep beams and adjustable persistence. |
+| [POINTCLOUD](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Plugin-POINTCLOUD) | Rotatable and zoomable 3D point clouds. |
+| [HISTOGRAM](https://github.com/boredowl-public/K4/wiki/J4-Dashboard-Plugin-HISTOGRAM) | Frequency distributions, dice-count sliders and expected-value markers. |
+
 ## Complete example
 
 ~~~forth
