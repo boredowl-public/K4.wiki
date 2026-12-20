@@ -4,6 +4,8 @@ K4 and J4 use the same packed-structure definition language and binary wire form
 
 Both implementations support custom struct methods, local fields/parameters and automatic static-schema reception. See [K4 structs](K4-Structs) and [J4 structs](J4-Structs) for the language-specific APIs. Local state and methods are not included in the packed payload.
 
+For a worked example of a 16-bit field at an odd offset, see [Compact K4 and packed memory](Compact-K4-and-packed-memory). The core K4 words [`@16`](Word---@16) and [`!16`](Word---!16) use the same little-endian byte order as packed fields.
+
 ## Defining a structure
 
 The declaration syntax is identical in K4 and J4:

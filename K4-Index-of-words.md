@@ -411,6 +411,8 @@ Refer to the [Control Structures](https://github.com/boredowl-public/K4/wiki/Con
 |✓[`<`](https://github.com/boredowl-public/K4/wiki/Word---(less)) | Integer less than             
 |✓[`!c`](https://github.com/boredowl-public/K4/wiki/Word---!c) | Store a byte at address            
 |✓[`@c`](https://github.com/boredowl-public/K4/wiki/Word---@c) | Fetch a byte from address            
+|✓[`!16`](https://github.com/boredowl-public/K4/wiki/Word---!16) | Store the low 16 bits, little-endian
+|✓[`@16`](https://github.com/boredowl-public/K4/wiki/Word---@16) | Fetch an unsigned 16-bit value, little-endian
 |✓[`!`](https://github.com/boredowl-public/K4/wiki/Word---!) | Store a number at address             
 |✓[`store`](https://github.com/boredowl-public/K4/wiki/Word---store) | Store a number at address         
 |✓[`@`](https://github.com/boredowl-public/K4/wiki/Word---@) | Fetch a number from address             
