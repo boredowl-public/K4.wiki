@@ -86,6 +86,12 @@ See [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks) for an expla
 |✓[`%`](https://github.com/boredowl-public/K4/wiki/Word---(percent)) | Produce the integer remainder
 |✓[`min`](https://github.com/boredowl-public/K4/wiki/Word---min) | Produce the lesser of two stack values
 |✓[`max`](https://github.com/boredowl-public/K4/wiki/Word---max) | Produce the greater of two stack values
+|✓[`*/`](https://github.com/boredowl-public/K4/wiki/Word---(star)(slash)) | Divide a full-width product by a signed divisor
+|✓[`*>>`](https://github.com/boredowl-public/K4/wiki/Word---(star)(greater)(greater)) | Multiply and shift right by n bits
+|✓[`*>>r`](https://github.com/boredowl-public/K4/wiki/Word---(star)(greater)(greater)r) | Multiply and shift with rounding to nearest
+|✓[`sqr`](https://github.com/boredowl-public/K4/wiki/Word---sqr) | Square a signed cell
+|✓[`sqr>>`](https://github.com/boredowl-public/K4/wiki/Word---sqr(greater)(greater)) | Square and shift the full product right
+|✓[`clamp`](https://github.com/boredowl-public/K4/wiki/Word---clamp) | Limit a signed value to an inclusive interval
 |✓[`0-`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-0%E2%80%90) | Arithmetically negate the top stack value
 |✓[`~`](https://github.com/boredowl-public/K4/wiki/Word---~) | Bitwise invert the top stack value
 |✓[`<<`](https://github.com/boredowl-public/K4/wiki/Word---(less)(less)) | Shift a K4 integer left by one bit

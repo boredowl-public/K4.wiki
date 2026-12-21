@@ -43,6 +43,8 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 
 [Classes](https://github.com/boredowl-public/K4/wiki/K4-Classes).
 
+[Fixed-point arithmetic](Fixed-point-arithmetic) covers scaling, rounding, squaring and limiting sensor values.
+
 [Compact K4 and packed memory](Compact-K4-and-packed-memory) covers [`@16`](Word---@16), [`!16`](Word---!16) and KAT optimiser settings.
 
 [Structs: payloads, methods, local state and automatic reception](https://github.com/boredowl-public/K4/wiki/K4-Structs).
