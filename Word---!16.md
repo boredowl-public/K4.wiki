@@ -1,5 +1,7 @@
 # !16
 
+For big-endian output use [`!16be`](Word---!16be). See [Binary data and bit fields](Binary-data-and-bit-fields) for other widths.
+
 **Stack effect** `( value address -- )`
 
 This core K4 word consumes a value and a destination address. It writes the low 16 bits of the value in little-endian order. The least significant byte goes at `address`, the next at `address + 1`. Higher bits are discarded without a range check.

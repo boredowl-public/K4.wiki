@@ -74,6 +74,48 @@ See [K4 tasks](https://github.com/boredowl-public/K4/wiki/K4-Tasks) for an expla
 |✓[`(\* .. \*)`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-comment-blocks) |    Comment blocks    
 |✓[`impl`](https://github.com/boredowl-public/K4/wiki/Word-%E2%80%90-impl) | push the number of bits in a number in this implementation    
 
+### [Binary memory access](Binary-data-and-bit-fields)
+
+| Word | Function |
+| --- | --- |
+|✓[`@u8`](Word---@u8) | Fetch an unsigned 8-bit value
+|✓[`@s8`](Word---@s8) | Fetch a signed 8-bit value
+|✓[`@s16`](Word---@s16) | Fetch a signed 16-bit value in little-endian order
+|✓[`@16be`](Word---@16be) | Fetch an unsigned 16-bit value in big-endian order
+|✓[`@s16be`](Word---@s16be) | Fetch a signed 16-bit value in big-endian order
+|✓[`@24`](Word---@24) | Fetch an unsigned 24-bit value in little-endian order
+|✓[`@24be`](Word---@24be) | Fetch an unsigned 24-bit value in big-endian order
+|✓[`!16be`](Word---!16be) | Store the low 16 bits in big-endian order
+|✓[`!24`](Word---!24) | Store the low 24 bits in little-endian order
+|✓[`!24be`](Word---!24be) | Store the low 24 bits in big-endian order
+
+### [Bit fields and byte order](Binary-data-and-bit-fields)
+
+| Word | Function |
+| --- | --- |
+|✓[`signextend`](Word---signextend) | Interpret the low width bits as a signed integer
+|✓[`bits`](Word---bits) | Extract an unsigned field
+|✓[`sbits`](Word---sbits) | Extract a signed field
+|✓[`swap16`](Word---swap16) | Reverse the low two bytes
+|✓[`swap32`](Word---swap32) | Reverse the low four bytes
+
+### [I²C registers](I2C-register-access)
+
+| Word | Function |
+| --- | --- |
+|✓[`iic@8`](Word---iic@8) | Read an unsigned 8-bit register on controller 1
+|✓[`iic2@8`](Word---iic2@8) | Read an unsigned 8-bit register on pocketEDDIE controller 2
+|✓[`iic@16`](Word---iic@16) | Read an unsigned 16-bit register on controller 1
+|✓[`iic2@16`](Word---iic2@16) | Read an unsigned 16-bit register on pocketEDDIE controller 2
+|✓[`iic@16be`](Word---iic@16be) | Read an unsigned 16-bit register on controller 1
+|✓[`iic2@16be`](Word---iic2@16be) | Read an unsigned 16-bit register on pocketEDDIE controller 2
+|✓[`iic!8`](Word---iic!8) | Write a 8-bit register on controller 1
+|✓[`iic2!8`](Word---iic2!8) | Write a 8-bit register on pocketEDDIE controller 2
+|✓[`iic!16`](Word---iic!16) | Write a 16-bit register on controller 1
+|✓[`iic2!16`](Word---iic2!16) | Write a 16-bit register on pocketEDDIE controller 2
+|✓[`iic!16be`](Word---iic!16be) | Write a 16-bit register on controller 1
+|✓[`iic2!16be`](Word---iic2!16be) | Write a 16-bit register on pocketEDDIE controller 2
+
 ### Arithmetic Operators
 
 | Word | Function |

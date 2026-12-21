@@ -16,6 +16,8 @@ create packet
 packet 1 + @16 0x1234 = assert
 ```
 
+For signed little-endian data use [`@s16`](Word---@s16) on current firmware. Use [`@16be`](Word---@16be) or [`@s16be`](Word---@s16be) when the high byte comes first.
+
 A signed field uses the same bytes. For example, `FE FF` represents −2 as an `i16`, but `@16` returns 65,534. To interpret the result as a signed 16-bit integer on a 32-bit K4 target, subtract 65,536 when bit 15 is set.
 
 ```forth

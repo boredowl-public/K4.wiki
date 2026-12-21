@@ -30,13 +30,15 @@ These words use the backend-resident system-options record. The frontend overrid
 
 ## I²C
 
+[I²C register access](I2C-register-access) lists `iic@8`, `iic@16`, `iic@16be`, `iic!8`, `iic!16` and `iic!16be`. Scalar reads also reuse the shared buffer.
+
 Uniprobe uses `SERCOM3` for I²C. I²C addresses are masked to 10 bits.
 
-`iicr` and `iicwr` return the address of a shared internal read buffer, not the received bytes packed into a K4 integer. Read individual bytes from that address with memory-access words such as `@c`. The buffer remains valid only until the next `iicr` or `iicwr` operation.
+`iicr` and `iicwr` return the address of a shared internal read buffer, not the received bytes packed into a K4 integer. Read individual bytes from that address with memory-access words such as `@c`. Use the buffer before the next read.
 
 | Word | Stack effect | Description |
 | --- | --- | --- |
-| `iicw` | `i2c-address data byte-count -> success` | Writes `byte-count` bytes from the 32-bit `data` value, most-significant byte first, and returns true on success. `byte-count` must not exceed 4. A failed or timed-out transfer reports an execution error. |
+| `iicw` | `i2c-address data byte-count -> success` | Writes `byte-count` bytes from the 32-bit `data` value, most-significant byte first, and returns true on success. `byte-count` must not exceed 4. A failed write returns false. |
 | `iicr` | `i2c-address byte-count -> read-buffer-address` | Reads 1 to 16 bytes into the shared internal read buffer and returns its address. The first received byte is at `read-buffer-address`, the second at `read-buffer-address 1+`, and so on. A failed or timed-out transfer reports an execution error. |
 | `iicwr` | `i2c-address write-data write-byte-count read-byte-count -> read-buffer-address` | Performs one combined write/read transaction and returns the address of the shared internal read buffer. `write-byte-count` must be 1 to 4 and `read-byte-count` must be 1 to 16. The least-significant `write-byte-count` bytes of `write-data` are sent in big-endian order. |
 | `iibs` | `range ->` | Scans the I²C bus and prints the responding addresses. The high byte of `range` is the first address and the low byte is the last; for example, `0x0877 iibs` scans `0x08` through `0x77`. |

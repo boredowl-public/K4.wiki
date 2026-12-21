@@ -14,11 +14,13 @@
 
 ## I²C
 
+[I²C register access](I2C-register-access) lists `iic@8`, `iic@16`, `iic@16be`, `iic!8`, `iic!16` and `iic!16be`. Scalar reads also reuse the shared buffer.
+
 μEDDIE uses its secondary I²C peripheral (`SERCOM2`). I²C addresses are masked to 10 bits.
 
 | Word | Stack effect | Description |
 | --- | --- | --- |
-| `iicw` | `i2c-address data byte-count -> success` | Writes `byte-count` bytes from the 32-bit `data` value, most-significant byte first, and returns a K4 boolean. `byte-count` should be in the range 0–4. |
+| `iicw` | `i2c-address data byte-count -> success` | Writes `byte-count` bytes from the 32-bit `data` value, most-significant byte first, and returns a K4 boolean. `byte-count` must be in the range 1–4. |
 | `iicr` | `i2c-address byte-count -> buffer-address` | Reads up to 16 bytes into a shared internal buffer and returns its address. A later `iicr` overwrites that buffer. |
 | `iicwr` | `i2c-address write-data write-byte-count read-byte-count -> buffer-address` | Performs one combined write/read transaction. The write count must be in the range 1–4 and the read count in the range 1–16. The least-significant `write-byte-count` bytes of `write-data` are sent in big-endian order. Received bytes are stored in the shared internal buffer; a later `iicr` or `iicwr` overwrites it. |
 | `iibs` | `range ->` | Scans the I²C bus and prints the responding addresses. The high byte of `range` is the first address and the low byte is the last; for example, `0x0877 iibs` scans `0x08` through `0x77`. |

@@ -43,6 +43,10 @@ Our K4 [blog](https://www.boredowl.com.au/k4-blog) will gradually take you throu
 
 [Classes](https://github.com/boredowl-public/K4/wiki/K4-Classes).
 
+[Binary data and bit fields](Binary-data-and-bit-fields) covers signed values, byte order and packed sensor data.
+
+[I²C register access](I2C-register-access) covers register reads and writes on both controllers.
+
 [Fixed-point arithmetic](Fixed-point-arithmetic) covers scaling, rounding, squaring and limiting sensor values.
 
 [Compact K4 and packed memory](Compact-K4-and-packed-memory) covers [`@16`](Word---@16), [`!16`](Word---!16) and KAT optimiser settings.
